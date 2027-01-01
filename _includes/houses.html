@@ -1,0 +1,2 @@
+{%- comment -%} A hundred houses, one for each household {%- endcomment -%}
+<svg viewBox="0 0 371 60" aria-hidden="true"><g fill="#1C6FEA">{%- for _i in (0..99) -%}{%- assign _c = _i | modulo: 25 | times: 15 -%}{%- assign _r = _i | divided_by: 25 | times: 16 -%}<use href="#hh" x="{{ _c }}" y="{{ _r }}"/>{%- endfor -%}</g></svg>

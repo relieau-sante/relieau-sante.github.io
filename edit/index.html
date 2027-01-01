@@ -1,0 +1,34 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://api.github.com; frame-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Change the website | Relieau Santé</title>
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="edit.css?v={{ site.version }}">
+</head>
+<body>
+<header>
+  <h1>Change the website</h1>
+  <label>Page <select id="page">
+    {% assign names = "home:Home|how-it-works:How it works|evidence:Evidence|pilot:The pilot|about-us:About|blog:Blog|support-us:Support us|sources:Sources" | split: "|" %}{% for n in names %}{% assign a = n | split: ":" %}{% case a[0] %}{% when "how-it-works" %}{% assign k = "how" %}{% when "about-us" %}{% assign k = "about" %}{% when "support-us" %}{% assign k = "support" %}{% else %}{% assign k = a[0] %}{% endcase %}<option value="{{ a[0] }}" data-en="../en/{{ site.addresses[k][0] }}.html" data-fr="../fr/{{ site.addresses[k][1] }}.html">{{ a[1] }}</option>
+    {% endfor %}<option value="every-page" data-en="../en/index.html" data-fr="../fr/index.html">Menu, foot and notices</option>
+    <option value="settings" data-en="../en/{{ site.addresses.support[0] }}.html" data-fr="../fr/{{ site.addresses.support[1] }}.html">Booking link and e-mail</option>
+  </select></label>
+  <div class="tongue" role="group" aria-label="Language of the page"><button type="button" data-lang="en" aria-pressed="true">E<span class="wide">nglish</span><span class="thin">N</span></button><button type="button" data-lang="fr" aria-pressed="false">F<span class="wide">rançais</span><span class="thin">R</span></button></div>
+  <button type="button" id="all">All words<span class="wide"> of this page</span></button>
+  <button type="button" id="undo" disabled>Undo</button>
+  <button type="button" id="save" disabled>Save</button>
+</header>
+<main>
+  <iframe id="view" title="The page of the website"></iframe>
+  <section id="panel" aria-label="Words to change" tabindex="-1"><noscript><p>This page needs JavaScript. Without it you can change the files in the folder texts on GitHub.</p></noscript></section>
+</main>
+<script src="edit.js?v={{ site.version }}"></script>
+</body>
+</html>

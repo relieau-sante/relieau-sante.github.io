@@ -1,0 +1,429 @@
+# The words that stand on every page
+# Menu, foot of the page, notices and the words that screen readers read out
+#
+# The easiest way to change these words: https://relieau-sante.github.io/edit/
+#
+# By hand: change the words below "en:" (English) and "fr:" (French). Any sign may stand in them.
+# Keep the spaces at the start of each line and leave the names that end with a colon as they are.
+# A text without words disappears from the page.
+
+
+# ========================================================================================
+# Menu
+# ========================================================================================
+
+menu:
+  how:
+    en: >-
+      How it works
+    fr: >-
+      Fonctionnement
+
+  evidence:
+    en: >-
+      Evidence
+    fr: >-
+      Données probantes
+
+  pilot:
+    en: >-
+      The pilot
+    fr: >-
+      Le pilote
+
+  about:
+    en: >-
+      About
+    fr: >-
+      À propos
+
+  # Appears as soon as the blog has a post
+  blog:
+    en: >-
+      Blog
+    fr: >-
+      Blog
+
+  support:
+    en: >-
+      Support us
+    fr: >-
+      Nous soutenir
+
+  sources:
+    en: >-
+      Sources
+    fr: >-
+      Sources
+
+  home:
+    en: >-
+      Home
+    fr: >-
+      Accueil
+
+# ========================================================================================
+# Notices
+# ========================================================================================
+
+notices:
+  # At the top of the pages that describe the plans
+  plans:
+    en: >-
+      Our proposed intervention and pilot design are preliminary and will be refined through
+      formative research, local consultation and proof-of-concept testing in Cameroon.
+    fr: >-
+      L’intervention proposée et la conception du pilote sont préliminaires. Elles seront
+      affinées par une recherche formative, une concertation locale et une preuve de concept au
+      Cameroun.
+
+  # Under the large drawings
+  drawing:
+    en: >-
+      Illustration of the proposed programme. It does not show an existing activity or an actual
+      facility.
+    fr: >-
+      Illustration du programme envisagé. Elle ne représente ni une activité en cours ni un
+      établissement réel.
+
+  # Under the small drawings
+  drawing_short:
+    en: >-
+      Illustration of the proposed programme
+    fr: >-
+      Illustration du programme envisagé
+
+# ========================================================================================
+# Foot of the page
+# ========================================================================================
+
+foot:
+  about:
+    en: >-
+      Relieau Santé is a pre-launch organisation preparing a pilot on drinking water and hygiene
+      in Yaoundé, Cameroon. The pilot would support families from hospital to home.
+    fr: >-
+      Relieau Santé est une organisation en phase de prélancement. Elle prépare un projet pilote
+      sur l’eau de boisson et l’hygiène à Yaoundé, au Cameroun. Ce projet accompagnerait les
+      familles de l’hôpital à la maison.
+
+  pages:
+    en: >-
+      Pages
+    fr: >-
+      Pages
+
+  contact:
+    en: >-
+      Contact
+    fr: >-
+      Contact
+
+  book:
+    en: >-
+      Book a 30-minute conversation
+    fr: >-
+      Réserver un créneau de 30 minutes
+
+  write:
+    en: >-
+      Write to us
+    fr: >-
+      Nous écrire
+
+  accessibility:
+    en: >-
+      Privacy and accessibility
+    fr: >-
+      Confidentialité et accessibilité
+
+  small_print:
+    en: >-
+      This site sets no cookies and uses no tracking. It gives no medical advice. If someone is
+      ill, contact a health facility. Maps use public-domain data from Natural Earth.
+    fr: >-
+      Ce site ne dépose aucun cookie et n’utilise aucun outil de suivi. Il ne donne pas d’avis
+      médical. En cas de maladie, adressez-vous à une formation sanitaire. Les cartes utilisent
+      les données libres de droits de Natural Earth.
+
+  # The date takes the place of {date}. It changes by itself
+  updated:
+    en: >-
+      Updated on {date}.
+    fr: >-
+      Mis à jour le {date}.
+
+# ========================================================================================
+# The button to the next page
+# ========================================================================================
+
+next:
+  next:
+    en: >-
+      Next:
+    fr: >-
+      Suite :
+
+  evidence:
+    en: >-
+      The evidence
+    fr: >-
+      Les données probantes
+
+  pilot:
+    en: >-
+      The pilot
+    fr: >-
+      Le pilote
+
+  about:
+    en: >-
+      About us
+    fr: >-
+      À propos de nous
+
+  support:
+    en: >-
+      Support us
+    fr: >-
+      Nous soutenir
+
+# ========================================================================================
+# The card that opens at the number of a source
+# ========================================================================================
+
+source_card:
+  source:
+    en: >-
+      Source
+    fr: >-
+      Source
+
+  open:
+    en: >-
+      Open the source
+    fr: >-
+      Ouvrir la source
+
+  free:
+    en: >-
+      Free full text
+    fr: >-
+      Texte intégral gratuit
+
+  see_in_list:
+    en: >-
+      See it in the list
+    fr: >-
+      Voir dans la liste
+
+  close:
+    en: >-
+      Close
+    fr: >-
+      Fermer
+
+  cited_on:
+    en: >-
+      Cited on
+    fr: >-
+      Cité sur
+
+# ========================================================================================
+# Buttons and words for screen readers
+# ========================================================================================
+
+controls:
+  skip_to_content:
+    en: >-
+      Skip to content
+    fr: >-
+      Aller au contenu
+
+  menu:
+    en: >-
+      Menu
+    fr: >-
+      Menu
+
+  main_menu:
+    en: >-
+      Main
+    fr: >-
+      Principale
+
+  language:
+    en: >-
+      Language
+    fr: >-
+      Langue
+
+  # Leads to the same page in the other language, so it stands in that language
+  other_language:
+    en: >-
+      Lire cette page en français
+    fr: >-
+      Read this page in English
+
+  to_the_home_page:
+    en: >-
+      Relieau Santé home
+    fr: >-
+      Accueil Relieau Santé
+
+  text_size:
+    en: >-
+      Text size
+    fr: >-
+      Taille du texte
+
+  smaller:
+    en: >-
+      Smaller text
+    fr: >-
+      Texte plus petit
+
+  larger:
+    en: >-
+      Larger text
+    fr: >-
+      Texte plus grand
+
+  size_now:
+    en: >-
+      Text size {n}%
+    fr: >-
+      Taille du texte : {n} %
+
+  opens_calendly:
+    en: >-
+      opens Calendly
+    fr: >-
+      ouvre Calendly
+
+  pdf:
+    en: >-
+      PDF
+    fr: >-
+      PDF
+
+  portrait_of:
+    en: >-
+      Portrait of
+    fr: >-
+      Portrait de
+
+# ========================================================================================
+# Descriptions of the drawings for screen readers
+# ========================================================================================
+
+drawings:
+  street:
+    en: >-
+      Illustration of the proposed programme. A health promoter talks with a mother beside her
+      child’s hospital bed. The family walks home, receives a phone reminder and collects a
+      refill at a pharmacy.
+    fr: >-
+      Illustration du programme envisagé. Un agent de promotion de la santé parle avec une mère
+      près du lit d’hôpital de son enfant. La famille rentre à pied, reçoit un rappel par
+      téléphone et retire une recharge en pharmacie.
+
+  kit:
+    en: >-
+      A covered water container and a handwashing station
+    fr: >-
+      Un récipient d’eau couvert et un dispositif de lavage des mains
+
+  session:
+    en: >-
+      A health promoter and a caregiver look at a picture guide beside a child’s hospital bed
+    fr: >-
+      Un agent de promotion de la santé et une accompagnante regardent un guide illustré près du
+      lit d’hôpital d’un enfant
+
+  walk:
+    en: >-
+      A caregiver and a child walk home with a covered water container
+    fr: >-
+      Une femme et un enfant rentrent à pied avec un récipient d’eau couvert
+
+  message:
+    en: >-
+      A caregiver sits under a palm tree and listens to a message on her phone
+    fr: >-
+      Une femme assise sous un palmier écoute un message sur son téléphone
+
+  home:
+    en: >-
+      At home, a caregiver listens to her phone while a man helps a child wash his hands
+    fr: >-
+      À la maison, une femme écoute son téléphone pendant qu’un homme aide un enfant à se laver
+      les mains
+
+# ========================================================================================
+# The page where visitors choose a language
+# ========================================================================================
+
+choose_a_language:
+  # The page has one title and one description, the English ones
+  browser_title:
+    en: >-
+      Relieau Santé | Water and hygiene after hospital care in Yaoundé
+    fr: >-
+      Relieau Santé | Eau et hygiène après l’hôpital à Yaoundé
+
+  description:
+    en: >-
+      A proposed pilot on safe water and hygiene for families leaving hospital in Yaoundé,
+      Cameroon. Un projet pilote sur l’eau potable et l’hygiène à la sortie de l’hôpital.
+    fr: >-
+      Un projet pilote sur l’eau potable et l’hygiène pour les familles qui quittent l’hôpital à
+      Yaoundé, au Cameroun.
+
+  heading:
+    en: >-
+      Safe water and hygiene after hospital
+    fr: >-
+      Eau potable et hygiène après l’hôpital
+
+  text:
+    en: >-
+      A pilot in preparation in Yaoundé, Cameroon.
+    fr: >-
+      Un projet pilote en préparation à Yaoundé, au Cameroun.
+
+  button:
+    en: >-
+      Continue in English
+    fr: >-
+      Continuer en français
+
+# ========================================================================================
+# The page for a wrong address
+# ========================================================================================
+
+page_not_found:
+  # The page has one title and one description, the English ones
+  browser_title:
+    en: >-
+      Page not found | Relieau Santé
+    fr: >-
+      Page introuvable | Relieau Santé
+
+  description:
+    en: >-
+      The address may have changed. Choose a language to continue.
+    fr: >-
+      L’adresse a peut-être changé.
+
+  heading:
+    en: >-
+      This page does not exist
+    fr: >-
+      Cette page n’existe pas
+
+  text:
+    en: >-
+      The address may have changed.
+    fr: >-
+      L’adresse a peut-être changé.

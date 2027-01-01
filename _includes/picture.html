@@ -1,0 +1,5 @@
+{%- comment -%} The small drawing that stands on the line at the top of a page {%- endcomment -%}
+{%- assign _d = site.drawings[page.drawing] -%}
+<figure class="open-pic"><svg viewBox="{{ _d.box }}" role="img" aria-label="{{ every.notices.drawing_short[l] | escape }}. {{ every.drawings[page.drawing][l] | escape }}">
+{%- case page.drawing -%}{%- when "kit" -%}{%- include art/picture-kit.html -%}{%- when "session" -%}{%- include art/picture-session.html -%}{%- when "walk" -%}{%- include art/picture-walk.html -%}{%- when "home" -%}{%- include art/picture-home.html -%}{%- when "message" -%}{%- include art/picture-message.html -%}{%- endcase -%}
+</svg><figcaption>{% include t.html x=every.notices.drawing_short %}</figcaption></figure>

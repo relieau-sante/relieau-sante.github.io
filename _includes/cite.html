@@ -1,0 +1,20 @@
+{%- comment -%}
+Turns [[id]] into the number of that source with a link to the list of sources. The reference and its address travel along,
+so that site.js can show them beside the number. The first link to a source on a page gets an address of its own.
+{%- endcomment -%}
+{%- assign _t = _t | replace: "]] [[", "]][[" | replace: "]][[", ']]<span class="sep">,</span>[[' | replace: " [[", "[[" -%}
+{%- assign cite_n = 0 -%}
+{%- for cite_g in site.data.sources.groups -%}{%- for cite_s in cite_g.sources -%}
+  {%- assign cite_n = cite_n | plus: 1 -%}
+  {%- capture cite_k -%}[[{{ cite_s.id }}]]{%- endcapture -%}
+  {%- if _t contains cite_k -%}
+    {%- assign cite_u = cite_s.link -%}{%- if page.lang == "fr" and cite_s.link_french -%}{%- assign cite_u = cite_s.link_french -%}{%- endif -%}
+    {%- capture cite_a -%}class="ref" href="{{ here }}{{ site.addresses.sources[i] }}.html#ref-{{ cite_s.id }}" data-s="{{ cite_s.text[page.lang] | escape }}" data-u="{{ cite_u | escape }}"{% if cite_s.free_full_text %} data-f="{{ cite_s.free_full_text }}"{% endif %}><span class="vh">{{ every.source_card.source[page.lang] }} </span>{{ cite_n }}</a>{%- endcapture -%}
+    {%- unless cited contains cite_k -%}
+      {%- capture cite_b -%}<a id="cite-{{ cite_s.id }}" {{ cite_a }}{%- endcapture -%}
+      {%- assign _t = _t | replace_first: cite_k, cite_b -%}{%- assign cited = cited | append: cite_k -%}
+    {%- endunless -%}
+    {%- capture cite_b -%}<a {{ cite_a }}{%- endcapture -%}
+    {%- assign _t = _t | replace: cite_k, cite_b -%}
+  {%- endif -%}
+{%- endfor -%}{%- endfor -%}

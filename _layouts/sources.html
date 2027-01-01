@@ -1,0 +1,17 @@
+---
+layout: base
+---
+{%- include vars.html -%}{%- assign h = site.data.sources -%}
+<div class="open">{% include e.html tag="h1" x=h.top.title %}{% include e.html tag="p" class="lede" x=h.top.introduction %}</div>
+{% comment %} the pages that cite each source: the ones whose texts hold its id in double brackets, or name it beside a table {% endcomment %}
+{% assign pages = "home,how,evidence,pilot,about,blog,support" | split: "," %}{% assign texts = "home,how-it-works,evidence,pilot,about-us,blog,support-us" | split: "," %}
+{% include side.html %}<section class="run {{ side }} first"><span class="lead-in"></span>
+  {% assign n = 0 %}{% for g in h.groups %}<div class="two refs-g">{% include e.html tag="h2" x=g.heading %}
+    <ol class="refs" start="{{ n | plus: 1 }}">{% for s in g.sources %}{% assign n = n | plus: 1 %}{% assign u = s.link %}{% if l == "fr" and s.link_french %}{% assign u = s.link_french %}{% endif %}<li id="ref-{{ s.id }}">{% include t.html x=s.text %} <a href="{{ u | escape }}" rel="noopener">{% if s.link_text[l] and s.link_text[l] != "" %}{% include t.html x=s.link_text %}{% else %}{{ u | remove: "https://" | escape }}{% endif %}</a>
+      {% capture used %}{% for t in texts %}{% capture k %}[[{{ s.id }}]]{% endcapture %}{% capture k2 %}"source":"{{ s.id }}"{% endcapture %}{% capture k3 %}"second_source":"{{ s.id }}"{% endcapture %}{% assign all = site.data[t] | jsonify %}{% if all contains k or all contains k2 or all contains k3 %}{{ pages[forloop.index0] }},{% endif %}{% endfor %}{% endcapture %}{% assign used = used | split: "," %}<p class="used">{% if s.free_full_text %}<a href="{{ s.free_full_text }}" rel="noopener">{% include t.html x=every.source_card.free %}</a> {% endif %}{% if used.size > 0 %}<span>{% include t.html x=every.source_card.cited_on %} {% for w in used %}{% assign x = every.menu[w] %}<a href="{{ site.addresses[w][i] }}.html#cite-{{ s.id }}">{% include t.html x=x %}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</span>{% endif %}</p></li>{% endfor %}</ol></div>{% endfor %}
+</section>
+{% include own-sections.html list=h.own_sections %}
+{% assign s = h.this_website %}{% include side.html %}<section class="run {{ side }} last" id="site">{% include drop-end.html %}
+  {% include e.html tag="h2" x=s.heading %}
+  {% include points.html list=s.points class="three" %}
+</section>

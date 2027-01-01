@@ -1,0 +1,1051 @@
+# The page “Evidence”
+# English https://relieau-sante.github.io/en/evidence.html
+# French  https://relieau-sante.github.io/fr/donnees-probantes.html
+#
+# The easiest way to change these words: https://relieau-sante.github.io/edit/
+#
+# By hand: change the words below "en:" (English) and "fr:" (French). Any sign may stand in them.
+# Keep the spaces at the start of each line and leave the names that end with a colon as they are.
+# A text without words disappears from the page.
+
+
+# ========================================================================================
+# For search engines and shared links
+# ========================================================================================
+
+search_engines:
+  # The name in the browser tab and in Google, about 60 signs
+  title:
+    en: >-
+      Evidence on water, hygiene and diarrhoea | Relieau Santé
+    fr: >-
+      Données probantes sur l’eau et l’hygiène | Relieau Santé
+
+  # The lines below it in Google, about 150 signs
+  description:
+    en: >-
+      What randomised trials in Bangladesh and the Democratic Republic of the Congo found, how
+      the programme for Cameroon differs and what remains uncertain.
+    fr: >-
+      Ce que des essais randomisés au Bangladesh et en RD Congo ont montré, en quoi le programme
+      envisagé au Cameroun diffère et ce qui reste incertain.
+
+# ========================================================================================
+# Top of the page
+# ========================================================================================
+
+top:
+  title:
+    en: >-
+      What the evidence says and what it leaves open
+    fr: >-
+      Ce que disent les données et ce qu’elles laissent en suspens
+
+  introduction:
+    en: >-
+      The programme adapts two models tested in randomised trials. The version for Yaoundé is
+      simpler than both and still has to be tested.
+    fr: >-
+      Le programme adapte deux modèles évalués dans des essais randomisés. La version de Yaoundé
+      est plus simple que ces deux modèles et reste à évaluer.
+
+# ========================================================================================
+# Tested in two countries
+# ========================================================================================
+
+two_countries:
+  heading:
+    en: >-
+      Tested in two countries
+    fr: >-
+      Testés dans deux pays
+
+  text:
+    en: >-
+      Researchers led by Christine Marie George of Johns Hopkins University tested both
+      programmes. They have no agreement with Relieau Santé and have not endorsed it.
+    fr: >-
+      Des chercheurs réunis autour de Christine Marie George, de l’université Johns Hopkins, ont
+      testé les deux programmes. Ils n’ont conclu aucun accord avec Relieau Santé et ne lui ont
+      pas donné leur caution.
+
+  # Keep three of them. The last one is the proposed pilot
+  places:
+    - name:
+        en: >-
+          Bangladesh
+        fr: >-
+          Bangladesh
+      text:
+        en: >-
+          CHoBI7, two randomised trials in Dhaka between 2013 and 2019
+        fr: >-
+          CHoBI7, deux essais randomisés à Dhaka entre 2013 et 2019
+
+    - name:
+        en: >-
+          Democratic Republic of the Congo (DRC)
+        fr: >-
+          République démocratique du Congo (RDC)
+      text:
+        en: >-
+          PICHA7, one randomised trial in Bukavu from 2021 to 2023
+        fr: >-
+          PICHA7, un essai randomisé à Bukavu de 2021 à 2023
+
+    - name:
+        en: >-
+          Cameroon
+        fr: >-
+          Cameroun
+      text:
+        en: >-
+          Proposed pilot in Yaoundé, in preparation
+        fr: >-
+          Pilote envisagé à Yaoundé, en préparation
+
+  # The words on the map, and its description for screen readers
+  map:
+    dhaka:
+      city:
+        en: >-
+          Dhaka
+        fr: >-
+          Dhaka
+      country:
+        en: >-
+          Bangladesh
+        fr: >-
+          Bangladesh
+    bukavu:
+      city:
+        en: >-
+          Bukavu
+        fr: >-
+          Bukavu
+      country:
+        en: >-
+          DRC
+        fr: >-
+          RDC
+    yaounde:
+      city:
+        en: >-
+          Yaoundé
+        fr: >-
+          Yaoundé
+      country:
+        en: >-
+          Cameroon
+        fr: >-
+          Cameroun
+    description:
+      en: >-
+        Map from Africa to South Asia. Dhaka in Bangladesh and Bukavu in the Democratic Republic
+        of the Congo are marked as trial cities. Yaoundé in Cameroon is marked as the proposed
+        pilot location.
+      fr: >-
+        Carte allant de l’Afrique à l’Asie du Sud. Dhaka, au Bangladesh, et Bukavu, en
+        République démocratique du Congo, sont signalées comme villes des essais. Yaoundé, au
+        Cameroun, est signalée comme lieu du pilote envisagé.
+
+# ========================================================================================
+# The main result, on the dark ground
+# ========================================================================================
+
+results:
+  big_sentence:
+    en: >-
+      In the trial closest to this pilot, families reported 18% less diarrhoea.
+    fr: >-
+      Dans l’essai le plus proche de ce pilote, les familles ont déclaré 18 % de diarrhées en
+      moins.
+
+  its_source:
+    en: >-
+      Children under five in Bangladesh, with weekly messages and no home visits.[[chobi7b]]
+    fr: >-
+      Enfants de moins de cinq ans au Bangladesh, avec des messages chaque semaine et sans
+      visite à domicile.[[chobi7b]]
+
+  chart_title:
+    en: >-
+      Less diarrhoea reported among children under five over one year
+    fr: >-
+      Diarrhées déclarées en moins chez les enfants de moins de cinq ans sur un an
+
+  chart_subtitle:
+    en: >-
+      compared with standard advice
+    fr: >-
+      par rapport aux conseils habituels
+
+  # The numbers are percentages: the result, then the lower and the upper end of the 95% confidence interval
+  chart:
+    - label:
+        en: >-
+          Bangladesh (CHoBI7)[[chobi7b]]
+        fr: >-
+          Bangladesh (CHoBI7)[[chobi7b]]
+      text:
+        en: >-
+          Weekly messages, no home visits
+        fr: >-
+          Messages chaque semaine, sans visite à domicile
+      result: 18
+      from: 3
+      to: 31
+
+    - label:
+        en: >-
+          Bangladesh (CHoBI7)[[chobi7b]]
+        fr: >-
+          Bangladesh (CHoBI7)[[chobi7b]]
+      text:
+        en: >-
+          Weekly messages and two home visits
+        fr: >-
+          Messages chaque semaine et deux visites à domicile
+      result: 27
+      from: 13
+      to: 39
+
+    - label:
+        en: >-
+          DRC (PICHA7)[[picha7]]
+        fr: >-
+          RDC (PICHA7)[[picha7]]
+      text:
+        en: >-
+          Weekly messages and a home visit every three months
+        fr: >-
+          Messages chaque semaine et une visite à domicile tous les trois mois
+      result: 62
+      from: 54
+      to: 69
+
+  # The number takes the place of {v}, {lo} and {hi}
+  result_label:
+    en: >-
+      {v}% less
+    fr: >-
+      {v} % en moins
+
+  range_label:
+    en: >-
+      {lo} to {hi}%
+    fr: >-
+      {lo} à {hi} %
+
+  chart_note:
+    en: >-
+      Thin lines show 95% confidence intervals. The two results from Bangladesh did not differ
+      significantly. Caregivers reported the diarrhoea themselves and knew their group, so the
+      effects can look larger than they are.
+    fr: >-
+      Les traits fins montrent les intervalles de confiance à 95 %. Les deux résultats du
+      Bangladesh ne différaient pas de façon significative. Les accompagnants déclaraient
+      eux-mêmes les diarrhées et connaissaient leur groupe. Les effets peuvent donc paraître
+      plus importants qu’ils ne le sont.
+
+  table_title:
+    en: >-
+      Details of the three trials
+    fr: >-
+      Détails des trois essais
+
+  table_columns:
+    - en: >-
+        Study
+      fr: >-
+        Étude
+
+    - en: >-
+        Setting and participants
+      fr: >-
+        Lieu et participants
+
+    - en: >-
+        What households received
+      fr: >-
+        Ce que les ménages ont reçu
+
+    - en: >-
+        Diarrhoea, children under five
+      fr: >-
+        Diarrhée, moins de cinq ans
+
+    - en: >-
+        Other results
+      fr: >-
+        Autres résultats
+
+  table:
+    - study:
+        en: >-
+          Bangladesh, CHoBI7 mobile health trial, 2016 to 2019
+        fr: >-
+          Bangladesh, essai CHoBI7 avec messages téléphoniques, 2016 à 2019
+      source: chobi7b
+      cells:
+        - en: >-
+            Dhaka. 2,626 people in 769 households of diarrhoea patients.
+          fr: >-
+            Dhaka. 2 626 personnes dans 769 ménages de patients atteints de diarrhée.
+
+        - en: >-
+            Bedside session, handwashing station, covered vessel and one month of chlorine
+            tablets. Voice, text and interactive voice messages every week for
+            12 months.[[chobi7p]] One group also received two home visits in the first week.
+          fr: >-
+            Séance au chevet, dispositif de lavage des mains, récipient couvert et un mois de
+            comprimés de chlore. Messages vocaux, SMS et messages vocaux interactifs chaque
+            semaine pendant 12 mois.[[chobi7p]] Un groupe recevait en plus deux visites à
+            domicile la première semaine.
+
+        - en: >-
+            Prevalence ratio 0.82 (0.69 to 0.97) without home visits and 0.73 (0.61 to 0.87)
+            with two home visits, compared with standard advice.
+          fr: >-
+            Rapport de prévalence de 0,82 (0,69 à 0,97) sans visite à domicile et de 0,73
+            (0,61 à 0,87) avec deux visites, par rapport aux conseils habituels.
+
+        - en: >-
+            After 12 months, fewer children under two were stunted, 32% and 33% against 45%. No
+            significant difference among all children under five.
+          fr: >-
+            Après 12 mois, moins de retards de croissance chez les moins de deux ans, 32 % et
+            33 % contre 45 %. Pas de différence significative chez l’ensemble des moins de cinq
+            ans.
+
+    - study:
+        en: >-
+          DRC, PICHA7 trial, 2021 to 2023
+        fr: >-
+          RDC, essai PICHA7, 2021 à 2023
+      source: picha7
+      cells:
+        - en: >-
+            Bukavu. 2,334 people in 359 households of diarrhoea patients.
+          fr: >-
+            Bukavu. 2 334 personnes dans 359 ménages de patients atteints de diarrhée.
+
+        - en: >-
+            Session in the health facility, hygiene kit with covered vessel and handwashing
+            station, chlorine tablets. A voice call, a quiz call and two texts every week and a
+            home visit every three months, for 12 months.[[picha7p]]
+          fr: >-
+            Séance dans la formation sanitaire, kit d’hygiène avec récipient couvert et
+            dispositif de lavage des mains, comprimés de chlore. Pendant 12 mois, un appel
+            vocal, un appel avec quiz et deux SMS chaque semaine, et une visite à domicile tous
+            les trois mois.[[picha7p]]
+
+        - en: >-
+            Prevalence ratio 0.38 (0.31 to 0.46). The article’s abstract gives 0.39 (0.32 to
+            0.48), for all ages.
+          fr: >-
+            Rapport de prévalence de 0,38 (0,31 à 0,46). Le résumé de l’article donne 0,39
+            (0,32 à 0,48), tous âges confondus.
+
+        - en: >-
+            After 12 months, fewer children under five were stunted, 52% against 63%. No
+            significant difference among children under two. Fewer visits to a health facility
+            for diarrhoea, with an odds ratio of 0.44 (0.25 to 0.77).
+          fr: >-
+            Après 12 mois, moins de retards de croissance chez les moins de cinq ans, 52 %
+            contre 63 %. Pas de différence significative chez les moins de deux ans. Moins de
+            visites dans une formation sanitaire pour une diarrhée, avec un rapport de cotes de
+            0,44 (0,25 à 0,77).
+
+    - study:
+        en: >-
+          Bangladesh, CHoBI7 cholera trial, 2013 to 2014
+        fr: >-
+          Bangladesh, essai CHoBI7 sur le choléra, 2013 à 2014
+      source: chobi7a
+      cells:
+        - en: >-
+            Dhaka. 439 household contacts of cholera patients.
+          fr: >-
+            Dhaka. 439 contacts familiaux de patients atteints de choléra.
+
+        - en: >-
+            Handwashing and water-treatment programme for the seven days after the patient
+            reached hospital, with a home visit every day.
+          fr: >-
+            Programme de lavage des mains et de traitement de l’eau pendant les sept jours
+            suivant l’arrivée du patient à l’hôpital, avec une visite à domicile chaque jour.
+
+        - en: >-
+            Not the outcome measured.
+          fr: >-
+            Critère non étudié.
+
+        - en: >-
+            No contact tested in the programme group had cholera with symptoms, against 5% in
+            the comparison group. Infections with or without symptoms were 47% less frequent, a
+            difference that was not statistically significant.
+          fr: >-
+            Aucun contact testé dans le groupe ayant bénéficié du programme n’a eu de choléra
+            avec symptômes, contre 5 % dans le groupe de comparaison. Les infections avec ou
+            sans symptômes étaient moins fréquentes de 47 %, un écart qui n’était pas
+            statistiquement significatif.
+
+# ========================================================================================
+# What lasted for a year
+# ========================================================================================
+
+lasting:
+  heading:
+    en: >-
+      What lasted for a year
+    fr: >-
+      Ce qui a duré un an
+
+  paragraphs:
+    - en: >-
+        Handwashing lasted in both countries. After a year, observers in Bangladesh saw 44% of
+        people wash their hands with soap around food or after the toilet, against 31% with
+        standard advice.[[chobi7b]] In the DRC it was 48% against 7%.[[picha7]]
+      fr: >-
+        Le lavage des mains s’est maintenu dans les deux pays. Après un an, des observateurs au
+        Bangladesh ont vu 44 % des personnes se laver les mains au savon autour des repas ou
+        après les toilettes, contre 31 % avec les conseils habituels.[[chobi7b]] En RDC, cette
+        part était de 48 % contre 7 %.[[picha7]]
+
+    - en: >-
+        Clean water lasted in the DRC, where 85% of homes had stored water free of E. coli after
+        a year, against 48%.[[picha7]] It faded in Bangladesh, where families received chlorine
+        tablets for one month and were then asked to boil their water.[[chobi7b]] For this
+        reason, the pilot would add refills.
+      fr: >-
+        L’eau est restée propre en RDC. Après un an, 85 % des foyers y avaient une eau conservée
+        sans E. coli, contre 48 %.[[picha7]] Au Bangladesh, le gain s’est estompé. Les familles
+        y recevaient des comprimés de chlore pour un mois et devaient ensuite faire bouillir
+        leur eau.[[chobi7b]] C’est pourquoi le pilote ajouterait des recharges.
+
+  chart_title:
+    en: >-
+      Homes in Bangladesh with stored water free of E. coli
+    fr: >-
+      Foyers du Bangladesh dont l’eau conservée ne contenait pas d’E. coli
+
+  chart_subtitle:
+    en: >-
+      in % of homes tested
+    fr: >-
+      en % des foyers testés
+
+  programme:
+    en: >-
+      Programme without home visits
+    fr: >-
+      Programme sans visite à domicile
+
+  standard_advice:
+    en: >-
+      Standard advice
+    fr: >-
+      Conseils habituels
+
+  # The two numbers are percentages, for the programme and for standard advice. Screen readers read out the long text
+  chart:
+    - number: "1"
+      unit:
+        en: >-
+          week
+        fr: >-
+          semaine
+      long_text:
+        en: >-
+          After one week
+        fr: >-
+          Après une semaine
+      programme: 51
+      standard_advice: 8
+
+    - number: "1"
+      unit:
+        en: >-
+          month
+        fr: >-
+          mois
+      long_text:
+        en: >-
+          After one month
+        fr: >-
+          Après un mois
+      programme: 21
+      standard_advice: 9
+
+    - number: "3"
+      unit:
+        en: >-
+        fr: >-
+      long_text:
+        en: >-
+          After three months
+        fr: >-
+          Après trois mois
+      programme: 15
+      standard_advice: 12
+
+    - number: "6"
+      unit:
+        en: >-
+        fr: >-
+      long_text:
+        en: >-
+          After six months
+        fr: >-
+          Après six mois
+      programme: 9
+      standard_advice: 11
+
+    - number: "9"
+      unit:
+        en: >-
+        fr: >-
+      long_text:
+        en: >-
+          After nine months
+        fr: >-
+          Après neuf mois
+      programme: 20
+      standard_advice: 12
+
+    - number: "12"
+      unit:
+        en: >-
+          months
+        fr: >-
+          mois
+      long_text:
+        en: >-
+          After twelve months
+        fr: >-
+          Après douze mois
+      programme: 17
+      standard_advice: 14
+
+  chart_note:
+    en: >-
+      Unannounced home checks.[[chobi7b]] From the third month, the differences could be due to
+      chance.
+    fr: >-
+      Contrôles sans préavis à domicile.[[chobi7b]] À partir du troisième mois, les écarts
+      peuvent être dus au hasard.
+
+  other_heading:
+    en: >-
+      Other results
+    fr: >-
+      Autres résultats
+
+  other_results:
+    - title:
+        en: >-
+          Child growth
+        fr: >-
+          La croissance des enfants
+      text:
+        en: >-
+          Fewer young children were stunted after a year. It was 32% against 45% of children
+          under two in Bangladesh[[chobi7b]] and 52% against 63% of children under five in the
+          DRC.[[picha7]] The other age groups showed no significant difference.
+        fr: >-
+          Après un an, moins de jeunes enfants avaient un retard de croissance. C’était 32 %
+          contre 45 % des moins de deux ans au Bangladesh[[chobi7b]] et 52 % contre 63 % des
+          moins de cinq ans en RDC.[[picha7]] Les autres groupes d’âge ne montraient pas de
+          différence significative.
+
+    - title:
+        en: >-
+          Other illness
+        fr: >-
+          D’autres maladies
+      text:
+        en: >-
+          In the DRC, families went to a health facility for diarrhoea less often.[[picha7]]
+          Caregivers reported signs of chest infection for 4% of children under five, against
+          12%.[[picha7r]]
+        fr: >-
+          En RDC, les familles se sont moins souvent rendues dans une formation sanitaire pour
+          une diarrhée.[[picha7]] Des signes d’infection respiratoire ont été déclarés chez 4 %
+          des moins de cinq ans, contre 12 %.[[picha7r]]
+
+    - title:
+        en: >-
+          Habits after one week of support
+        fr: >-
+          Des habitudes après une semaine d’appui
+      text:
+        en: >-
+          In the first trial in Bangladesh, support ended after a week. Six to twelve months
+          later, 50% of people washed their hands with soap at a key moment, against
+          18%.[[chobi7s]]
+        fr: >-
+          Dans le premier essai au Bangladesh, l’appui prenait fin après une semaine. Six à
+          douze mois plus tard, 50 % des personnes se lavaient les mains au savon à un moment
+          clé, contre 18 %.[[chobi7s]]
+
+# ========================================================================================
+# How the Yaoundé version would differ
+# ========================================================================================
+
+yaounde:
+  heading:
+    en: >-
+      How the Yaoundé version would differ
+    fr: >-
+      En quoi la version de Yaoundé serait différente
+
+  paragraphs:
+    - en: >-
+        It would keep the bedside session, the supplies and the messages. It would send fewer
+        messages and use refills from pharmacies in place of coaching visits.
+      fr: >-
+        Elle garderait la séance au chevet, les produits et les messages. Elle enverrait moins
+        de messages et remplacerait les visites de conseil par des recharges en pharmacie.
+
+    - en: >-
+        A simpler version could reach many more families with the same money. In Bangladesh,
+        adding two home visits to the messages made no significant difference to
+        diarrhoea.[[chobi7b]] The pilot would compare the costs of four versions and the habits
+        seen at home. It could miss small differences.
+      fr: >-
+        Une version plus simple pourrait toucher bien plus de familles avec le même budget. Au
+        Bangladesh, l’ajout de deux visites à domicile aux messages n’a pas changé les diarrhées
+        de façon significative.[[chobi7b]] Le pilote comparerait les coûts de quatre versions et
+        les habitudes observées à la maison. De petits écarts pourraient lui échapper.
+
+  # The table. Its title is read out by screen readers
+  table_title:
+    en: >-
+      The proposed pilot beside the two programmes that were tested
+    fr: >-
+      Le pilote envisagé et les deux programmes testés
+
+  both_trials:
+    en: >-
+      Bangladesh and DRC
+    fr: >-
+      Bangladesh et RDC
+
+  table_columns:
+    - en: >-
+        Feature
+      fr: >-
+        Élément
+
+    - en: >-
+        Bangladesh (CHoBI7)
+      fr: >-
+        Bangladesh (CHoBI7)
+
+    - en: >-
+        DRC (PICHA7)
+      fr: >-
+        RDC (PICHA7)
+
+    - en: >-
+        Proposed pilot, Cameroon
+      fr: >-
+        Pilote envisagé, Cameroun
+
+  table:
+    - feature:
+        en: >-
+          Households
+        fr: >-
+          Ménages
+      bangladesh:
+        en: >-
+          In both trials, a child under five, a mobile phone and no running water at home
+        fr: >-
+          Dans les deux essais, un enfant de moins de cinq ans, un téléphone portable et pas
+          d’eau courante à domicile
+      drc:
+        en: >-
+          In both trials, a child under five, a mobile phone and no running water at home
+        fr: >-
+          Dans les deux essais, un enfant de moins de cinq ans, un téléphone portable et pas
+          d’eau courante à domicile
+      pilot:
+        en: >-
+          A child under five. No condition on water so far
+        fr: >-
+          Un enfant de moins de cinq ans. Aucune condition sur l’eau à ce stade
+
+    - feature:
+        en: >-
+          Container and handwashing station
+        fr: >-
+          Récipient et dispositif de lavage des mains
+      bangladesh:
+        en: >-
+          Supplied in both trials
+        fr: >-
+          Fournis dans les deux essais
+      drc:
+        en: >-
+          Supplied in both trials
+        fr: >-
+          Fournis dans les deux essais
+      pilot:
+        en: >-
+          Supplied to some, made at home by others
+        fr: >-
+          Fournis à certains ménages, fabriqués à la maison par les autres
+
+    - feature:
+        en: >-
+          Water treatment
+        fr: >-
+          Traitement de l’eau
+      bangladesh:
+        en: >-
+          Chlorine for one month, then boiling
+        fr: >-
+          Chlore pendant un mois, puis ébullition
+      drc:
+        en: >-
+          Chlorine tablets
+        fr: >-
+          Comprimés de chlore
+      pilot:
+        en: >-
+          Chlorine tablets, then refills by voucher
+        fr: >-
+          Comprimés de chlore, puis recharges avec un bon
+
+    - feature:
+        en: >-
+          Messages
+        fr: >-
+          Messages
+      bangladesh:
+        en: >-
+          Calls and texts every week for a year[[chobi7p]]
+        fr: >-
+          Appels et SMS chaque semaine pendant un an[[chobi7p]]
+      drc:
+        en: >-
+          Two calls and two texts every week for a year[[picha7p]]
+        fr: >-
+          Deux appels et deux SMS chaque semaine pendant un an[[picha7p]]
+      pilot:
+        en: >-
+          16 calls and texts over six months
+        fr: >-
+          16 appels et SMS sur six mois
+
+    - feature:
+        en: >-
+          Home visits
+        fr: >-
+          Visites à domicile
+      bangladesh:
+        en: >-
+          None, or two in the first week
+        fr: >-
+          Aucune, ou deux la première semaine
+      drc:
+        en: >-
+          Every three months
+        fr: >-
+          Une tous les trois mois
+      pilot:
+        en: >-
+          None for coaching. Checks in some homes for the study
+        fr: >-
+          Aucune pour conseiller. Des contrôles dans certains foyers pour l’étude
+
+  known_heading:
+    en: >-
+      What is known about these changes
+    fr: >-
+      Ce que l’on sait de ces changements
+
+  known:
+    - title:
+        en: >-
+          Vouchers
+        fr: >-
+          Les bons
+      text:
+        en: >-
+          In rural Malawi, about 30% of homes with monthly vouchers had chlorine in their water,
+          against 4% without. Use of the vouchers fell from 74% to 40% over 18 months.[[malawi]]
+          In the DRC, 75 of 132 households used a voucher for free tablets.[[voucher]]
+        fr: >-
+          En milieu rural au Malawi, environ 30 % des foyers qui recevaient des bons mensuels
+          avaient du chlore dans leur eau, contre 4 % sans bons. La part des bons utilisés est
+          passée de 74 % à 40 % en 18 mois.[[malawi]] En RDC, 75 ménages sur 132 ont utilisé un
+          bon pour des comprimés gratuits.[[voucher]]
+
+    - title:
+        en: >-
+          Home-made equipment
+        fr: >-
+          Le matériel fabriqué à la maison
+      text:
+        en: >-
+          In the last round of a small pilot in rural Bangladesh, 90% of households built a
+          handwashing station. After three months, 63% had chlorine in their stored
+          water.[[scaleup]]
+        fr: >-
+          Lors de la dernière phase d’un petit pilote en zone rurale au Bangladesh, 90 % des
+          ménages ont fabriqué un dispositif de lavage des mains. Après trois mois, 63 % avaient
+          du chlore dans leur eau conservée.[[scaleup]]
+
+    - title:
+        en: >-
+          A trial under way
+        fr: >-
+          Un essai en cours
+      text:
+        en: >-
+          A randomised trial in Bangladesh is testing a simpler programme with home-made
+          handwashing stations. It is due to end in December 2027 and had no results in December
+          2026.[[scale]]
+        fr: >-
+          Un essai randomisé au Bangladesh teste un programme plus simple, avec des dispositifs
+          de lavage des mains fabriqués à la maison. Il doit s’achever en décembre 2027 et
+          n’avait pas encore de résultats en décembre 2026.[[scale]]
+
+# ========================================================================================
+# Your own sections
+# ========================================================================================
+
+# To add a section to this page, write yes behind "show" and put your words in place of the examples.
+# It appears above the last section. For a second one, copy the lines from "- show" to the end.
+own_sections:
+  - show: no
+    heading:
+      en: >-
+        Heading
+      fr: >-
+        Titre
+    paragraphs:
+      - en: >-
+          The first paragraph. A link looks like [this](https://www.example.org).
+        fr: >-
+          Le premier paragraphe. Un lien s’écrit [ainsi](https://www.example.org).
+
+    points:
+      - title:
+          en: >-
+            A point
+          fr: >-
+            Un point
+        text:
+          en: >-
+            Its text
+          fr: >-
+            Son texte
+
+# ========================================================================================
+# What wider research says
+# ========================================================================================
+
+wider_research:
+  heading:
+    en: >-
+      What wider research says
+    fr: >-
+      Ce que dit la recherche au-delà de ces essais
+
+  text:
+    en: >-
+      Results outside hospitals vary. One review of 124 studies found less diarrhoea with
+      chlorination at home and with promotion of handwashing.[[wolf]] A working paper on
+      18 trials found fewer child deaths with water treatment.[[kremer]] Large trials in rural
+      Kenya and Zimbabwe found no reduction in diarrhoea.[[kenya]] [[shine]]
+    fr: >-
+      En dehors de l’hôpital, les résultats varient. Une revue de 124 études a trouvé moins de
+      diarrhées avec la chloration à domicile et avec la promotion du lavage des mains.[[wolf]]
+      Un document de travail sur 18 essais a trouvé moins de décès d’enfants avec le traitement
+      de l’eau.[[kremer]] De grands essais en milieu rural au Kenya et au Zimbabwe n’ont montré
+      aucune réduction des diarrhées.[[kenya]] [[shine]]
+
+  table_title:
+    en: >-
+      Details of these studies
+    fr: >-
+      Détails de ces études
+
+  table_description:
+    en: >-
+      Research on household water treatment and handwashing
+    fr: >-
+      Recherches sur le traitement de l’eau à domicile et le lavage des mains
+
+  table_columns:
+    - en: >-
+        Study
+      fr: >-
+        Étude
+
+    - en: >-
+        What it tested
+      fr: >-
+        Ce qui était testé
+
+    - en: >-
+        What it found
+      fr: >-
+        Ce qui a été observé
+
+  # "effect" sets the mark in front of the result: less, mixed or none
+  table:
+    - study:
+        en: >-
+          Review of 124 studies, 2022
+        fr: >-
+          Revue de 124 études, 2022
+      source: wolf
+      tested:
+        en: >-
+          Chlorine at home and promotion of handwashing
+        fr: >-
+          Chloration à domicile et promotion du lavage des mains
+      effect: less
+      result:
+        en: >-
+          Less diarrhoea
+        fr: >-
+          Moins de diarrhées
+      details:
+        en: >-
+          Risk 30% lower with promotion of handwashing. With chlorination, 19% to 34% lower,
+          depending on the water source.
+        fr: >-
+          Risque inférieur de 30 % avec la promotion du lavage des mains. Avec la chloration, il
+          est inférieur de 19 % à 34 % selon la source d’eau.
+
+    - study:
+        en: >-
+          Review of 18 trials, revised in 2026
+        fr: >-
+          Revue de 18 essais, révisée en 2026
+      source: kremer
+      tested:
+        en: >-
+          Water treatment in low-income settings
+        fr: >-
+          Traitement de l’eau dans des contextes à faible revenu
+      effect: less
+      result:
+        en: >-
+          Fewer deaths
+        fr: >-
+          Moins de décès
+      details:
+        en: >-
+          Odds of death before age five 24% lower, with a 95% interval from 7% to 37%. This is a
+          working paper.
+        fr: >-
+          Cote de décès avant cinq ans inférieure de 24 %, avec un intervalle à 95 % de 7 % à
+          37 %. Il s’agit d’un document de travail.
+
+    - study:
+        en: >-
+          WASH Benefits, Bangladesh, 2018
+        fr: >-
+          WASH Benefits, Bangladesh, 2018
+      source: luby
+      tested:
+        en: >-
+          Water, sanitation and handwashing in rural homes
+        fr: >-
+          Eau, assainissement et lavage des mains dans des foyers ruraux
+      effect: mixed
+      result:
+        en: >-
+          Mixed
+        fr: >-
+          Résultats contrastés
+      details:
+        en: >-
+          Less diarrhoea with handwashing and with all measures together. No significant
+          difference with chlorination alone.
+        fr: >-
+          Moins de diarrhées avec le lavage des mains et avec l’ensemble des mesures. Pas de
+          différence significative avec la chloration seule.
+
+    - study:
+        en: >-
+          WASH Benefits, Kenya, 2018 and SHINE, Zimbabwe, 2019
+        fr: >-
+          WASH Benefits, Kenya, 2018 et SHINE, Zimbabwe, 2019
+      source: kenya
+      second_source: shine
+      tested:
+        en: >-
+          Similar packages in rural homes
+        fr: >-
+          Mesures semblables dans des foyers ruraux
+      effect: none
+      result:
+        en: >-
+          No reduction
+        fr: >-
+          Aucune réduction
+      details:
+        en: >-
+          No reduction in diarrhoea. None of the three rural trials found that water and hygiene
+          measures improved child growth.
+        fr: >-
+          Aucune réduction des diarrhées. Dans aucun des trois essais ruraux, les mesures d’eau
+          et d’hygiène n’ont amélioré la croissance des enfants.
+
+# ========================================================================================
+# What remains uncertain
+# ========================================================================================
+
+uncertain:
+  heading:
+    en: >-
+      What remains uncertain
+    fr: >-
+      Ce qui reste incertain
+
+  points:
+    - title:
+        en: >-
+          The simpler version
+        fr: >-
+          Une version plus simple
+      text:
+        en: >-
+          No study has tested the version proposed for Yaoundé. It may achieve less than the
+          fuller programmes.
+        fr: >-
+          Aucune étude n’a testé la version envisagée à Yaoundé. Elle pourrait avoir moins
+          d’effet que les programmes plus complets.
+
+    - title:
+        en: >-
+          Whole packages
+        fr: >-
+          Des mesures groupées
+      text:
+        en: >-
+          Neither trial shows what the session, the supplies or the messages achieved on their
+          own.
+        fr: >-
+          Aucun des deux essais ne montre ce qu’apportent séparément la séance, les produits ou
+          les messages.
+
+    - title:
+        en: >-
+          Another city
+        fr: >-
+          Une autre ville
+      text:
+        en: >-
+          Water supply, crowding and health care differ between the three cities.
+        fr: >-
+          L’accès à l’eau, le nombre de personnes par logement et les soins diffèrent entre les
+          trois villes.

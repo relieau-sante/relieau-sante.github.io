@@ -1,0 +1,26 @@
+{%- comment -%}
+[words](https://www.example.org) in a text becomes a link. The address may hold one pair of brackets, as some DOIs do.
+{%- endcomment -%}
+{%- assign link_parts = _t | split: "](" -%}
+{%- assign link_left = link_parts[0] -%}
+{%- assign _t = "" -%}
+{%- for link_part in link_parts offset: 1 -%}
+  {%- assign link_ends = link_part | split: ")" -%}
+  {%- assign link_to = link_ends[0] -%}
+  {%- if link_to contains "(" -%}{%- assign link_to = link_to | append: ")" | append: link_ends[1] -%}{%- endif -%}
+  {%- assign link_kind = link_to | slice: 0, 7 -%}
+  {%- assign link_good = false -%}
+  {%- if link_kind == "https:/" or link_kind == "http://" or link_kind == "mailto:" -%}{%- if link_left contains "[" -%}{%- assign link_good = true -%}{%- endif -%}{%- endif -%}
+  {%- assign link_words = link_left | split: "[" | last -%}
+  {%- if link_to contains " " or link_words contains "]" -%}{%- assign link_good = false -%}{%- endif -%}
+  {%- if link_good -%}
+    {%- assign link_size = link_left.size | minus: link_words.size | minus: 1 -%}
+    {%- assign link_before = link_left | slice: 0, link_size -%}
+    {%- assign _t = _t | append: link_before | append: '<a href="' | append: link_to | append: '">' | append: link_words | append: "</a>" -%}
+    {%- assign link_start = link_to.size | plus: 1 -%}
+    {%- assign link_left = link_part | slice: link_start, link_part.size -%}
+  {%- else -%}
+    {%- assign link_left = link_left | append: "](" | append: link_part -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign _t = _t | append: link_left -%}

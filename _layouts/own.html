@@ -1,0 +1,11 @@
+---
+layout: base
+---
+{%- include vars.html -%}
+{%- comment -%} A page that the founders add themselves, see “Add a page” in the guide. Its words stand in its own file {%- endcomment -%}
+<div class="open"><h1>{{ page.title | escape }}</h1>{% if page.introduction %}<p class="lede">{{ page.introduction | escape }}</p>{% endif %}</div>
+<section class="run l first last"><span class="lead-in"></span>{% include drop-end.html %}
+  <div class="body own">
+{{ content }}
+  </div>
+</section>

@@ -1,0 +1,2 @@
+{%- comment -%} An element with one text. Without words it is left out: include e.html tag="p" class="note" x=h.top.notice {%- endcomment -%}
+{%- if include.x[page.lang] and include.x[page.lang] != "" -%}<{{ include.tag }}{% if include.class %} class="{{ include.class }}"{% endif %}{% if include.id %} id="{{ include.id }}"{% endif %}>{% include t.html x=include.x %}</{{ include.tag }}>{%- endif -%}

@@ -1,0 +1,303 @@
+# The page “About”
+# English https://relieau-sante.github.io/en/about.html
+# French  https://relieau-sante.github.io/fr/a-propos.html
+#
+# The easiest way to change these words: https://relieau-sante.github.io/edit/
+#
+# By hand: change the words below "en:" (English) and "fr:" (French). Any sign may stand in them.
+# Keep the spaces at the start of each line and leave the names that end with a colon as they are.
+# A text without words disappears from the page.
+
+
+# ========================================================================================
+# For search engines and shared links
+# ========================================================================================
+
+search_engines:
+  # The name in the browser tab and in Google, about 60 signs
+  title:
+    en: >-
+      The founders and the project | Relieau Santé
+    fr: >-
+      Les fondatrices et le projet | Relieau Santé
+
+  # The lines below it in Google, about 150 signs
+  description:
+    en: >-
+      Relieau Santé was founded by Camille Ray and Monica Wang to test whether prevention can
+      begin at hospital discharge and continue at home.
+    fr: >-
+      Relieau Santé a été fondée par Camille Ray et Monica Wang pour vérifier si la prévention
+      peut commencer à la sortie de l’hôpital et se poursuivre à la maison.
+
+# ========================================================================================
+# Top of the page
+# ========================================================================================
+
+top:
+  title:
+    en: >-
+      About Relieau Santé
+    fr: >-
+      À propos de Relieau Santé
+
+  introduction:
+    en: >-
+      After a hospital stay for diarrhoea, a family should go home with the means to prevent the
+      next episode. Relieau Santé was founded to test that idea carefully.
+    fr: >-
+      Après un séjour à l’hôpital pour une diarrhée, une famille devrait rentrer chez elle avec
+      les moyens de prévenir l’épisode suivant. Relieau Santé a été créée pour mettre cette idée
+      à l’épreuve avec rigueur.
+
+  name_of_the_organisation:
+    en: >-
+      “Relier” means to link in French and “eau” means water. The programme would link a
+      hospital, a home and a pharmacy.
+    fr: >-
+      Le nom réunit « relier » et « eau ». Le programme relierait un hôpital, un domicile et une
+      pharmacie.
+
+# ========================================================================================
+# The founders
+# ========================================================================================
+
+founders:
+  heading:
+    en: >-
+      The founders
+    fr: >-
+      Les fondatrices
+
+  # The short text is for the home page, the paragraphs are for the page “About”.
+  # The photo is a file in assets/photos. To add a person, copy all lines of one person.
+  people:
+    - name: Camille Ray
+      photo: camille-ray.webp
+      linkedin: https://www.linkedin.com/in/camilleray/
+      role:
+        en: >-
+          Programme Delivery & Government Lead
+        fr: >-
+          Responsable de la mise en œuvre et des relations avec les pouvoirs publics
+      short_text:
+        en: >-
+          Ten years in global health across 24 countries in Africa and Asia, with roles at USAID and
+          in the Peace Corps in Senegal.
+        fr: >-
+          Dix ans d’expérience en santé mondiale dans 24 pays d’Afrique et d’Asie, notamment à
+          l’USAID et avec le Peace Corps au Sénégal.
+      paragraphs:
+        - en: >-
+            With the Peace Corps in Senegal, Camille taught hygiene and helped families install
+            handwashing stations. She speaks French and has ten years of experience in global
+            health programmes across 24 countries in Africa and Asia.
+          fr: >-
+            Au Sénégal, avec le Peace Corps, Camille Ray a enseigné l’hygiène et aidé des
+            familles à installer des dispositifs de lavage des mains. Elle a dix ans
+            d’expérience dans des programmes de santé mondiale menés dans 24 pays d’Afrique et
+            d’Asie. Elle parle français.
+
+        - en: >-
+            At USAID, she led stakeholder engagement for the launch of MOMENTUM, a maternal and
+            child health initiative. In another role, she led the proposal for a US$38 million
+            research initiative on behaviour change, which USAID funded. She also helped expand
+            a programme from Nigeria to 12 West African countries.
+          fr: >-
+            À l’USAID, elle a piloté la concertation avec les parties prenantes pour le
+            lancement de MOMENTUM, une initiative de santé maternelle et infantile. Dans un
+            autre poste, elle a piloté la préparation d’un programme de recherche sur le
+            changement de comportement, financé par l’USAID à hauteur de 38 millions de dollars
+            US. Elle a aussi contribué à étendre un programme du Nigeria à 12 pays d’Afrique de
+            l’Ouest.
+
+        - en: >-
+            She would lead design, delivery and work with hospitals and government.
+          fr: >-
+            Elle dirigerait la conception, la mise en œuvre et le travail avec les hôpitaux et
+            les pouvoirs publics.
+
+    - name: Monica Wang
+      photo: monica-wang.webp
+      linkedin: https://www.linkedin.com/in/monica-w-profile/
+      role:
+        en: >-
+          Research, Evaluation & Cost-Effectiveness Lead
+        fr: >-
+          Responsable de la recherche, de l’évaluation et de l’analyse coût-efficacité
+      short_text:
+        en: >-
+          Former Australian Treasury economist with more than eight years in quantitative
+          research, public policy and social enterprise.
+        fr: >-
+          Ancienne économiste au Trésor australien. Plus de huit ans d’expérience en recherche
+          quantitative, en politiques publiques et en entrepreneuriat social.
+      paragraphs:
+        - en: >-
+            Monica is an applied economist and a former Australian Treasury official. She has
+            more than eight years of experience in quantitative research, public policy and
+            social enterprise.
+          fr: >-
+            Spécialiste d’économie appliquée et ancienne fonctionnaire du Trésor australien,
+            Monica Wang compte plus de huit ans d’expérience en recherche quantitative, en
+            politiques publiques et en entrepreneuriat social.
+
+        - en: >-
+            She co-founded Kua Coffee, a social enterprise working in Uganda that supported
+            microfinance for more than 400 women.
+          fr: >-
+            Elle a cofondé Kua Coffee, une entreprise sociale active en Ouganda qui a soutenu
+            des activités de microfinance au bénéfice de plus de 400 femmes.
+
+        - en: >-
+            She would lead research, evaluation and cost-effectiveness analysis.
+          fr: >-
+            Elle dirigerait la recherche, l’évaluation et l’analyse coût-efficacité.
+
+  note:
+    en: >-
+      Former employers and programmes are listed as professional experience. They have not
+      endorsed Relieau Santé.
+    fr: >-
+      Les anciens employeurs et programmes sont cités au titre de l’expérience professionnelle.
+      Ils n’ont pas donné leur caution à Relieau Santé.
+
+# ========================================================================================
+# The advisers
+# ========================================================================================
+
+# Write yes behind "show" to show this section. Ask each adviser first to agree to the exact words.
+# A quote may stay empty.
+advisers:
+  show: no
+
+  heading:
+    en: >-
+      Our advisers
+    fr: >-
+      Nos conseillers
+
+  people:
+    - name: Name of the adviser
+      role:
+        en: >-
+          Role, organisation
+        fr: >-
+          Fonction, organisation
+      quote:
+        en: >-
+        fr: >-
+
+  note:
+    en: >-
+      Advisers share their own views. Their employers have not endorsed Relieau Santé.
+    fr: >-
+      Les conseillers s’expriment en leur nom propre. Leurs employeurs n’ont pas donné leur
+      caution à Relieau Santé.
+
+  # Shown on the French page when there is a quote
+  note_on_quotes:
+    en: >-
+    fr: >-
+      Citations traduites de l’anglais.
+
+# ========================================================================================
+# Your own sections
+# ========================================================================================
+
+# To add a section to this page, write yes behind "show" and put your words in place of the examples.
+# It appears above the last section. For a second one, copy the lines from "- show" to the end.
+own_sections:
+  - show: no
+    heading:
+      en: >-
+        Heading
+      fr: >-
+        Titre
+    paragraphs:
+      - en: >-
+          The first paragraph. A link looks like [this](https://www.example.org).
+        fr: >-
+          Le premier paragraphe. Un lien s’écrit [ainsi](https://www.example.org).
+
+    points:
+      - title:
+          en: >-
+            A point
+          fr: >-
+            Un point
+        text:
+          en: >-
+            Its text
+          fr: >-
+            Son texte
+
+# ========================================================================================
+# Roles still open
+# ========================================================================================
+
+open_roles:
+  heading:
+    en: >-
+      Roles still open
+    fr: >-
+      Les rôles à pourvoir
+
+  text:
+    en: >-
+      We would like to know whether this idea would be useful in Yaoundé and what should change
+      before a protocol is submitted.
+    fr: >-
+      Nous aimerions savoir si cette idée serait utile à Yaoundé et ce qu’il faudrait changer
+      avant de soumettre un protocole.
+
+  points:
+    - title:
+        en: >-
+          An organisation in Cameroon
+        fr: >-
+          Une organisation au Cameroun
+      text:
+        en: >-
+          It would lead approvals, logistics and work with pharmacies alongside the founders.
+        fr: >-
+          Elle conduirait les démarches d’autorisation, la logistique et le travail avec les
+          pharmacies aux côtés des fondatrices.
+
+    - title:
+        en: >-
+          Research sponsor and principal investigator
+        fr: >-
+          Promoteur de la recherche et investigateur principal
+      text:
+        en: >-
+          The sponsor would be legally responsible for the study and the principal investigator
+          would lead it. Neither has been chosen.
+        fr: >-
+          Le promoteur serait juridiquement responsable de l’étude et l’investigateur principal
+          la dirigerait. Aucun des deux n’est encore choisi.
+
+    - title:
+        en: >-
+          Two hospitals in Yaoundé
+        fr: >-
+          Deux hôpitaux à Yaoundé
+      text:
+        en: >-
+          Their management would decide on the wards, the space and the time the sessions may
+          use.
+        fr: >-
+          Leur direction choisirait les services, l’espace et le temps accordés aux séances.
+
+    - title:
+        en: >-
+          Fiscal sponsor
+        fr: >-
+          Structure porteuse
+      text:
+        en: >-
+          This registered organisation, in Cameroon or elsewhere, would receive grants on behalf
+          of Relieau Santé.
+        fr: >-
+          Cet organisme enregistré, au Cameroun ou ailleurs, recevrait les subventions pour le
+          compte de Relieau Santé.

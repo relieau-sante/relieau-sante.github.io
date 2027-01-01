@@ -1,0 +1,13 @@
+{%- comment -%}
+**words** in a text become bold. The sign < marks the end of the text, because the text itself holds none any more.
+{%- endcomment -%}
+{%- assign bold_parts = _t | append: "<" | split: "**" -%}
+{%- assign _t = "" -%}
+{%- for bold_part in bold_parts -%}
+  {%- assign bold_odd = forloop.index0 | modulo: 2 -%}
+  {%- if bold_odd == 0 -%}{%- assign _t = _t | append: bold_part -%}
+  {%- elsif forloop.last -%}{%- assign _t = _t | append: "**" | append: bold_part -%}
+  {%- else -%}{%- assign _t = _t | append: "<strong>" | append: bold_part | append: "</strong>" -%}{%- endif -%}
+{%- endfor -%}
+{%- assign bold_end = _t.size | minus: 1 -%}
+{%- assign _t = _t | slice: 0, bold_end -%}

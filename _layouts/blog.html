@@ -1,0 +1,13 @@
+---
+layout: base
+---
+{%- include vars.html -%}{%- assign h = blog -%}{%- assign style = site.drawings[page.drawing].style -%}
+<div class="open with-pic" style="{{ style }}">{% include e.html tag="h1" x=h.top.title %}{% include e.html tag="p" class="lede" x=h.top.introduction %}</div>
+{% comment %} the three latest posts stand open, the older ones are folded, so that the page stays short {% endcomment %}
+{% include side.html %}<section class="run {{ side }} first last with-pic posts" style="{{ style }}"><span class="lead-in"></span>{% include picture.html %}{% include drop-end.html %}
+{% if posts.size == 0 %}{% include e.html tag="p" x=h.remarks.no_posts %}{% endif %}
+{% for k in posts limit: 3 %}{% include post.html at=k top=forloop.first %}
+{% endfor %}{% if posts.size > 3 %}<div class="older">{% include e.html tag="h2" x=h.remarks.older_posts %}{% for k in posts offset: 3 %}{% include post.html at=k older=true %}
+{% endfor %}</div>{% endif %}
+  {% include onward.html to="support" %}
+</section>

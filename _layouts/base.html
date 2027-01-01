@@ -1,0 +1,95 @@
+{%- include vars.html -%}
+{%- comment -%} The frame of every page: head, menu and foot. The page itself comes from the layout with its name {%- endcomment -%}
+{%- assign d = site.data[page.texts] -%}
+{%- if page.id == "notfound" -%}
+  {%- assign title = every.page_not_found.browser_title[l] -%}{%- assign description = every.page_not_found.description[l] -%}{%- assign h1 = every.page_not_found.heading[l] -%}
+{%- elsif d -%}
+  {%- assign title = d.search_engines.title[l] -%}{%- assign description = d.search_engines.description[l] -%}{%- assign h1 = d.top.title[l] -%}
+{%- else -%}
+  {%- capture title -%}{{ page.title }} | Relieau Santé{%- endcapture -%}{%- assign description = page.description | default: page.introduction -%}{%- assign h1 = page.title -%}
+{%- endif -%}
+{%- if d -%}
+  {%- capture file -%}{% unless page.id == "home" %}{{ site.addresses[page.id][i] }}.html{% endunless %}{%- endcapture -%}
+  {%- capture file_o -%}{% unless page.id == "home" %}{{ site.addresses[page.id][j] }}.html{% endunless %}{%- endcapture -%}
+  {%- capture other -%}../{{ o }}/{{ site.addresses[page.id][j] }}.html{%- endcapture -%}
+{%- elsif page.id == "notfound" -%}
+  {%- assign other = "/fr/index.html" -%}
+{%- else -%}
+  {%- capture file -%}{{ page.url | split: "/" | last }}{%- endcapture -%}{%- assign file_o = page.other_language -%}
+  {%- capture other -%}../{{ o }}/{{ page.other_language | default: "index.html" }}{%- endcapture -%}
+{%- endif -%}
+{%- capture at -%}{{ site.url }}/{{ l }}/{{ file }}{%- endcapture -%}
+{%- capture at_o -%}{{ site.url }}/{{ o }}/{{ file_o }}{%- endcapture -%}
+{%- assign light = page.light | default: "day1" -%}
+<!doctype html>
+<html lang="{{ l }}" class="no-js h-{{ light }}">
+<head>
+<meta charset="utf-8">
+{% include policy.html %}
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ title | escape }}</title>
+<meta name="description" content="{{ description | escape }}">
+<meta name="theme-color" content="{% if light == "night" %}#060F26{% else %}#CDE1FD{% endif %}">
+<meta name="robots" content="{% if page.id == "notfound" %}noindex{% else %}max-image-preview:large{% endif %}">
+<script>document.documentElement.classList.replace("no-js","js")</script>
+<link rel="preload" href="{{ files }}fonts/dm-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ files }}fonts/source-serif-4-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ files }}img/hills/{% if page.id == "home" %}street-{{ light }}{% elsif light == "night" %}night{% else %}day{% endif %}.svg" as="image" type="image/svg+xml">
+<link rel="stylesheet" href="{{ files }}css/site.css?v={{ site.version }}">
+{% include text-size.html %}
+<link rel="icon" href="{{ files }}img/favicon.svg?v={{ site.version }}" type="image/svg+xml">
+<link rel="icon" href="{{ files }}img/favicon-48.png?v={{ site.version }}" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="{{ files }}img/apple-touch-icon.png?v={{ site.version }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Relieau Santé">
+<meta property="og:locale" content="{% if l == "fr" %}fr_FR{% else %}en_GB{% endif %}">
+<meta property="og:title" content="{{ title | escape }}">
+<meta property="og:description" content="{{ description | escape }}">
+<meta name="twitter:card" content="summary_large_image">
+{% unless page.id == "notfound" %}<link rel="canonical" href="{{ at }}">
+{% if file_o %}<link rel="alternate" hreflang="en" href="{% if l == "en" %}{{ at }}{% else %}{{ at_o }}{% endif %}">
+<link rel="alternate" hreflang="fr" href="{% if l == "fr" %}{{ at }}{% else %}{{ at_o }}{% endif %}">
+<link rel="alternate" hreflang="x-default" href="{% if page.id == "home" %}{{ site.url }}/{% elsif l == "en" %}{{ at }}{% else %}{{ at_o }}{% endif %}">
+{% endif %}<meta property="og:url" content="{{ at }}">
+<meta property="og:image" content="{{ site.url }}/assets/img/{% if page.id == "home" or page.id == nil %}share-{{ l }}.png{% else %}share/{{ l }}-{{ page.id }}.jpg{% endif %}">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ h1 | escape }}">
+{% if page.id == "blog" %}<link rel="alternate" type="application/atom+xml" title="{{ title | escape }}" href="feed.xml">
+{% endif %}<script type="application/ld+json">{% if page.id == "home" %}{% include described.html home=true %}{% else %}{% include described.html %}{% endif %}</script>
+{% endunless %}</head>
+<body>
+<a class="skip" href="#main">{{ every.controls.skip_to_content[l] | escape }}</a>
+{% if page.sprite %}<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+{%- case page.id -%}{%- when "home" -%}{%- include art/sprite-home.html -%}{%- when "how" -%}{%- include art/sprite-how.html -%}{%- when "evidence" -%}{%- include art/sprite-evidence.html -%}{%- when "pilot" -%}{%- include art/sprite-pilot.html -%}{%- when "about" -%}{%- include art/sprite-about.html -%}{%- when "blog" -%}{%- include art/sprite-blog.html -%}{%- when "support" -%}{%- include art/sprite-support.html -%}{%- endcase -%}
+</svg>{% endif %}
+<header class="top">
+  <a class="logo" href="{{ here }}index.html" aria-label="{{ every.controls.to_the_home_page[l] | escape }}">{% include art/logo.html %}</a>
+  <a class="lang-now" href="{{ other }}" hreflang="{{ o }}" lang="{{ o }}" data-lang><span class="vh">{{ every.controls.other_language[l] | escape }}</span><span aria-hidden="true">{{ o | upcase }}</span></a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><b aria-hidden="true"></b>{{ every.controls.menu[l] | escape }}</button>
+  <nav id="nav" aria-label="{{ every.controls.main_menu[l] | escape }}">
+    <ul>
+      {% assign entries = "how,evidence,pilot,about" | split: "," %}{% if posts.size > 0 %}{% assign entries = entries | push: "blog" %}{% endif %}{% for k in entries %}<li><a href="{{ here }}{{ site.addresses[k][i] }}.html"{% if k == page.id %} aria-current="page"{% elsif k == page.within %} aria-current="true"{% endif %}>{% assign w = every.menu[k] %}{% include t.html x=w %}</a></li>
+      {% endfor %}<li class="go"><a href="{{ here }}{{ site.addresses.support[i] }}.html"{% if page.id == "support" %} aria-current="page"{% endif %}>{% include t.html x=every.menu.support %}</a></li>
+      <li class="lang"><span class="vh">{{ every.controls.language[l] | escape }}</span>{% if l == "en" %}<span aria-current="true"><span class="vh">English</span><span aria-hidden="true">EN</span></span><i aria-hidden="true">/</i><a href="{{ other }}" hreflang="fr" lang="fr" data-lang><span class="vh">{{ every.controls.other_language[l] | escape }}</span><span aria-hidden="true">FR</span></a>{% else %}<a href="{{ other }}" hreflang="en" lang="en" data-lang><span class="vh">{{ every.controls.other_language[l] | escape }}</span><span aria-hidden="true">EN</span></a><i aria-hidden="true">/</i><span aria-current="true"><span class="vh">Français</span><span aria-hidden="true">FR</span></span>{% endif %}</li>
+    </ul>
+    {% include size.html shown=true %}
+  </nav>
+  {% include size.html %}
+</header>
+<main id="main" data-card="{{ every.source_card.open[l] | escape }}|{{ every.source_card.free[l] | escape }}|{{ every.source_card.see_in_list[l] | escape }}|{{ every.source_card.close[l] | escape }}">
+{{ content }}
+</main>
+<footer class="foot{% unless page.id == "home" %} apart{% endunless %}">
+  <div class="grid">
+    <div><a class="logo" href="{{ here }}index.html" aria-label="{{ every.controls.to_the_home_page[l] | escape }}">{% include art/logo.html %}</a>{% include e.html tag="p" x=every.foot.about %}</div>
+    <nav aria-label="{{ every.foot.pages[l] | escape }}"><h2>{% include t.html x=every.foot.pages %}</h2><ul>
+      {% assign entries = entries | push: "support" %}{% for k in entries %}<li><a href="{{ here }}{{ site.addresses[k][i] }}.html">{% assign w = every.menu[k] %}{% include t.html x=w %}</a></li>{% endfor %}{% for q in site.pages %}{% if q.layout == "own" and q.lang == l %}<li><a href="/{{ l }}/{{ q.url | split: "/" | last }}">{{ q.title | escape }}</a></li>{% endif %}{% endfor %}</ul></nav>
+    <div><h2>{% include t.html x=every.foot.contact %}</h2><ul>
+      <li><a href="{{ settings.booking_link }}" rel="noopener">{% include t.html x=every.foot.book %}</a></li>
+      <li>{% if settings.email %}{% include mail.html %}{% else %}<a href="{{ here }}{{ site.addresses.support[i] }}.html#contact">{% include t.html x=every.foot.write %}</a>{% endif %}</li></ul></div>
+  </div>
+  <p class="small">{% capture day %}{% include date.html %}{% endcapture %}{% assign w = every.foot.updated[l] | escape | replace: "{date}", day %}{{ w }}<!-- --> {% include t.html x=every.foot.small_print %}&ensp;<span><a href="{{ here }}{{ site.addresses.sources[i] }}.html">{% include t.html x=every.menu.sources %}</a> <a href="{{ here }}{{ site.addresses.sources[i] }}.html#site">{% include t.html x=every.foot.accessibility %}</a></span></p>
+</footer>
+<script src="{{ files }}js/site.js?v={{ site.version }}" defer></script>
+</body>
+</html>

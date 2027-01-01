@@ -1,0 +1,65 @@
+---
+layout: base
+---
+{%- include vars.html -%}{%- assign h = site.data.home -%}
+<div class="hero"><i class="sky"></i>
+  <div class="say">{% include e.html tag="h1" x=h.top.title %}
+    {% include e.html tag="p" class="intro" x=h.top.introduction %}
+    {% if h.top.notice[l] != "" %}<p class="state">{% include drop.html %}{% include t.html x=h.top.notice %}</p>{% endif %}
+    <div class="btns">{% if h.top.button[l] != "" %}<a class="btn" href="{{ site.addresses.how[i] }}.html">{% include t.html x=h.top.button %}</a>{% endif %}{% if h.top.link[l] != "" %}<a class="more" href="{{ site.addresses.support[i] }}.html">{% include t.html x=h.top.link %}</a>{% endif %}</div></div>
+  <section class="strip" aria-labelledby="strip-h"><i class="hills"></i>
+    <h2 class="vh" id="strip-h">{% include t.html x=h.steps.heading %}</h2>
+    {% comment %} wide screens show the whole street, narrow ones let the reader follow it to the side {% endcomment %}
+    <div class="along" role="group" aria-labelledby="strip-h" tabindex="0">
+      {% include street.html line=true %}
+      <ol class="four">{% for s in h.steps.captions %}<li>{% include e.html tag="h3" x=s.title %}{% include e.html tag="p" x=s.text %}</li>{% endfor %}</ol>
+    </div>
+    {% comment %} the words of the story. site.js shows them in the place of the four captions {% endcomment %}
+    {% assign f = h.family_day %}<div class="told" hidden><div class="hours"><input type="range" min="1" max="{{ f.scenes | size }}" value="1" aria-label="{{ f.choose_an_hour[l] | escape }}"><button type="button" data-words="{{ f.pause[l] | escape }}|{{ f.go_on[l] | escape }}|{{ f.watch_again[l] | escape }}">{% include t.html x=f.pause %}</button><button type="button">{% include t.html x=f.next %}</button><button type="button">{% include t.html x=f.close %}</button></div>
+      {% comment %} data-ms: the time in which the words can be read at an easy pace. --x: on wide screens the words begin below the scene that they are about {% endcomment %}
+      {% assign places = "46,25,0,0,25,46,46,46,46,60,46,46,0" | split: "," %}<ol>{% for s in f.scenes %}{% assign x = places[forloop.index0] %}{% capture both %}{{ s.time[l] }} {{ s.text[l] }}{% endcapture %}<li data-ms="{{ both | size | times: 50 | plus: 500 }}"{% if x and x != "0" %} style="--x:{{ x }}%"{% endif %}><b>{% include t.html x=s.time %}</b> <span>{% include t.html x=s.text %}</span>{% if forloop.last %} <a class="more" href="{{ site.addresses.pilot[i] }}.html#measures">{% include t.html x=f.link_at_the_end %}</a>{% endif %}</li>{% endfor %}</ol><p class="vh" aria-live="polite"></p></div>
+    <div class="cap">{% include e.html tag="p" x=every.notices.drawing %}<p class="tell" data-story hidden><button class="play" type="button" data-hash="{% if l == "fr" %}journee{% else %}day{% endif %}">{% include t.html x=f.button %}</button></p></div>
+  </section>
+</div>
+
+{% assign s = h.at_home %}{% include side.html %}<section class="run {{ side }} first"><span class="lead-in"></span>
+  {% include e.html tag="p" class="big" x=s.big_sentence %}{% include e.html tag="p" class="note" x=s.its_source %}
+  <div class="two gap">
+    <div class="body">{% include e.html tag="h2" x=s.heading %}{% for p in s.paragraphs %}{% include e.html tag="p" x=p %}{% endfor %}</div>
+    <figure class="fig">{% include e.html tag="h3" x=s.chart_title %}
+      <ul class="hund">{% for r in s.chart %}<li>{% include drops.html number=r.number %}<p><b>{{ r.number }}</b> <span>{% include t.html x=r.text %} <small>{% include t.html x=r.place %}</small></span></p></li>{% endfor %}</ul>
+      {% include e.html tag="figcaption" x=s.chart_note %}</figure>
+  </div>
+</section>
+
+{% assign s = h.earlier_trials %}{% include side.html %}<section class="run {{ side }}">
+  <div class="two">
+    <div class="body">{% include e.html tag="h2" x=s.heading %}{% for p in s.paragraphs %}{% include e.html tag="p" x=p %}{% endfor %}<p><a class="more" href="{{ site.addresses.evidence[i] }}.html">{% include t.html x=s.link %}</a></p></div>
+    <figure class="fig">{% include e.html tag="h3" x=s.chart_title %}{% include chart-year.html data=s %}{% include e.html tag="figcaption" x=s.chart_note %}</figure>
+  </div>
+</section>
+
+{% assign s = h.the_pilot %}{% include side.html %}<section class="run {{ side }}">
+  <div class="two">
+    <div>{% include e.html tag="h2" x=s.heading %}{% include e.html tag="p" x=s.text %}<ul class="ticks">{% for p in s.questions %}{% include e.html tag="li" x=p %}{% endfor %}</ul>{% include e.html tag="p" class="note" x=s.limit %}</div>
+    <div><dl class="spec">{% for p in s.facts %}<div><dt>{% include t.html x=p.title %}</dt><dd>{% include t.html x=p.text %}</dd></div>{% endfor %}</dl>
+      {% include e.html tag="p" class="prelim" x=every.notices.plans %}
+      <p><a class="more" href="{{ site.addresses.pilot[i] }}.html">{% include t.html x=s.link %}</a></p></div>
+  </div>
+</section>
+{% include own-sections.html list=h.own_sections %}
+{% include side.html %}<section class="run {{ side }} last">{% include drop-end.html %}
+  <div class="two even">
+    <div>{% assign s = h.where_we_are %}{% include e.html tag="h2" x=s.heading %}{% include e.html tag="h3" x=s.ready_heading %}<ul class="todo">{% for p in s.ready %}<li>{% include mark.html full=true %}{% include t.html x=p %}</li>{% endfor %}</ul>
+  {% include e.html tag="h3" x=s.needed_heading %}<ul class="todo">{% for p in s.needed %}<li>{% include mark.html %}{% include t.html x=p %}</li>{% endfor %}</ul>{% if posts.size > 0 and s.link[l] != "" %}<p><a class="more" href="{{ site.addresses.blog[i] }}.html">{% include t.html x=s.link %}</a></p>{% endif %}</div>
+    <div>{% include e.html tag="h2" x=h.founders.heading %}<div class="people one">{% for p in about.founders.people %}{% include person.html person=p %}{% endfor %}</div>
+      <p><a class="more" href="{{ site.addresses.about[i] }}.html">{% include t.html x=h.founders.link %}</a></p></div>
+  </div>
+</section>
+
+<section class="close navy">
+  <div class="in">
+    <div>{% include e.html tag="h2" x=h.last_box.heading %}{% include e.html tag="p" x=h.last_box.text %}</div>
+    <div class="btns"><a class="btn" href="{{ settings.booking_link }}" rel="noopener">{% include t.html x=h.last_box.button %}<span class="vh"> ({{ every.controls.opens_calendly[l] | escape }})</span></a><a class="more" href="{{ site.addresses.support[i] }}.html">{% include t.html x=h.last_box.link %}</a></div>
+  </div>
+</section>

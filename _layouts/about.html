@@ -1,0 +1,21 @@
+---
+layout: base
+---
+{%- include vars.html -%}{%- assign h = about -%}{%- assign style = site.drawings[page.drawing].style -%}
+<div class="open with-pic" style="{{ style }}">{% include e.html tag="h1" x=h.top.title %}{% include e.html tag="p" class="lede" x=h.top.introduction %}{% include e.html tag="p" class="note" x=h.top.name_of_the_organisation %}</div>
+{% assign s = h.founders %}{% include side.html %}<section class="run {{ side }} first with-pic" style="{{ style }}"><span class="lead-in"></span>{% include picture.html %}
+  {% include e.html tag="h2" x=s.heading %}
+  <div class="people">{% for p in s.people %}{% include person.html person=p full=true %}{% endfor %}</div>
+  {% include e.html tag="p" class="note" x=s.note %}
+</section>
+{% assign s = h.advisers %}{% if s.show %}{% include side.html %}<section class="run {{ side }}" id="advisers">
+  {% include e.html tag="h2" x=s.heading %}
+  {% assign quoted = false %}<ul class="points half">{% for p in s.people %}<li><h3>{{ p.name | escape }}</h3>{% include e.html tag="p" x=p.role %}{% if p.quote[l] and p.quote[l] != "" %}{% assign quoted = true %}<blockquote>{% if l == "fr" %}«&nbsp;{% include t.html x=p.quote %}&nbsp;»{% else %}“{% include t.html x=p.quote %}”{% endif %}</blockquote>{% endif %}</li>{% endfor %}</ul>
+  <p class="note">{% include t.html x=s.note %}{% if quoted and s.note_on_quotes[l] != "" %} {% include t.html x=s.note_on_quotes %}{% endif %}</p>
+</section>{% endif %}
+{% include own-sections.html list=h.own_sections %}
+{% assign s = h.open_roles %}{% include side.html %}<section class="run {{ side }} last" id="roles">{% include drop-end.html %}
+  <div class="two">{% include e.html tag="h2" x=s.heading %}<div class="body">{% include e.html tag="p" x=s.text %}</div></div>
+  <div class="gap">{% include points.html list=s.points class="half vacant" %}</div>
+  {% include onward.html to="support" %}
+</section>

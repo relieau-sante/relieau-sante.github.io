@@ -1,0 +1,787 @@
+# The home page
+# English https://relieau-sante.github.io/en/
+# French  https://relieau-sante.github.io/fr/
+#
+# The easiest way to change these words: https://relieau-sante.github.io/edit/
+#
+# By hand: change the words below "en:" (English) and "fr:" (French). Any sign may stand in them.
+# Keep the spaces at the start of each line and leave the names that end with a colon as they are.
+# A text without words disappears from the page.
+
+
+# ========================================================================================
+# For search engines and shared links
+# ========================================================================================
+
+search_engines:
+  # The name in the browser tab and in Google, about 60 signs
+  title:
+    en: >-
+      Relieau Santé | Preventing diarrhoea after hospital in Cameroon
+    fr: >-
+      Relieau Santé | Prévenir les diarrhées après l’hôpital
+
+  # The lines below it in Google, about 150 signs
+  description:
+    en: >-
+      A pilot in preparation in Yaoundé, Cameroon. Families would leave hospital with soap,
+      chlorine tablets and practical advice to help prevent diarrhoea at home.
+    fr: >-
+      Un projet pilote en préparation à Yaoundé, au Cameroun. Les familles quitteraient
+      l’hôpital avec du savon, des comprimés de chlore et des conseils pratiques.
+
+# ========================================================================================
+# Top of the page
+# ========================================================================================
+
+top:
+  title:
+    en: >-
+      Prevention should go home with the patient.
+    fr: >-
+      La prévention ne devrait pas s’arrêter à la sortie de l’hôpital.
+
+  introduction:
+    en: >-
+      We are preparing a pilot in Yaoundé, Cameroon, to help families keep diarrhoea from coming
+      back after a hospital stay.
+    fr: >-
+      Nous préparons un projet pilote à Yaoundé, au Cameroun, pour aider les familles à éviter
+      le retour de la diarrhée après l’hôpital.
+
+  notice:
+    en: >-
+      Enrolment has not opened.
+    fr: >-
+      Les inscriptions ne sont pas ouvertes.
+
+  button:
+    en: >-
+      See how it would work
+    fr: >-
+      Voir le fonctionnement
+
+  link:
+    en: >-
+      Support us
+    fr: >-
+      Nous soutenir
+
+# ========================================================================================
+# The four captions under the street
+# ========================================================================================
+
+steps:
+  # Read out by screen readers only
+  heading:
+    en: >-
+      How it would work
+    fr: >-
+      Comment cela fonctionnerait
+
+  # Keep four of them. Each stands below its place in the drawing
+  captions:
+    - title:
+        en: >-
+          In hospital
+        fr: >-
+          À l’hôpital
+      text:
+        en: >-
+          A health promoter would explain safe water and handwashing with a picture guide.
+        fr: >-
+          Un agent de promotion de la santé expliquerait comment traiter l’eau et se laver les
+          mains, à l’aide d’un guide illustré.
+
+    - title:
+        en: >-
+          Going home
+        fr: >-
+          Retour à la maison
+      text:
+        en: >-
+          Families would leave with soap and chlorine tablets. Some would receive a covered
+          container and a handwashing station. Others would learn to make them.
+        fr: >-
+          Les familles repartiraient avec du savon et des comprimés de chlore. Certaines
+          recevraient un récipient couvert et un dispositif de lavage des mains, d’autres
+          apprendraient à les fabriquer.
+
+    - title:
+        en: >-
+          Continued support
+        fr: >-
+          Accompagnement
+      text:
+        en: >-
+          Voice and text messages would arrive on a basic mobile phone.
+        fr: >-
+          Des messages vocaux et des SMS arriveraient sur un téléphone ordinaire.
+
+    - title:
+        en: >-
+          Collecting refills
+        fr: >-
+          Recharges
+      text:
+        en: >-
+          With an electronic voucher, the family would collect more chlorine tablets from a
+          pharmacy.
+        fr: >-
+          Avec un bon électronique, la famille retirerait d’autres comprimés de chlore en
+          pharmacie.
+
+# ========================================================================================
+# A family’s day, the film in the drawing
+# ========================================================================================
+
+family_day:
+  button:
+    en: >-
+      Watch a family’s day
+    fr: >-
+      La journée d’une famille
+
+  pause:
+    en: >-
+      Pause
+    fr: >-
+      Pause
+
+  go_on:
+    en: >-
+      Go on
+    fr: >-
+      Continuer
+
+  watch_again:
+    en: >-
+      Watch again
+    fr: >-
+      Revoir
+
+  next:
+    en: >-
+      Next
+    fr: >-
+      Suivant
+
+  choose_an_hour:
+    en: >-
+      Choose an hour of the story
+    fr: >-
+      Choisir une heure de l’histoire
+
+  close:
+    en: >-
+      Close
+    fr: >-
+      Fermer
+
+  link_at_the_end:
+    en: >-
+      What the pilot would measure
+    fr: >-
+      Ce que le pilote mesurerait
+
+  # Keep all 13, because each one belongs to a movement in the drawing
+  scenes:
+    - time:
+        en: >-
+          Before
+        fr: >-
+          Avant
+      text:
+        en: >-
+          The family keeps its water in an open bucket.
+        fr: >-
+          La famille garde son eau dans un seau ouvert.
+
+    - time:
+        en: >-
+          06:20
+        fr: >-
+          6 h 20
+      text:
+        en: >-
+          The child has diarrhoea. His mother takes him to hospital.
+        fr: >-
+          L’enfant a la diarrhée. Sa mère l’emmène à l’hôpital.
+
+    - time:
+        en: >-
+          08:30
+        fr: >-
+          8 h 30
+      text:
+        en: >-
+          A doctor treats him.
+        fr: >-
+          Un médecin le soigne.
+
+    - time:
+        en: >-
+          A few days later
+        fr: >-
+          Quelques jours plus tard
+      text:
+        en: >-
+          A health promoter would explain safe water and handwashing.
+        fr: >-
+          Un agent expliquerait comment traiter l’eau et se laver les mains.
+
+    - time:
+        en: >-
+          15:00
+        fr: >-
+          15 h 00
+      text:
+        en: >-
+          This family would go home with soap, chlorine tablets and a container.
+        fr: >-
+          Cette famille repartirait avec du savon, des comprimés de chlore et un récipient.
+
+    - time:
+        en: >-
+          17:00
+        fr: >-
+          17 h 00
+      text:
+        en: >-
+          At home, they would treat the water and keep it covered.
+        fr: >-
+          À la maison, elle traiterait l’eau et la garderait couverte.
+
+    - time:
+        en: >-
+          18:00
+        fr: >-
+          18 h 00
+      text:
+        en: >-
+          Everyone would wash hands with soap before eating.
+        fr: >-
+          Chacun se laverait les mains au savon avant de manger.
+
+    - time:
+        en: >-
+          18:30
+        fr: >-
+          18 h 30
+      text:
+        en: >-
+          A phone message would remind them.
+        fr: >-
+          Un message sur le téléphone rappellerait ces gestes.
+
+    - time:
+        en: >-
+          20:30
+        fr: >-
+          20 h 30
+      text:
+        en: >-
+          They would drink the treated water.
+        fr: >-
+          La famille boirait l’eau traitée.
+
+    - time:
+        en: >-
+          Weeks later
+        fr: >-
+          Quelques semaines plus tard
+      text:
+        en: >-
+          The mother would collect more tablets with an electronic voucher.
+        fr: >-
+          Avec un bon électronique, la mère retirerait d’autres comprimés.
+
+    - time:
+        en: >-
+          After three months
+        fr: >-
+          Après trois mois
+      text:
+        en: >-
+          A visitor would test the water for chlorine.
+        fr: >-
+          Un enquêteur vérifierait si l’eau contient du chlore.
+
+    - time:
+        en: >-
+          The goal
+        fr: >-
+          Le but
+      text:
+        en: >-
+          Less diarrhoea, as families in similar programmes in Bangladesh and the Democratic
+          Republic of the Congo reported.
+        fr: >-
+          Moins de diarrhées, comme l’ont déclaré des familles suivies par des programmes
+          semblables au Bangladesh et en République démocratique du Congo.
+
+    - time:
+        en: >-
+          Now
+        fr: >-
+          Aujourd’hui
+      text:
+        en: >-
+          We are preparing a pilot in Yaoundé to find out whether families keep these habits.
+        fr: >-
+          Nous préparons un projet pilote à Yaoundé pour savoir si les familles gardent ces
+          habitudes.
+
+# ========================================================================================
+# What families go home to
+# ========================================================================================
+
+at_home:
+  big_sentence:
+    en: >-
+      In Cameroon, diarrhoea still kills about 18 children under five every day.
+    fr: >-
+      Au Cameroun, la diarrhée tue encore environ 18 enfants de moins de cinq ans chaque jour.
+
+  its_source:
+    en: >-
+      United Nations estimate for 2024.[[igme]]
+    fr: >-
+      Estimation des Nations unies pour 2024.[[igme]]
+
+  heading:
+    en: >-
+      What families go home to
+    fr: >-
+      Ce que les familles retrouvent à la maison
+
+  paragraphs:
+    - en: >-
+        A hospital can treat an episode in a few days, but the risk continues at home. In a
+        review of studies from resource-poor countries, 3.2% of children admitted with diarrhoea
+        died within six months of going home. Half of the deaths came within about three
+        weeks.[[pdm]]
+      fr: >-
+        Un hôpital peut traiter un épisode en quelques jours, mais le risque continue à la
+        maison. Dans une revue d’études menées dans des pays à faibles ressources, 3,2 % des
+        enfants hospitalisés pour une diarrhée sont morts dans les six mois suivant leur retour
+        à la maison. La moitié des décès sont survenus en trois semaines environ.[[pdm]]
+
+    - en: >-
+        Families return to the same water, the same container and the same place to wash hands.
+        In December 2026, we found no project in Cameroon that supports them at this point.
+      fr: >-
+        Les familles retrouvent la même eau, le même récipient et le même endroit où se laver
+        les mains. En décembre 2026, nous n’avons trouvé au Cameroun aucun projet qui les
+        accompagne à ce moment-là.
+
+  chart_title:
+    en: >-
+      Drinking water at home
+    fr: >-
+      L’eau de boisson à la maison
+
+  # The number decides how many of the 100 drops are dark
+  chart:
+    - number: 28
+      text:
+        en: >-
+          of every 100 households whose water was tested had E. coli or other coliforms in it
+        fr: >-
+          ménages sur 100 dont l’eau a été testée avaient une eau contenant E. coli ou d’autres
+          coliformes
+      place:
+        en: >-
+          Yaoundé in 2021
+        fr: >-
+          Yaoundé en 2021
+
+    - number: 77
+      text:
+        en: >-
+          of every 100 households did not treat their drinking water
+        fr: >-
+          ménages sur 100 ne traitaient pas leur eau de boisson
+      place:
+        en: >-
+          Yaoundé and Douala in 2018
+        fr: >-
+          Yaoundé et Douala en 2018
+
+  chart_note:
+    en: >-
+      National surveys.[[eds]] [[enace]] The water test covered a small sample of households and
+      cannot tell where the water became contaminated.
+    fr: >-
+      Enquêtes nationales.[[eds]] [[enace]] Le test de l’eau a porté sur un petit échantillon de
+      ménages. Il ne permet pas de savoir où l’eau a été contaminée.
+
+# ========================================================================================
+# What earlier trials found
+# ========================================================================================
+
+earlier_trials:
+  heading:
+    en: >-
+      What earlier trials found
+    fr: >-
+      Ce qu’ont montré les essais précédents
+
+  paragraphs:
+    - en: >-
+        Randomised trials tested similar programmes in Bangladesh (CHoBI7) and the Democratic
+        Republic of the Congo (DRC, PICHA7). Both programmes began in a health facility. Voice
+        and text messages followed every week for a year.
+      fr: >-
+        Des essais randomisés ont testé des programmes semblables au Bangladesh (CHoBI7) et en
+        République démocratique du Congo (RDC, PICHA7). Les deux programmes commençaient dans
+        une formation sanitaire. Des appels et des SMS suivaient chaque semaine pendant un an.
+
+    - en: >-
+        In both countries, families reported less diarrhoea among children under five. A year
+        later, they also washed their hands with soap more often than families who had received
+        standard advice.
+      fr: >-
+        Dans les deux pays, les familles ont déclaré moins de diarrhées chez les enfants de
+        moins de cinq ans. Un an plus tard, elles se lavaient aussi plus souvent les mains au
+        savon que les familles qui avaient reçu les conseils habituels.
+
+    - en: >-
+        In Bangladesh, the free chlorine tablets lasted one month and the gain in clean water
+        then faded. The pilot in Yaoundé would add refills.
+      fr: >-
+        Au Bangladesh, les comprimés de chlore gratuits ont duré un mois, puis le gain sur la
+        qualité de l’eau s’est estompé. Le pilote de Yaoundé ajouterait des recharges.
+
+  link:
+    en: >-
+      Read the evidence and its limits
+    fr: >-
+      Consulter les données et leurs limites
+
+  chart_title:
+    en: >-
+      The two trials over one year
+    fr: >-
+      Les deux essais sur un an
+
+  programme:
+    en: >-
+      Programme
+    fr: >-
+      Programme
+
+  standard_advice:
+    en: >-
+      Standard advice
+    fr: >-
+      Conseils habituels
+
+  less_diarrhoea:
+    en: >-
+      less diarrhoea reported among children under five
+    fr: >-
+      de diarrhées déclarées en moins chez les enfants de moins de cinq ans
+
+  after_one_year:
+    en: >-
+      After one year
+    fr: >-
+      Après un an
+
+  handwashing:
+    en: >-
+      Handwashing with soap
+    fr: >-
+      Lavage des mains au savon
+
+  clean_water:
+    en: >-
+      Stored water free of E. coli
+    fr: >-
+      Eau conservée sans E. coli
+
+  # The numbers are percentages. The first one of each pair is the programme, the second one standard advice
+  trials:
+    - country:
+        en: >-
+          Bangladesh
+        fr: >-
+          Bangladesh
+      study: CHoBI7
+      description:
+        en: >-
+          Weekly messages, no home visits
+        fr: >-
+          Messages chaque semaine, sans visite à domicile
+      less_diarrhoea: 18
+      handwashing: [44, 31]
+      clean_water: [17, 14]
+
+    - country:
+        en: >-
+          DRC
+        fr: >-
+          RDC
+      study: PICHA7
+      description:
+        en: >-
+          Weekly messages and a home visit every three months
+        fr: >-
+          Messages chaque semaine et une visite à domicile tous les trois mois
+      less_diarrhoea: 62
+      handwashing: [48, 7]
+      clean_water: [85, 48]
+
+  chart_note:
+    en: >-
+      Observers recorded handwashing around food and after the toilet. In Bangladesh, the small
+      difference in stored water after a year could be due to chance.[[chobi7b]] [[picha7]]
+    fr: >-
+      Des observateurs ont relevé le lavage des mains autour des repas et après les toilettes.
+      Au Bangladesh, le petit écart sur l’eau conservée après un an peut être dû au
+      hasard.[[chobi7b]] [[picha7]]
+
+# ========================================================================================
+# What the pilot would test
+# ========================================================================================
+
+the_pilot:
+  heading:
+    en: >-
+      What the pilot would test
+    fr: >-
+      Ce que le pilote testerait
+
+  text:
+    en: >-
+      The version for Yaoundé would be simpler. It would send fewer messages and use refills
+      from a pharmacy in place of coaching visits. If families keep the habits, the same money
+      could reach many more of them.
+    fr: >-
+      La version prévue à Yaoundé serait plus simple. Elle enverrait moins de messages et
+      remplacerait les visites de conseil par des recharges en pharmacie. Si les familles
+      gardent ces habitudes, le même budget pourrait en toucher bien davantage.
+
+  questions:
+    - en: >-
+        Can health promoters reach families before they leave hospital?
+      fr: >-
+        Les agents peuvent-ils rencontrer les familles avant leur sortie de l’hôpital ?
+
+    - en: >-
+        Do families collect refills and keep treating their water?
+      fr: >-
+        Les familles retirent-elles les recharges et continuent-elles à traiter leur eau ?
+
+    - en: >-
+        How do the costs and the habits seen at home differ between the versions?
+      fr: >-
+        Comment les coûts et les habitudes observées à la maison varient-ils d’une version à
+        l’autre ?
+
+  limit:
+    en: >-
+      Every group would receive the programme, so the pilot could not show whether it prevents
+      illness.
+    fr: >-
+      Tous les groupes suivraient le programme. Le pilote ne pourrait donc pas montrer s’il
+      prévient la maladie.
+
+  facts:
+    - title:
+        en: >-
+          Households
+        fr: >-
+          Ménages
+      text:
+        en: >-
+          400, with a child under five
+        fr: >-
+          400, avec un enfant de moins de cinq ans
+
+    - title:
+        en: >-
+          Hospitals
+        fr: >-
+          Hôpitaux
+      text:
+        en: >-
+          Two in Yaoundé, still to be confirmed
+        fr: >-
+          Deux à Yaoundé, encore à confirmer
+
+    - title:
+        en: >-
+          Comparison
+        fr: >-
+          Comparaison
+      text:
+        en: >-
+          Four versions, allocated at random
+        fr: >-
+          Quatre versions, attribuées par tirage au sort
+
+    - title:
+        en: >-
+          Duration
+        fr: >-
+          Durée
+      text:
+        en: >-
+          15 months, with enrolment from the seventh
+        fr: >-
+          15 mois, avec des inscriptions à partir du septième
+
+  link:
+    en: >-
+      See the pilot design
+    fr: >-
+      Voir la conception du pilote
+
+# ========================================================================================
+# Your own sections
+# ========================================================================================
+
+# To add a section to this page, write yes behind "show" and put your words in place of the examples.
+# It appears above the last section. For a second one, copy the lines from "- show" to the end.
+own_sections:
+  - show: no
+    heading:
+      en: >-
+        Heading
+      fr: >-
+        Titre
+    paragraphs:
+      - en: >-
+          The first paragraph. A link looks like [this](https://www.example.org).
+        fr: >-
+          Le premier paragraphe. Un lien s’écrit [ainsi](https://www.example.org).
+
+    points:
+      - title:
+          en: >-
+            A point
+          fr: >-
+            Un point
+        text:
+          en: >-
+            Its text
+          fr: >-
+            Son texte
+
+# ========================================================================================
+# Where we are
+# ========================================================================================
+
+# Add or remove lines here when something changes
+where_we_are:
+  heading:
+    en: >-
+      Where we are
+    fr: >-
+      Où nous en sommes
+
+  ready_heading:
+    en: >-
+      Ready
+    fr: >-
+      Déjà prêt
+
+  ready:
+    - en: >-
+        A review of the evidence
+      fr: >-
+        Une revue des données disponibles
+
+    - en: >-
+        A draft design for the pilot
+      fr: >-
+        Une conception provisoire du pilote
+
+    - en: >-
+        Briefs for hospitals and public institutions, in French and English
+      fr: >-
+        Des notes pour les hôpitaux et les institutions publiques, en français et en anglais
+
+  needed_heading:
+    en: >-
+      Still needed
+    fr: >-
+      Encore nécessaire
+
+  needed:
+    - en: >-
+        An organisation in Cameroon to lead the work with us
+      fr: >-
+        Une organisation camerounaise pour mener le travail avec nous
+
+    - en: >-
+        Funding and a fiscal sponsor
+      fr: >-
+        Un financement et une structure porteuse
+
+    - en: >-
+        Agreements with hospitals in Yaoundé
+      fr: >-
+        Des accords avec des hôpitaux de Yaoundé
+
+    - en: >-
+        Ethical clearance and research authorisation
+      fr: >-
+        La clairance éthique et l’autorisation de recherche
+
+  # Leads to the blog. It is only there while the blog has a post
+  link:
+    en: >-
+      Read our latest news
+    fr: >-
+      Lire nos dernières nouvelles
+
+# ========================================================================================
+# Who is behind it
+# ========================================================================================
+
+# The names, photos and short texts come from about-us.yml
+founders:
+  heading:
+    en: >-
+      Who is behind it
+    fr: >-
+      Qui prépare le projet
+
+  link:
+    en: >-
+      More about us
+    fr: >-
+      En savoir plus sur nous
+
+# ========================================================================================
+# The dark box at the end
+# ========================================================================================
+
+last_box:
+  heading:
+    en: >-
+      Start with a conversation
+    fr: >-
+      Commencer par un échange
+
+  text:
+    en: >-
+      We would like to hear from funders, hospitals, public institutions and researchers.
+    fr: >-
+      Nous souhaitons dialoguer avec des bailleurs, des hôpitaux, des institutions publiques et
+      des chercheurs.
+
+  button:
+    en: >-
+      Book a 30-minute conversation
+    fr: >-
+      Réserver un créneau de 30 minutes
+
+  link:
+    en: >-
+      See how you could help
+    fr: >-
+      Voir comment nous aider

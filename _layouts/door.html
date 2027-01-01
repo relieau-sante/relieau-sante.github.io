@@ -1,0 +1,50 @@
+{%- assign every = site.data.every-page -%}{%- assign about = site.data.about-us -%}{%- assign settings = site.data.settings -%}{%- assign w = every.choose_a_language -%}{%- assign l = "en" -%}
+{%- comment -%} The first page, where visitors choose their language. Nobody is sent on automatically {%- endcomment -%}
+<!doctype html>
+<html lang="en" class="no-js h-morning">
+<head>
+<meta charset="utf-8">
+{% include policy.html %}
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ w.browser_title.en | escape }}</title>
+<meta name="description" content="{{ w.description.en | escape }}">
+<meta name="theme-color" content="#CDE1FD">
+<meta name="robots" content="max-image-preview:large">
+<script>document.documentElement.classList.replace("no-js","js")</script>
+<link rel="preload" href="assets/fonts/dm-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css?v={{ site.version }}">
+{% include text-size.html %}
+<link rel="icon" href="assets/img/favicon.svg?v={{ site.version }}" type="image/svg+xml">
+<link rel="icon" href="assets/img/favicon-48.png?v={{ site.version }}" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v={{ site.version }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Relieau Santé">
+<meta property="og:title" content="{{ w.browser_title.en | escape }}">
+<meta property="og:description" content="{{ w.description.en | escape }}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="{{ site.url }}/">
+<link rel="alternate" hreflang="en" href="{{ site.url }}/en/">
+<link rel="alternate" hreflang="fr" href="{{ site.url }}/fr/">
+<link rel="alternate" hreflang="x-default" href="{{ site.url }}/">
+<meta property="og:url" content="{{ site.url }}/">
+<meta property="og:image" content="{{ site.url }}/assets/img/share-en.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ site.data.home.top.title.en | escape }}">
+<script type="application/ld+json">{% include described.html home=true %}</script>
+</head>
+<body class="door">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">{% include art/sprite-root.html %}</svg>
+<main class="hero"><i class="sky"></i>
+<div class="choose">
+  <h1 class="logo"><span class="vh">Relieau Santé</span>{% include art/logo.html %}</h1>
+  <div class="tongues">
+    {% assign both = "en,fr" | split: "," %}{% for x in both %}<section lang="{{ x }}"><h2>{{ w.heading[x] | escape }}</h2><p>{{ w.text[x] | escape }}</p><a class="btn" href="{{ x }}/index.html">{{ w.button[x] | escape }}</a></section>
+    {% endfor %}</div>
+</div>
+{% comment %} the same street as on the home page, so that only the words change when a reader has chosen {% endcomment %}
+<div class="strip"><i class="hills"></i><div class="along">{% include street.html %}</div>
+<p class="cap"><span lang="en">{{ every.notices.drawing_short.en | escape }}</span> <span lang="fr">{{ every.notices.drawing_short.fr | escape }}</span></p></div>
+</main>
+<script src="assets/js/site.js?v={{ site.version }}" defer></script>
+</body>
+</html>

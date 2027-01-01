@@ -1,0 +1,139 @@
+# The posts of the blog and the other words of the page Blog
+#
+# The easiest way to write a post: open https://relieau-sante.github.io/edit/ and click “Write a post”
+#
+# By hand: change the words below "en:" (English) and "fr:" (French). Any sign may stand in them.
+# Keep the spaces at the start of each line and leave the names that end with a colon as they are.
+# A text without words disappears from the page.
+
+
+# ========================================================================================
+# Title and description in Google and in shared links
+# ========================================================================================
+
+search_engines:
+  title:
+    en: >-
+      News on the water and hygiene pilot in Yaoundé | Relieau Santé
+    fr: >-
+      Actualités du pilote eau et hygiène à Yaoundé | Relieau Santé
+
+  description:
+    en: >-
+      Updates from Relieau Santé on the preparation of a pilot on safe water and hygiene for
+      families leaving hospital in Yaoundé, Cameroon.
+    fr: >-
+      Les nouvelles de Relieau Santé sur la préparation d’un pilote sur l’eau potable et
+      l’hygiène pour les familles qui quittent l’hôpital à Yaoundé, au Cameroun.
+
+# ========================================================================================
+# Top of the page
+# ========================================================================================
+
+top:
+  title:
+    en: >-
+      Blog
+    fr: >-
+      Blog
+
+  introduction:
+    en: >-
+      News from the preparation of our pilot in Yaoundé, Cameroon.
+    fr: >-
+      Des nouvelles de la préparation de notre pilote à Yaoundé, au Cameroun.
+
+# ========================================================================================
+# Posts
+# ========================================================================================
+
+# The page puts the posts in the order of their dates, the latest first. A date looks like 2027-01-15.
+# An empty line begins a new paragraph. A paragraph that starts with "- " becomes a bullet point.
+# A post may have one language only. The page of the other language then shows it with a remark.
+# With "no" behind "show", a post is not on the website, but everybody can still read it on GitHub.
+# The author and the photo may stay empty. Photos are in the folder assets/photos. Write the file name here.
+# For another post, copy the lines from "- show" to the end of the post and change them.
+posts:
+  - show: yes
+    date: 2026-12-31
+    title:
+      en: >-
+        Where we are at the end of 2026
+      fr: >-
+        Où nous en sommes fin 2026
+    text:
+      en: >-
+        We have reviewed the evidence and drafted a design for a pilot with 400 households in
+        Yaoundé. One result from earlier trials explains why the pilot would add refills of
+        chlorine tablets.
+
+        In a trial in Bangladesh, families received free tablets for one month and were then
+        asked to boil their water. After a week, 51% of homes had stored water free of E. coli,
+        against 8% with standard advice. After a year it was 17% against 14%, a difference that
+        could be due to chance.[[chobi7b]]
+
+        In Yaoundé, families would collect more tablets from a pharmacy with a voucher. We do
+        not know yet whether they would keep doing so. In rural Malawi, use of similar vouchers
+        fell from 74% to 40% over 18 months.[[malawi]] The pilot would show how many families in
+        Yaoundé use their vouchers and [what each refill
+        costs](https://relieau-sante.github.io/en/pilot.html#measures).
+
+        We are now looking for an organisation in Cameroon to lead the work with us, two
+        hospitals in Yaoundé and a fiscal sponsor. If you can help, please [write to
+        us](https://relieau-sante.github.io/en/support.html#contact) in English or French.
+      fr: >-
+        Nous avons étudié les données disponibles et élaboré une conception provisoire d’un
+        pilote auprès de 400 ménages à Yaoundé. Un résultat des essais précédents explique
+        pourquoi le pilote ajouterait des recharges de comprimés de chlore.
+
+        Dans un essai au Bangladesh, les familles ont reçu gratuitement des comprimés pendant un
+        mois, puis le conseil de faire bouillir leur eau. Après une semaine, 51 % des foyers
+        avaient une eau conservée sans E. coli, contre 8 % avec les conseils habituels. Après un
+        an, c’était 17 % contre 14 %, un écart qui peut être dû au hasard.[[chobi7b]]
+
+        À Yaoundé, les familles retireraient d’autres comprimés en pharmacie avec un bon. Nous
+        ne savons pas encore si elles continueraient à le faire. En milieu rural au Malawi, la
+        part de bons semblables utilisés est passée de 74 % à 40 % en 18 mois.[[malawi]] Le
+        pilote montrerait combien de familles utilisent leurs bons à Yaoundé et [ce que coûte
+        chaque recharge](https://relieau-sante.github.io/fr/pilote.html#measures).
+
+        Nous cherchons maintenant une organisation camerounaise pour mener le travail avec nous,
+        deux hôpitaux à Yaoundé et une structure porteuse. Si vous pouvez nous aider,
+        [écrivez-nous](https://relieau-sante.github.io/fr/soutenir.html#contact) en français ou
+        en anglais.
+    author: ""
+    photo: ""
+    photo_description:
+      en: >-
+      fr: >-
+
+# ========================================================================================
+# Remarks and headings
+# ========================================================================================
+
+remarks:
+  older_posts:
+    en: >-
+      Older posts
+    fr: >-
+      Articles plus anciens
+
+  no_posts:
+    en: >-
+      There are no posts yet.
+    fr: >-
+      Il n’y a pas encore d’article.
+
+  # On a page whose post has no words in its language. It names the other language
+  other_language_only:
+    en: >-
+      This post is only available in French.
+    fr: >-
+      Cet article n’est disponible qu’en anglais.
+
+  # For screen readers, in front of the date, which is a link to the post
+  link_to_this_post:
+    en: >-
+      Link to this post
+    fr: >-
+      Lien vers cet article

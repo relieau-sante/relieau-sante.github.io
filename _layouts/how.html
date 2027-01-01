@@ -1,0 +1,32 @@
+---
+layout: base
+---
+{%- include vars.html -%}{%- assign h = site.data.how-it-works -%}
+<div class="open">{% include e.html tag="h1" x=h.top.title %}{% include e.html tag="p" class="lede" x=h.top.introduction %}{% include e.html tag="p" class="prelim" x=every.notices.plans %}</div>
+{% include side.html %}<section class="run {{ side }} first"><span class="lead-in"></span>
+  <ol class="steps">
+    {% assign mine = "in-hospital,going-home,continued-support,collecting-refills" | split: "," %}{% assign theirs = "a-l-hopital,retour-a-la-maison,accompagnement,recharges" | split: "," %}{% if l == "fr" %}{% assign x = mine %}{% assign mine = theirs %}{% assign theirs = x %}{% endif %}
+    {% for s in h.stages %}<li id="{{ mine[forloop.index0] }}" data-o="{{ theirs[forloop.index0] }}">
+      <figure><svg viewBox="0 0 960 540" role="img" aria-label="{{ s.picture[l] | escape }}">{% case forloop.index %}{% when 1 %}{% include art/stage-1.html %}{% when 2 %}{% include art/stage-2.html %}{% when 3 %}{% include art/stage-3.html %}{% when 4 %}{% include art/stage-4.html %}{% endcase %}</svg></figure>
+      <div>{% include e.html tag="h2" class="h3" x=s.title %}{% include e.html tag="p" x=s.text %}</div></li>
+    {% endfor %}
+  </ol>
+  {% include e.html tag="p" class="note gap" x=every.notices.drawing %}
+</section>
+{% assign s = h.routes %}{% include side.html %}<section class="run {{ side }}">
+  <div class="two">{% include e.html tag="h2" x=s.heading %}<div class="body">{% include e.html tag="p" x=s.text %}{% include e.html tag="p" class="note" x=s.note %}</div></div>
+    <figure class="spread">
+      <div class="who"><span class="faces" aria-hidden="true"><svg viewBox="180 228 72 72"><use href="#i-child-bed"/></svg></span>{% include e.html tag="p" x=s.from %}</div>
+      <ul>{% for r in s.rows %}<li{% if forloop.index < 3 %} class="on"{% endif %}><i aria-hidden="true"></i><b>{% include t.html x=r.route %}</b>{% if forloop.index == 1 %}<svg viewBox="-54 -129 108 130" aria-hidden="true"><use href="#i-container"/></svg>{% elsif forloop.index == 2 %}<svg viewBox="-42 -191 95 191" aria-hidden="true"><use href="#i-station"/></svg>{% endif %}<span>{% include t.html x=r.text %}</span></li>{% endfor %}</ul>
+      <div class="who"><span class="faces" aria-hidden="true"><svg viewBox="284 157 77 77"><use href="#i-caregiver"/></svg><svg viewBox="-31 -237 70 70"><use href="#i-father"/></svg></span>{% include e.html tag="p" x=s.to %}</div>
+      {% comment %} the routes leave the person who is ill and meet again at the others. The four lines end at the lower edge of the rows {% endcomment %}
+      <svg class="fan" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><path d="M0,5H36C70,5 66,2 100,2"/><path d="M0,5H36C70,5 66,4 100,4"/><path d="M0,5H36C70,5 66,6 100,6"/><path d="M0,5H36C70,5 66,8 100,8"/></svg>
+      <svg class="fan" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><path d="M0,2C34,2 30,5 64,5H100"/><path d="M0,4C34,4 30,5 64,5H100"/><path d="M0,6C34,6 30,5 64,5H100"/><path d="M0,8C34,8 30,5 64,5H100"/></svg>
+    </figure>
+</section>
+{% include own-sections.html list=h.own_sections %}
+{% assign s = h.care %}{% include side.html %}<section class="run {{ side }} last" id="care">{% include drop-end.html %}
+  {% include e.html tag="h2" x=s.heading %}
+  {% include points.html list=s.points class="three" %}
+  {% include onward.html to="evidence" %}
+</section>

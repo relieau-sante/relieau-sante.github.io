@@ -1,0 +1,10 @@
+{%- comment -%} Names that every layout uses: the language, the other language, the texts of all pages and the way to the files {%- endcomment -%}
+{%- assign l = page.lang -%}{%- assign o = "fr" -%}{%- assign i = 0 -%}{%- assign j = 1 -%}{%- assign percent = "%" -%}
+{%- if l == "fr" -%}{%- assign o = "en" -%}{%- assign i = 1 -%}{%- assign j = 0 -%}{%- assign percent = " %" -%}{%- endif -%}
+{%- assign every = site.data.every-page -%}{%- assign about = site.data.about-us -%}{%- assign settings = site.data.settings -%}
+{%- comment -%} The posts of the blog that are shown and have a title, the latest first, as "2027-01-15|1999|1": day, place in the file, number in the list {%- endcomment -%}
+{%- assign blog = site.data.blog -%}
+{%- capture posts -%}{%- for _p in blog.posts -%}{%- assign _w = _p.title.en | append: _p.title.fr | strip -%}{%- if _p.show and _p.date and _w != "" -%}{{ _p.date | date: "%Y-%m-%d" }}|{{ 2000 | minus: forloop.index0 }}|{{ forloop.index0 }},{%- endif -%}{%- endfor -%}{%- endcapture -%}
+{%- assign posts = posts | split: "," | sort | reverse -%}
+{%- assign here = "" -%}{%- assign files = "../assets/" -%}
+{%- if page.id == "notfound" -%}{%- assign here = "/en/" -%}{%- assign files = "/assets/" -%}{%- endif -%}

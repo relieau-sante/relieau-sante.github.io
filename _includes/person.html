@@ -1,0 +1,7 @@
+{%- comment -%} A founder: with the short text on the home page, with the paragraphs on the page about us {%- endcomment -%}
+{%- assign _f = include.person -%}{%- assign _pic = _f.photo | default: "none" -%}{%- assign _pic = site.static_files | where: "name", _pic | first -%}
+<article{% if _pic %} class="face"{% endif %}>
+  {% if _pic %}<img src="../assets/photos/{{ _f.photo | uri_escape }}" alt="{{ every.controls.portrait_of[l] }} {{ _f.name | escape }}" width="400" height="400" loading="lazy" decoding="async"><div>{% endif %}<h3>{{ _f.name | escape }}</h3>{% include e.html tag="p" class="role" x=_f.role %}{% if _pic %}</div>{% endif %}
+
+  <div class="body">{% if include.full %}{% for _q in _f.paragraphs %}{% include e.html tag="p" x=_q %}{% endfor %}{% if settings.show_linkedin and _f.linkedin %}<p><a class="more" href="{{ _f.linkedin }}" rel="noopener">LinkedIn<span class="vh">, {{ _f.name | escape }}</span></a></p>{% endif %}{% else %}{% include e.html tag="p" x=_f.short_text %}{% endif %}</div>
+</article>

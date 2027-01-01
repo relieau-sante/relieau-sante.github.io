@@ -1,0 +1,481 @@
+# The sources, and the page “Sources”
+# English https://relieau-sante.github.io/en/sources.html
+# French  https://relieau-sante.github.io/fr/sources.html
+#
+# The easiest way to change these words: https://relieau-sante.github.io/edit/
+#
+# By hand: change the words below "en:" (English) and "fr:" (French). Any sign may stand in them.
+# Keep the spaces at the start of each line and leave the names that end with a colon as they are.
+# A text without words disappears from the page.
+
+
+# ========================================================================================
+# For search engines and shared links
+# ========================================================================================
+
+search_engines:
+  # The name in the browser tab and in Google, about 60 signs
+  title:
+    en: >-
+      Sources on water, hygiene and diarrhoea | Relieau Santé
+    fr: >-
+      Sources sur l’eau, l’hygiène et la diarrhée | Relieau Santé
+
+  # The lines below it in Google, about 150 signs
+  description:
+    en: >-
+      The studies, surveys and official documents cited on this site, with links to each one. We
+      checked them in December 2026.
+    fr: >-
+      Les études, enquêtes et documents officiels cités sur ce site, avec un lien vers chacun.
+      Nous les avons vérifiés en décembre 2026.
+
+# ========================================================================================
+# Top of the page
+# ========================================================================================
+
+top:
+  title:
+    en: >-
+      Sources
+    fr: >-
+      Sources
+
+  introduction:
+    en: >-
+      Every figure on this site comes from one of these sources or from the founders’ own
+      planning documents. We checked them in December 2026.
+    fr: >-
+      Chaque chiffre de ce site provient de l’une de ces sources ou des documents de
+      planification des fondatrices. Nous les avons vérifiés en décembre 2026.
+
+# ========================================================================================
+# The sources
+# ========================================================================================
+
+# To cite a source in any text, write its id in double brackets, for example [[wolf]]. The number and the link appear by themselves.
+# To add a source, copy the lines of one source, from "- id" to the last line, and give it a new id without spaces.
+groups:
+  - heading:
+      en: >-
+        Trials and pilots of the programmes
+      fr: >-
+        Essais et pilotes des programmes
+    sources:
+      - id: chobi7a
+        text:
+          en: >-
+            George CM and colleagues. Randomized Controlled Trial of Hospital-Based Hygiene and
+            Water Treatment Intervention (CHoBI7) to Reduce Cholera. Emerging Infectious
+            Diseases, 2016, 22(2), 233–241.
+          fr: >-
+            George CM et collaborateurs. Randomized Controlled Trial of Hospital-Based Hygiene
+            and Water Treatment Intervention (CHoBI7) to Reduce Cholera. Emerging Infectious
+            Diseases, 2016, 22(2), 233–241.
+        link: https://doi.org/10.3201/eid2202.151175
+        free_full_text: https://pmc.ncbi.nlm.nih.gov/articles/PMC4734520/
+
+      - id: chobi7s
+        text:
+          en: >-
+            George CM and colleagues. Sustained Uptake of a Hospital-Based Handwashing with Soap
+            and Water Treatment Intervention (Cholera-Hospital-Based Intervention for 7 Days,
+            CHoBI7): A Randomized Controlled Trial. American Journal of Tropical Medicine and
+            Hygiene, 2016, 94(2), 428–436.
+          fr: >-
+            George CM et collaborateurs. Sustained Uptake of a Hospital-Based Handwashing with
+            Soap and Water Treatment Intervention (Cholera-Hospital-Based Intervention for
+            7 Days, CHoBI7): A Randomized Controlled Trial. American Journal of Tropical
+            Medicine and Hygiene, 2016, 94(2), 428–436.
+        link: https://doi.org/10.4269/ajtmh.15-0502
+        free_full_text: https://pmc.ncbi.nlm.nih.gov/articles/PMC4751953/
+
+      - id: chobi7b
+        text:
+          en: >-
+            George CM and colleagues. Effects of a Water, Sanitation, and Hygiene Mobile Health
+            Program on Diarrhea and Child Growth in Bangladesh. Clinical Infectious Diseases,
+            2021, 73(9), e2560–e2568.
+          fr: >-
+            George CM et collaborateurs. Effects of a Water, Sanitation, and Hygiene Mobile
+            Health Program on Diarrhea and Child Growth in Bangladesh. Clinical Infectious
+            Diseases, 2021, 73(9), e2560–e2568.
+        link: https://doi.org/10.1093/cid/ciaa754
+        free_full_text: https://pmc.ncbi.nlm.nih.gov/articles/PMC8563223/
+
+      - id: chobi7p
+        text:
+          en: >-
+            Islam Bhuyian MS and colleagues. Process evaluation for the delivery of a water,
+            sanitation and hygiene mobile health program: findings from the randomised
+            controlled trial of the CHoBI7 mobile health program. Tropical Medicine and
+            International Health, 2020, 25(8), 985–995.
+          fr: >-
+            Islam Bhuyian MS et collaborateurs. Process evaluation for the delivery of a water,
+            sanitation and hygiene mobile health program: findings from the randomised
+            controlled trial of the CHoBI7 mobile health program. Tropical Medicine and
+            International Health, 2020, 25(8), 985–995.
+        link: https://doi.org/10.1111/tmi.13414
+
+      - id: picha7
+        text:
+          en: >-
+            George CM and colleagues. Effects of a Water, Sanitation, and Hygiene Program on
+            Diarrhea, Cholera, and Child Growth in the Democratic Republic of the Congo.
+            Clinical Infectious Diseases, 2025, 81(4), 785–796.
+          fr: >-
+            George CM et collaborateurs. Effects of a Water, Sanitation, and Hygiene Program on
+            Diarrhea, Cholera, and Child Growth in the Democratic Republic of the Congo.
+            Clinical Infectious Diseases, 2025, 81(4), 785–796.
+        link: https://doi.org/10.1093/cid/ciaf417
+        free_full_text: https://pmc.ncbi.nlm.nih.gov/articles/PMC12596403/
+
+      - id: picha7r
+        text:
+          en: >-
+            Sanvura P and colleagues. Effects of a Water, Sanitation and Hygiene Mobile Health
+            Program on Respiratory Illness in Democratic Republic of Congo (DRC): WASHmobile
+            PICHA7 Program. Tropical Medicine and International Health, October 2026, online
+            ahead of print.
+          fr: >-
+            Sanvura P et collaborateurs. Effects of a Water, Sanitation and Hygiene Mobile
+            Health Program on Respiratory Illness in Democratic Republic of Congo (DRC):
+            WASHmobile PICHA7 Program. Tropical Medicine and International Health, octobre 2026,
+            publication en ligne anticipée.
+        link: https://doi.org/10.1111/tmi.70229
+
+      - id: picha7p
+        text:
+          en: >-
+            Sanvura P and colleagues. Process evaluation for the delivery of a water,
+            sanitation, and hygiene mobile health program: randomized controlled trial of the
+            WASHmobile PICHA7 program. Tropical Medicine and Health, 2026, 54(1), 15.
+          fr: >-
+            Sanvura P et collaborateurs. Process evaluation for the delivery of a water,
+            sanitation, and hygiene mobile health program: randomized controlled trial of the
+            WASHmobile PICHA7 program. Tropical Medicine and Health, 2026, 54(1), 15.
+        link: https://doi.org/10.1186/s41182-025-00881-8
+        free_full_text: https://pmc.ncbi.nlm.nih.gov/articles/PMC12805739/
+
+      - id: voucher
+        text:
+          en: >-
+            George CM and colleagues. Program Evaluation of the WASHmobile PICHA7 Mobile Health
+            and Chlorine E-Voucher Program in the Democratic Republic of the Congo. Tropical
+            Medicine and International Health, 2026, 31(6), 716–723.
+          fr: >-
+            George CM et collaborateurs. Program Evaluation of the WASHmobile PICHA7 Mobile
+            Health and Chlorine E-Voucher Program in the Democratic Republic of the Congo.
+            Tropical Medicine and International Health, 2026, 31(6), 716–723.
+        link: https://doi.org/10.1111/tmi.70109
+        free_full_text: https://pmc.ncbi.nlm.nih.gov/articles/PMC13246588/
+
+      - id: scaleup
+        text:
+          en: >-
+            Zohura F and colleagues. Formative Research for Adapting the
+            Cholera-Hospital-Based-Intervention-for-7-Days (CHoBI7) Water Treatment and Hygiene
+            Mobile Health Program for Scalable Delivery in Rural Bangladesh. International
+            Journal of Environmental Research and Public Health, 2025, 22(2), 170.
+          fr: >-
+            Zohura F et collaborateurs. Formative Research for Adapting the
+            Cholera-Hospital-Based-Intervention-for-7-Days (CHoBI7) Water Treatment and Hygiene
+            Mobile Health Program for Scalable Delivery in Rural Bangladesh. International
+            Journal of Environmental Research and Public Health, 2025, 22(2), 170.
+        link: https://doi.org/10.3390/ijerph22020170
+        free_full_text: https://pmc.ncbi.nlm.nih.gov/articles/PMC11855457/
+
+      - id: scale
+        text:
+          en: >-
+            ClinicalTrials.gov. Testing a Scalable Model of the Cholera Hospital-Based
+            Intervention for 7 Days (CHoBI7). NCT06498817. Record read in December 2026.
+          fr: >-
+            ClinicalTrials.gov. Testing a Scalable Model of the Cholera Hospital-Based
+            Intervention for 7 Days (CHoBI7). NCT06498817. Fiche consultée en décembre 2026.
+        link: https://clinicaltrials.gov/study/NCT06498817
+
+  - heading:
+      en: >-
+        Wider research
+      fr: >-
+        Autres recherches
+    sources:
+      - id: wolf
+        text:
+          en: >-
+            Wolf J and colleagues. Effectiveness of interventions to improve drinking water,
+            sanitation, and handwashing with soap on risk of diarrhoeal disease in children in
+            low-income and middle-income settings: a systematic review and meta-analysis.
+            Lancet, 2022, 400(10345), 48–59.
+          fr: >-
+            Wolf J et collaborateurs. Effectiveness of interventions to improve drinking water,
+            sanitation, and handwashing with soap on risk of diarrhoeal disease in children in
+            low-income and middle-income settings: a systematic review and meta-analysis.
+            Lancet, 2022, 400(10345), 48–59.
+        link: https://doi.org/10.1016/S0140-6736(22)00937-0
+        free_full_text: https://pmc.ncbi.nlm.nih.gov/articles/PMC9251635/
+
+      - id: kremer
+        text:
+          en: >-
+            Kremer M and colleagues. Water Treatment and Child Mortality: A Meta-Analysis and
+            Cost-effectiveness Analysis. NBER Working Paper 30835, January 2023, revised
+            February 2026.
+          fr: >-
+            Kremer M et collaborateurs. Water Treatment and Child Mortality: A Meta-Analysis and
+            Cost-effectiveness Analysis. Document de travail du NBER n° 30835, janvier 2023,
+            révisé en février 2026.
+        link: https://www.nber.org/papers/w30835
+
+      - id: luby
+        text:
+          en: >-
+            Luby SP and colleagues. Effects of water quality, sanitation, handwashing, and
+            nutritional interventions on diarrhoea and child growth in rural Bangladesh (WASH
+            Benefits Bangladesh). Lancet Global Health, 2018, 6(3), e302–e315.
+          fr: >-
+            Luby SP et collaborateurs. Effects of water quality, sanitation, handwashing, and
+            nutritional interventions on diarrhoea and child growth in rural Bangladesh (WASH
+            Benefits Bangladesh). Lancet Global Health, 2018, 6(3), e302–e315.
+        link: https://doi.org/10.1016/S2214-109X(17)30490-4
+        free_full_text: https://pmc.ncbi.nlm.nih.gov/articles/PMC5809718/
+
+      - id: kenya
+        text:
+          en: >-
+            Null C and colleagues. Effects of water quality, sanitation, handwashing, and
+            nutritional interventions on diarrhoea and child growth in rural Kenya (WASH
+            Benefits Kenya). Lancet Global Health, 2018, 6(3), e316–e329.
+          fr: >-
+            Null C et collaborateurs. Effects of water quality, sanitation, handwashing, and
+            nutritional interventions on diarrhoea and child growth in rural Kenya (WASH
+            Benefits Kenya). Lancet Global Health, 2018, 6(3), e316–e329.
+        link: https://doi.org/10.1016/S2214-109X(18)30005-6
+        free_full_text: https://pmc.ncbi.nlm.nih.gov/articles/PMC5809717/
+
+      - id: shine
+        text:
+          en: >-
+            Humphrey JH and colleagues. Independent and combined effects of improved water,
+            sanitation, and hygiene, and improved complementary feeding, on child stunting and
+            anaemia in rural Zimbabwe (SHINE). Lancet Global Health, 2019, 7(1), e132–e147.
+          fr: >-
+            Humphrey JH et collaborateurs. Independent and combined effects of improved water,
+            sanitation, and hygiene, and improved complementary feeding, on child stunting and
+            anaemia in rural Zimbabwe (SHINE). Lancet Global Health, 2019, 7(1), e132–e147.
+        link: https://doi.org/10.1016/S2214-109X(18)30374-7
+        free_full_text: https://pmc.ncbi.nlm.nih.gov/articles/PMC6293965/
+
+      - id: malawi
+        text:
+          en: >-
+            Dupas P and colleagues. Expanding Access to Clean Water for the Rural Poor:
+            Experimental Evidence from Malawi. American Economic Journal: Economic Policy, 2023,
+            15(1), 272–305.
+          fr: >-
+            Dupas P et collaborateurs. Expanding Access to Clean Water for the Rural Poor:
+            Experimental Evidence from Malawi. American Economic Journal: Economic Policy, 2023,
+            15(1), 272–305.
+        link: https://doi.org/10.1257/pol.20210121
+
+      - id: pdm
+        text:
+          en: >-
+            Knappett M and colleagues. Pediatric post-discharge mortality in resource-poor
+            countries: a systematic review and meta-analysis. eClinicalMedicine, 2024, 67,
+            102380.
+          fr: >-
+            Knappett M et collaborateurs. Pediatric post-discharge mortality in resource-poor
+            countries: a systematic review and meta-analysis. eClinicalMedicine, 2024, 67,
+            102380.
+        link: https://doi.org/10.1016/j.eclinm.2023.102380
+        free_full_text: https://pmc.ncbi.nlm.nih.gov/articles/PMC10776442/
+
+      - id: curtis
+        text:
+          en: >-
+            Curtis V, Cairncross S and Yonli R. Domestic hygiene and diarrhoea - pinpointing the
+            problem. Tropical Medicine and International Health, 2000, 5(1), 22–32.
+          fr: >-
+            Curtis V, Cairncross S et Yonli R. Domestic hygiene and diarrhoea - pinpointing the
+            problem. Tropical Medicine and International Health, 2000, 5(1), 22–32.
+        link: https://doi.org/10.1046/j.1365-3156.2000.00512.x
+
+  - heading:
+      en: >-
+        Cameroon
+      fr: >-
+        Cameroun
+    sources:
+      - id: igme
+        text:
+          en: >-
+            United Nations Inter-agency Group for Child Mortality Estimation. Causes of death,
+            Cameroon, 2024. 6,465 deaths from diarrhoeal diseases before age five, with a range
+            from 4,115 to 8,816. The estimate for 2000 is 16,811.
+          fr: >-
+            Groupe interorganisations des Nations unies pour l’estimation de la mortalité
+            juvénile. Causes de décès, Cameroun, 2024. 6 465 décès dus aux maladies diarrhéiques
+            avant l’âge de cinq ans, avec une fourchette de 4 115 à 8 816. L’estimation pour
+            2000 est de 16 811 (page en anglais).
+        link: https://childmortality.org/causes-of-death/data/estimates?d_refArea=CMR&type=DEATHS&causes=DIARRHOEAL
+        link_text:
+          en: >-
+            childmortality.org, table for Cameroon
+          fr: >-
+            childmortality.org, tableau du Cameroun
+
+      - id: eds
+        text:
+          en: >-
+            Institut National de la Statistique and ICF. Enquête Démographique et de Santé du
+            Cameroun 2018. Tables 2.1.1, 2.1.3, 2.7, 10.8, 10.11 and 15.7.1.
+          fr: >-
+            Institut National de la Statistique et ICF. Enquête Démographique et de Santé du
+            Cameroun 2018. Tableaux 2.1.1, 2.1.3, 2.7, 10.8, 10.11 et 15.7.1.
+        link: https://dhsprogram.com/pubs/pdf/FR360/FR360.pdf
+
+      - id: enace
+        text:
+          en: >-
+            Institut National de la Statistique. First national survey on access to energy,
+            water and sanitation (ENACE-1), household component. December 2022. Table 5.5,
+            page 79.
+          fr: >-
+            Institut National de la Statistique. Première enquête nationale sur l’accès à
+            l’énergie, à l’eau et à l’assainissement (ENACE-1), volet ménages. Décembre 2022.
+            Tableau 5.5, page 79.
+        link: "https://minee.cm/wp-content/uploads/2024/01/ENACE-1_household-component-report.pdf#page=89"
+        link_french: "https://minee.cm/wp-content/uploads/2024/01/ENACE-1_Volet-Menage_rapport-final.pdf#page=89"
+        link_text:
+          en: >-
+            minee.cm, ENACE-1 report (PDF)
+          fr: >-
+            minee.cm, rapport ENACE-1 (PDF)
+
+      - id: msf
+        text:
+          en: >-
+            Médecins Sans Frontières. Communities in Cameroon take an active role in preventing
+            cholera. August 2026.
+          fr: >-
+            Médecins Sans Frontières. Communities in Cameroon take an active role in preventing
+            cholera. Août 2026.
+        link: https://www.msf.org/communities-cameroon-take-active-role-preventing-cholera
+        link_text:
+          en: >-
+            msf.org
+          fr: >-
+            msf.org
+
+      - id: loi
+        text:
+          en: >-
+            Republic of Cameroon. Law No. 2022/008 of 27 April 2022 on medical research
+            involving human beings, articles 4, 11, 34 and 36.
+          fr: >-
+            République du Cameroun. Loi n° 2022/008 du 27 avril 2022 relative à la recherche
+            médicale impliquant la personne humaine, articles 4, 11, 34 et 36 (page en anglais).
+        link: https://prc.cm/en/multimedia/documents/9235-law-n-2022-008-of-04-27-2022
+        link_text:
+          en: >-
+            prc.cm
+          fr: >-
+            prc.cm
+
+# ========================================================================================
+# Your own sections
+# ========================================================================================
+
+# To add a section to this page, write yes behind "show" and put your words in place of the examples.
+# It appears above the last section. For a second one, copy the lines from "- show" to the end.
+own_sections:
+  - show: no
+    heading:
+      en: >-
+        Heading
+      fr: >-
+        Titre
+    paragraphs:
+      - en: >-
+          The first paragraph. A link looks like [this](https://www.example.org).
+        fr: >-
+          Le premier paragraphe. Un lien s’écrit [ainsi](https://www.example.org).
+
+    points:
+      - title:
+          en: >-
+            A point
+          fr: >-
+            Un point
+        text:
+          en: >-
+            Its text
+          fr: >-
+            Son texte
+
+# ========================================================================================
+# About this website
+# ========================================================================================
+
+this_website:
+  heading:
+    en: >-
+      About this website
+    fr: >-
+      À propos de ce site
+
+  points:
+    - title:
+        en: >-
+          Who publishes this site
+        fr: >-
+          Qui publie ce site
+      text:
+        en: >-
+          Camille Ray and Monica Wang, the founders of Relieau Santé, publish this site. Please
+          [write to us](https://relieau-sante.github.io/en/support.html#contact) if you have a
+          question or find a mistake.
+        fr: >-
+          Camille Ray et Monica Wang, les fondatrices de Relieau Santé, publient ce site.
+          [Écrivez-nous](https://relieau-sante.github.io/fr/soutenir.html#contact) pour toute
+          question ou si vous trouvez une erreur.
+
+    - title:
+        en: >-
+          Your data
+        fr: >-
+          Vos données
+      text:
+        en: >-
+          The site sets no cookies and does not track visitors. GitHub hosts it and [stores the
+          IP address of each
+          visitor](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages)
+          for security reasons. If you change the size of the text, only your browser remembers
+          it. The booking page belongs to Calendly, which has its own privacy terms.
+        fr: >-
+          Le site ne dépose aucun cookie et ne suit pas ses visiteurs. GitHub l’héberge et
+          [conserve l’adresse IP de chaque
+          visiteur](https://docs.github.com/fr/pages/getting-started-with-github-pages/what-is-github-pages)
+          pour des raisons de sécurité. Si vous changez la taille du texte, seul votre
+          navigateur la garde en mémoire. La page de réservation appartient à Calendly, qui
+          applique ses propres règles de confidentialité.
+
+    - title:
+        en: >-
+          Accessibility
+        fr: >-
+          Accessibilité
+      text:
+        en: >-
+          We built this site to follow the international guidelines for accessible websites
+          (WCAG 2.2, level AA). Two letters at the top of each page, or in the menu on a phone,
+          change the size of the text. We have not yet tested it with people who use a screen
+          reader. Please tell us if something does not work for you.
+        fr: >-
+          Nous avons conçu ce site selon les règles internationales d’accessibilité (WCAG 2.2,
+          niveau AA). Deux lettres en haut de chaque page, ou dans le menu sur un téléphone,
+          changent la taille du texte. Nous ne l’avons pas encore testé avec des personnes qui
+          utilisent un lecteur d’écran. Si quelque chose ne fonctionne pas pour vous, merci de
+          nous le dire.

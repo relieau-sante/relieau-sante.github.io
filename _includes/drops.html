@@ -1,0 +1,2 @@
+{%- comment -%} A hundred drops. The first ones, as many as the number says, are dark {%- endcomment -%}
+<svg viewBox="0 0 257 89" aria-hidden="true"><g class="bad" fill="#0F2557">{%- for _i in (0..99) -%}{%- if _i == include.number -%}</g><g fill="#B4D0F8">{%- endif -%}{%- assign _c = _i | modulo: 20 | times: 13 | plus: 5 -%}{%- assign _r = _i | divided_by: 20 | times: 18 | plus: 10 -%}<use href="#dr" x="{{ _c }}" y="{{ _r }}"/>{%- endfor -%}</g></svg>

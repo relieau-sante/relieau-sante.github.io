@@ -1,0 +1,585 @@
+# The page “The pilot”
+# English https://relieau-sante.github.io/en/pilot.html
+# French  https://relieau-sante.github.io/fr/pilote.html
+#
+# The easiest way to change these words: https://relieau-sante.github.io/edit/
+#
+# By hand: change the words below "en:" (English) and "fr:" (French). Any sign may stand in them.
+# Keep the spaces at the start of each line and leave the names that end with a colon as they are.
+# A text without words disappears from the page.
+
+
+# ========================================================================================
+# For search engines and shared links
+# ========================================================================================
+
+search_engines:
+  # The name in the browser tab and in Google, about 60 signs
+  title:
+    en: >-
+      The Yaoundé water and hygiene pilot | Relieau Santé
+    fr: >-
+      Le pilote eau et hygiène de Yaoundé | Relieau Santé
+
+  # The lines below it in Google, about 150 signs
+  description:
+    en: >-
+      Design, timeline, measures and limits of a 15-month pilot proposed for 400 households and
+      two hospitals in Yaoundé, Cameroon.
+    fr: >-
+      Conception, calendrier, mesures et limites d’un pilote de 15 mois proposé pour 400 ménages
+      et deux hôpitaux de Yaoundé, au Cameroun.
+
+# ========================================================================================
+# Top of the page
+# ========================================================================================
+
+top:
+  title:
+    en: >-
+      The Yaoundé pilot
+    fr: >-
+      Le pilote de Yaoundé
+
+  introduction:
+    en: >-
+      In Yaoundé, the pilot would compare two session formats and two ways to get the equipment
+      in 400 households. It would record the costs and check habits in about 250 homes after one
+      and three months.
+    fr: >-
+      À Yaoundé, le pilote comparerait deux formats de séance et deux façons d’obtenir le
+      matériel auprès de 400 ménages. Il relèverait les coûts et contrôlerait les habitudes chez
+      environ 250 ménages, après un mois et trois mois.
+
+# ========================================================================================
+# Why begin in Yaoundé
+# ========================================================================================
+
+why_yaounde:
+  heading:
+    en: >-
+      Why begin in Yaoundé
+    fr: >-
+      Pourquoi commencer à Yaoundé
+
+  points:
+    - title:
+        en: >-
+          The need
+        fr: >-
+          Le besoin
+      text:
+        en: >-
+          In 2018, 14.9% of children under five in Yaoundé had diarrhoea within the two weeks
+          before the survey, against 11.9% nationally.[[eds]]
+        fr: >-
+          En 2018, 14,9 % des enfants de moins de cinq ans de Yaoundé avaient eu la diarrhée
+          dans les deux semaines précédant l’enquête, contre 11,9 % dans l’ensemble du
+          pays.[[eds]]
+
+    - title:
+        en: >-
+          Phones and pharmacies
+        fr: >-
+          Des téléphones et des pharmacies
+      text:
+        en: >-
+          In 2018, 90% of women aged 15 to 49 in Yaoundé owned a mobile phone.[[eds]] The city
+          also has large public hospitals and many pharmacies, so one team could organise a
+          first test.
+        fr: >-
+          En 2018, 90 % des femmes de 15 à 49 ans de Yaoundé possédaient un téléphone
+          portable.[[eds]] La ville a aussi de grands hôpitaux publics et de nombreuses
+          pharmacies. Une seule équipe pourrait donc y mener un premier test.
+
+    - title:
+        en: >-
+          The gap
+        fr: >-
+          Ce qui manque
+      text:
+        en: >-
+          Other projects, such as the work of Médecins Sans Frontières and the ministry in
+          Djoungolo,[[msf]] begin in the neighbourhood or around a reported case. We found none
+          in Cameroon that supports families at home after a hospital stay for diarrhoea.
+        fr: >-
+          D’autres projets, comme celui de Médecins Sans Frontières et du ministère à
+          Djoungolo,[[msf]] partent du quartier ou d’un cas signalé. Nous n’en avons trouvé
+          aucun au Cameroun qui accompagne les familles à la maison après un séjour à l’hôpital
+          pour une diarrhée.
+
+# ========================================================================================
+# How it would be organised
+# ========================================================================================
+
+organisation:
+  heading:
+    en: >-
+      How it would be organised
+    fr: >-
+      Comment il serait organisé
+
+  # The last one has no number and shows a drop in its place
+  steps:
+    - number: "2"
+      title:
+        en: >-
+          hospitals
+        fr: >-
+          hôpitaux
+      text:
+        en: >-
+          In Yaoundé, still to be confirmed
+        fr: >-
+          À Yaoundé, encore à confirmer
+
+    - number: "400"
+      title:
+        en: >-
+          households
+        fr: >-
+          ménages
+      text:
+        en: >-
+          With a child under five and a member treated for diarrhoea
+        fr: >-
+          Avec un enfant de moins de cinq ans et un membre soigné pour une diarrhée
+
+    - number: "4"
+      title:
+        en: >-
+          groups, drawn at random
+        fr: >-
+          groupes tirés au sort
+      text:
+        en: >-
+          Everyone would receive soap, chlorine tablets, reminders and vouchers
+        fr: >-
+          Tous recevraient du savon, des comprimés de chlore, des rappels et des bons
+
+    - number: "250"
+      title:
+        en: >-
+          homes checked
+        fr: >-
+          domiciles visités
+      text:
+        en: >-
+          Unannounced checks in about 250 of the 400, with their consent, after one and three
+          months, by staff who do not run the sessions
+        fr: >-
+          Contrôles sans préavis chez environ 250 des 400 ménages, avec leur accord, après un
+          mois et trois mois, par du personnel qui n’anime pas les séances
+
+    - number: ""
+      title:
+        en: >-
+          Decision
+        fr: >-
+          Décision
+      text:
+        en: >-
+          With public partners, to continue, adapt or stop
+        fr: >-
+          Avec les partenaires publics, poursuivre, adapter ou arrêter
+
+  groups_title:
+    en: >-
+      Chance would decide which version each family receives.
+    fr: >-
+      Le hasard déciderait de la version reçue par chaque famille.
+
+  groups_text:
+    en: >-
+      The four groups should then start out alike. Each comparison would set about
+      200 households against another 200. Home checks would cover at most about 125 of them on
+      each side.
+    fr: >-
+      Les quatre groupes devraient donc se ressembler au départ. Chaque comparaison opposerait
+      environ 200 ménages à 200 autres. Les contrôles à domicile porteraient sur environ
+      125 ménages au plus de chaque côté.
+
+  # The drawing with the houses
+  session:
+    en: >-
+      Session
+    fr: >-
+      Séance
+
+  sessions:
+    - en: >-
+        About 30 minutes
+      fr: >-
+        Environ 30 minutes
+
+    - en: >-
+        10 to 15 minutes, or on video
+      fr: >-
+        10 à 15 minutes, ou en vidéo
+
+  equipment:
+    en: >-
+      Container and handwashing station
+    fr: >-
+      Récipient et dispositif de lavage des mains
+
+  equipments:
+    - en: >-
+        Supplied
+      fr: >-
+        Fournis
+
+    - en: >-
+        Made at home
+      fr: >-
+        Fabriqués à la maison
+
+  each_group:
+    en: >-
+      About 100 households
+    fr: >-
+      Environ 100 ménages
+
+  drawing_note:
+    en: >-
+      Each house stands for one household.
+    fr: >-
+      Une maison représente un ménage.
+
+# ========================================================================================
+# A proposed timeline
+# ========================================================================================
+
+timeline:
+  heading:
+    en: >-
+      A proposed timeline
+    fr: >-
+      Un calendrier indicatif
+
+  text:
+    en: >-
+      Month 1 would be the month after a funding decision. No hospital or funder has confirmed
+      yet. Families who join in month 12 would get messages until month 18.
+    fr: >-
+      Le mois 1 serait celui qui suit la décision de financement. Aucun hôpital ni aucun
+      bailleur n’a encore donné son accord. Les familles inscrites au mois 12 recevraient des
+      messages jusqu’au mois 18.
+
+  month:
+    en: >-
+      Month
+    fr: >-
+      Mois
+
+  months:
+    en: >-
+      Months
+    fr: >-
+      Mois
+
+  # The months run from 1 to 15
+  phases:
+    - from: 1
+      to: 3
+      title:
+        en: >-
+          Approvals
+        fr: >-
+          Autorisations
+      text:
+        en: >-
+          Requests to hospitals, ethical clearance, then administrative research
+          authorisation[[loi]]
+        fr: >-
+          Demandes aux hôpitaux, clairance éthique, puis autorisation administrative de
+          recherche[[loi]]
+
+    - from: 4
+      to: 5
+      title:
+        en: >-
+          Design with local teams
+        fr: >-
+          Conception avec les équipes locales
+      text:
+        en: >-
+          Interviews with caregivers and staff, observation of discharge, then a workshop
+        fr: >-
+          Entretiens avec des accompagnants et du personnel, observation des sorties, puis
+          atelier
+
+    - from: 6
+      to: 7
+      title:
+        en: >-
+          First test
+        fr: >-
+          Premier essai
+      text:
+        en: >-
+          About 30 households, in addition to the 400. Enrolment starts only if sessions meet
+          the quality standard
+        fr: >-
+          Une trentaine de ménages, en plus des 400. Les inscriptions ne débutent que si les
+          séances atteignent le niveau de qualité fixé
+
+    - from: 7
+      to: 12
+      title:
+        en: >-
+          Enrolment
+        fr: >-
+          Inscriptions
+      text:
+        en: >-
+          400 households, with a midpoint review
+        fr: >-
+          400 ménages, avec un bilan à mi-parcours
+
+    - from: 13
+      to: 15
+      title:
+        en: >-
+          Results and decision
+        fr: >-
+          Résultats et décision
+      text:
+        en: >-
+          Last home checks, analysis and a decision with public partners
+        fr: >-
+          Dernières visites, analyse et décision avec les partenaires publics
+
+# ========================================================================================
+# Your own sections
+# ========================================================================================
+
+# To add a section to this page, write yes behind "show" and put your words in place of the examples.
+# It appears above the last section. For a second one, copy the lines from "- show" to the end.
+own_sections:
+  - show: no
+    heading:
+      en: >-
+        Heading
+      fr: >-
+        Titre
+    paragraphs:
+      - en: >-
+          The first paragraph. A link looks like [this](https://www.example.org).
+        fr: >-
+          Le premier paragraphe. Un lien s’écrit [ainsi](https://www.example.org).
+
+    points:
+      - title:
+          en: >-
+            A point
+          fr: >-
+            Un point
+        text:
+          en: >-
+            Its text
+          fr: >-
+            Son texte
+
+# ========================================================================================
+# What it would measure
+# ========================================================================================
+
+measures:
+  heading:
+    en: >-
+      What it would measure
+    fr: >-
+      Ce qu’il mesurerait
+
+  # The table. Its title is read out by screen readers
+  table_title:
+    en: >-
+      Questions, measures and what each answer could change
+    fr: >-
+      Questions, mesures et décisions possibles
+
+  table_columns:
+    - en: >-
+        Question
+      fr: >-
+        Question
+
+    - en: >-
+        How it would be measured
+      fr: >-
+        Comment on le mesurerait
+
+    - en: >-
+        What it could change
+      fr: >-
+        Ce que la réponse pourrait changer
+
+  table:
+    - question:
+        en: >-
+          Is delivery reliable?
+        fr: >-
+          La mise en œuvre est-elle fiable ?
+      measured:
+        en: >-
+          Families reached before discharge. Observed sessions scored against a checklist, which
+          at least 85% should meet
+        fr: >-
+          Familles rencontrées avant la sortie. Séances observées et notées selon une grille,
+          qu’au moins 85 % devraient respecter
+      change:
+        en: >-
+          Retrain, revise or pause enrolment at a hospital
+        fr: >-
+          Reprendre la formation, corriger ou suspendre les inscriptions dans un hôpital
+
+    - question:
+        en: >-
+          Do families keep the habits?
+        fr: >-
+          Les familles gardent-elles ces habitudes ?
+      measured:
+        en: >-
+          Chlorine in stored water, covered storage, soap and water at a handwashing place,
+          after one and three months
+        fr: >-
+          Chlore dans l’eau conservée, récipient couvert, eau et savon au point de lavage des
+          mains, après un mois et trois mois
+      change:
+        en: >-
+          Strengthen refills and reminders
+        fr: >-
+          Renforcer les recharges et les rappels
+
+    - question:
+        en: >-
+          Do families collect refills?
+        fr: >-
+          Les familles retirent-elles les recharges ?
+      measured:
+        en: >-
+          First and later vouchers used, and the cost of each refill
+        fr: >-
+          Premier bon et bons suivants utilisés, coût de chaque recharge
+      change:
+        en: >-
+          Change the refill route
+        fr: >-
+          Changer le circuit des recharges
+
+    - question:
+        en: >-
+          How do the costs and the habits seen at home differ between the versions?
+        fr: >-
+          Comment les coûts et les habitudes observées à la maison varient-ils d’une version à
+          l’autre ?
+      measured:
+        en: >-
+          Habits and costs compared between the two sessions, and between supplied and home-made
+          equipment
+        fr: >-
+          Habitudes et coûts comparés entre les deux séances, et entre matériel fourni et
+          matériel fabriqué
+      change:
+        en: >-
+          Keep what makes a difference and reach more families
+        fr: >-
+          Garder ce qui fait une différence et toucher plus de familles
+
+    - question:
+        en: >-
+          What would public services need to run it?
+        fr: >-
+          De quoi les services publics auraient-ils besoin pour prendre le relais ?
+      measured:
+        en: >-
+          Staff time, costs and responsibilities recorded with hospitals
+        fr: >-
+          Temps de travail, coûts et responsabilités relevés avec les hôpitaux
+      change:
+        en: >-
+          Continue, adapt or end the work with public partners
+        fr: >-
+          Poursuivre, adapter ou arrêter avec les partenaires publics
+
+# ========================================================================================
+# What it would not show
+# ========================================================================================
+
+limits:
+  heading:
+    en: >-
+      What it would not show
+    fr: >-
+      Ce qu’il ne montrerait pas
+
+  points:
+    - en: >-
+        Its effect on diarrhoea. Every group would receive the programme, so none could show
+        what happens without it. Illness would be recorded for exploration only.
+      fr: >-
+        Son effet sur les diarrhées. Tous les groupes suivraient le programme et aucun ne
+        montrerait donc ce qui se passe sans lui. Les épisodes de maladie seraient relevés à
+        titre exploratoire.
+
+    - en: >-
+        Small differences between versions. Gaps of less than about 20 percentage points could
+        go undetected.
+      fr: >-
+        De petits écarts entre les versions. Un écart de moins de 20 points de pourcentage
+        environ pourrait passer inaperçu.
+
+    - en: >-
+        Families who never reach a hospital. In Cameroon in 2018, advice or treatment was sought
+        at a public or parastatal hospital for 4.1% of children under five with recent
+        diarrhoea.[[eds]]
+      fr: >-
+        Les familles qui ne vont jamais à l’hôpital. Au Cameroun, en 2018, un conseil ou un
+        traitement avait été recherché dans un hôpital public ou parapublic pour 4,1 % des
+        enfants de moins de cinq ans ayant eu récemment la diarrhée.[[eds]]
+
+# ========================================================================================
+# What is still to be decided
+# ========================================================================================
+
+undecided:
+  heading:
+    en: >-
+      What is still to be decided
+    fr: >-
+      Ce qui reste à décider
+
+  points:
+    - en: >-
+        Which hospitals and pharmacies take part and on what terms
+      fr: >-
+        Quels hôpitaux et quelles pharmacies participent, et à quelles conditions
+
+    - en: >-
+        Whether families seen in outpatient or emergency care could join
+      fr: >-
+        Si les familles vues en consultation externe ou aux urgences peuvent participer
+
+    - en: >-
+        The languages of the messages and who reviews them
+      fr: >-
+        Les langues des messages et les personnes chargées de les relire
+
+    - en: >-
+        How to keep tablets away from young children and whom to call after an incident
+      fr: >-
+        Comment garder les comprimés hors de portée des jeunes enfants et qui appeler en cas
+        d’incident
+
+    - en: >-
+        Whether families who have joined would still get their messages if the pilot stops early
+        or ends in month 15, and who would pay for them
+      fr: >-
+        Si les familles inscrites recevraient encore leurs messages en cas d’arrêt anticipé du
+        pilote ou après le mois 15, et qui les financerait
+
+    - en: >-
+        Who would pay for reminders and refills after the pilot
+      fr: >-
+        Qui financerait les rappels et les recharges après le pilote

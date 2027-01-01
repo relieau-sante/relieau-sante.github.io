@@ -1,0 +1,28 @@
+# GitHub Pages builds the website from this folder after every change. The words are in the folder texts.
+url: https://relieau-sante.github.io # without a slash at the end. Change it when the website gets its own domain
+data_dir: texts
+theme: null
+timezone: Africa/Douala
+exclude: [README.md, briefs]
+
+# Change this number after a change to assets/css or assets/js, so that browsers do not show their old copy
+version: "39"
+
+# The file names of the pages, English and French, without .html
+addresses:
+  home: [index, index]
+  how: [how-it-works, fonctionnement]
+  evidence: [evidence, donnees-probantes]
+  pilot: [pilot, pilote]
+  about: [about, a-propos]
+  blog: [blog, blog]
+  support: [support, soutenir]
+  sources: [sources, sources]
+
+# The small drawings at the top of the pages
+drawings:
+  kit: { box: "6 250 272 212", style: "--share:17;--ratio:0.7794" }
+  session: { box: "54 140 712 322", style: "--share:31;--ratio:0.4522" }
+  walk: { box: "285 105 228 357", style: "--share:14;--ratio:1.5658" }
+  message: { box: "322 170 396 292", style: "--share:20.2;--ratio:0.737" }
+  home: { box: "-86 116 884 346", style: "--share:34;--ratio:0.3914" }

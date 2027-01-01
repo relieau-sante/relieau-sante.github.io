@@ -1,0 +1,336 @@
+# The page “Support us”
+# English https://relieau-sante.github.io/en/support.html
+# French  https://relieau-sante.github.io/fr/soutenir.html
+#
+# The easiest way to change these words: https://relieau-sante.github.io/edit/
+#
+# By hand: change the words below "en:" (English) and "fr:" (French). Any sign may stand in them.
+# Keep the spaces at the start of each line and leave the names that end with a colon as they are.
+# A text without words disappears from the page.
+
+
+# ========================================================================================
+# For search engines and shared links
+# ========================================================================================
+
+search_engines:
+  # The name in the browser tab and in Google, about 60 signs
+  title:
+    en: >-
+      Support a water and hygiene pilot in Yaoundé | Relieau Santé
+    fr: >-
+      Soutenir un pilote eau et hygiène à Yaoundé | Relieau Santé
+
+  # The lines below it in Google, about 150 signs
+  description:
+    en: >-
+      How donors, hospitals, public institutions and researchers can support a pilot on safe
+      water and hygiene for families leaving hospital in Yaoundé, Cameroon.
+    fr: >-
+      Comment les donateurs, les hôpitaux, les institutions publiques et les chercheurs peuvent
+      soutenir un pilote sur l’eau potable et l’hygiène à Yaoundé.
+
+# ========================================================================================
+# Top of the page
+# ========================================================================================
+
+top:
+  title:
+    en: >-
+      Support us
+    fr: >-
+      Nous soutenir
+
+  introduction:
+    en: >-
+      We are seeking a fiscal sponsor and non-binding pledges for a planned pilot with
+      400 households in Yaoundé. We cannot yet accept donations. Contact us for the pilot budget or
+      to discuss a partnership.
+    fr: >-
+      Nous recherchons une organisation qui puisse recevoir et gérer les dons, ainsi que des
+      intentions de financement sans engagement pour un projet pilote auprès de 400 ménages à
+      Yaoundé. Nous ne pouvons pas encore recevoir de dons. Écrivez-nous pour obtenir le budget
+      prévisionnel ou discuter d’un partenariat.
+
+  button:
+    en: >-
+      Book a 30-minute conversation
+    fr: >-
+      Réserver un créneau de 30 minutes
+
+  # The link beside the button. It shows these words as soon as there is an e-mail address in settings.yml
+  link:
+    en: >-
+      Write to us
+    fr: >-
+      Nous écrire
+
+  # Until then it shows these words
+  link_without_email:
+    en: >-
+      Message the founders on LinkedIn
+    fr: >-
+      Écrire aux fondatrices sur LinkedIn
+
+# ========================================================================================
+# Funding
+# ========================================================================================
+
+funding:
+  heading:
+    en: >-
+      Funding
+    fr: >-
+      Le financement
+
+  points:
+    - title:
+        en: >-
+          Talk with us first
+        fr: >-
+          Parlons-en d’abord
+      text:
+        en: >-
+          Tell us what you need to know before a decision. We will take you through the pilot, the
+          evidence and the budget.
+        fr: >-
+          Dites-nous ce que vous devez savoir avant de décider. Nous vous présenterons le pilote,
+          les données disponibles et le budget.
+
+    - title:
+        en: >-
+          Discuss a non-binding pledge
+        fr: >-
+          Parler d’une promesse de financement non contraignante
+      text:
+        en: >-
+          Full or partial funding would help. The first steps are approvals, design with local teams
+          and a first test with about 30 households.
+        fr: >-
+          Un financement total ou partiel nous aiderait. Les premières étapes sont les autorisations,
+          la conception avec les équipes locales et un premier essai auprès d’une trentaine de
+          ménages.
+
+    - title:
+        en: >-
+          Support a second year
+        fr: >-
+          Soutenir une deuxième année
+      text:
+        en: >-
+          If the results are promising, further funding could bring the programme to more
+          families and hospitals.
+        fr: >-
+          Si les résultats sont prometteurs, un financement supplémentaire permettrait de
+          proposer le programme à plus de familles et d’hôpitaux.
+
+  notice:
+    en: >-
+      Donations will become possible once we have a fiscal sponsor, a registered organisation
+      that would receive and manage them for Relieau Santé.
+    fr: >-
+      Les dons deviendront possibles dès que nous aurons trouvé une structure porteuse. Cet
+      organisme enregistré les recevrait et les gérerait pour le compte de Relieau Santé.
+
+# ========================================================================================
+# Other ways to help
+# ========================================================================================
+
+other_ways:
+  heading:
+    en: >-
+      Other ways to help
+    fr: >-
+      D’autres façons d’aider
+
+  # "document" shows the link to a file from the list below. It may be left out
+  points:
+    - title:
+        en: >-
+          Hospitals in Yaoundé
+        fr: >-
+          Hôpitaux de Yaoundé
+      text:
+        en: >-
+          Could your hospital identify about 67 eligible families a month for six months? If
+          half of them agree, about 34 families would join each month. Tell us how patients
+          leave your wards today and what a short session would ask of your staff.
+        fr: >-
+          Votre hôpital pourrait-il repérer environ 67 familles éligibles par mois pendant six
+          mois ? Si la moitié d’entre elles acceptait, environ 34 familles seraient inscrites
+          chaque mois. Dites-nous comment les patients quittent vos services aujourd’hui et ce
+          qu’une courte séance demanderait à vos équipes.
+      document: hospital
+
+    - title:
+        en: >-
+          Public institutions
+        fr: >-
+          Institutions publiques
+      text:
+        en: >-
+          Tell us how the pilot could serve national priorities and which authorisations apply.
+        fr: >-
+          Dites-nous comment le pilote pourrait servir les priorités nationales et quelles
+          autorisations s’appliquent.
+      document: government
+
+    - title:
+        en: >-
+          Organisations in Cameroon
+        fr: >-
+          Organisations au Cameroun
+      text:
+        en: >-
+          We are looking for one to lead approvals, logistics and work with pharmacies alongside
+          the founders.
+        fr: >-
+          Nous en cherchons une pour conduire les démarches d’autorisation, la logistique et le
+          travail avec les pharmacies aux côtés des fondatrices.
+
+    - title:
+        en: >-
+          Pharmacies and researchers
+        fr: >-
+          Pharmacies et chercheurs
+      text:
+        en: >-
+          Advise us on vouchers, stock and refills, or review the design before the protocol is
+          final.
+        fr: >-
+          Conseillez-nous sur les bons, les stocks et les recharges, ou relisez la conception
+          avant la version finale du protocole.
+
+  in_the_other_language:
+    en: >-
+      En français
+    fr: >-
+      In English
+
+# ========================================================================================
+# The files that visitors can download
+# ========================================================================================
+
+# The files are in assets/docs. To replace one, upload a new file with the same name to that folder.
+documents:
+  hospital:
+    name:
+      en: >-
+        Hospital brief
+      fr: >-
+        Note aux hôpitaux
+    file:
+      en: >-
+        Relieau-Sante-Hospital-Brief-EN.pdf
+      fr: >-
+        Relieau-Sante-Note-aux-Hopitaux-FR.pdf
+    size:
+      en: >-
+        291 KB
+      fr: >-
+        292 Ko
+
+  government:
+    name:
+      en: >-
+        Government brief
+      fr: >-
+        Note aux institutions publiques
+    file:
+      en: >-
+        Relieau-Sante-Government-Brief-EN.pdf
+      fr: >-
+        Relieau-Sante-Note-aux-Institutions-Publiques-FR.pdf
+    size:
+      en: >-
+        256 KB
+      fr: >-
+        257 Ko
+
+# ========================================================================================
+# Your own sections
+# ========================================================================================
+
+# To add a section to this page, write yes behind "show" and put your words in place of the examples.
+# It appears above the last section. For a second one, copy the lines from "- show" to the end.
+own_sections:
+  - show: no
+    heading:
+      en: >-
+        Heading
+      fr: >-
+        Titre
+    paragraphs:
+      - en: >-
+          The first paragraph. A link looks like [this](https://www.example.org).
+        fr: >-
+          Le premier paragraphe. Un lien s’écrit [ainsi](https://www.example.org).
+
+    points:
+      - title:
+          en: >-
+            A point
+          fr: >-
+            Un point
+        text:
+          en: >-
+            Its text
+          fr: >-
+            Son texte
+
+# ========================================================================================
+# How to reach us
+# ========================================================================================
+
+contact:
+  heading:
+    en: >-
+      How to reach us
+    fr: >-
+      Comment nous joindre
+
+  write_heading:
+    en: >-
+      Write
+    fr: >-
+      Écrire
+
+  # Shown while there is no e-mail address in settings.yml. The name takes the place of {name}
+  write_text:
+    en: >-
+      You can write to the founders on LinkedIn, in English or French.
+    fr: >-
+      Vous pouvez écrire aux fondatrices sur LinkedIn, en français ou en anglais.
+
+  linkedin_link:
+    en: >-
+      {name} on LinkedIn
+    fr: >-
+      {name} sur LinkedIn
+
+  # Shown as soon as there is an e-mail address
+  email_text:
+    en: >-
+      You can write to us in English or French.
+    fr: >-
+      Vous pouvez nous écrire en français ou en anglais.
+
+  meet_heading:
+    en: >-
+      Meet
+    fr: >-
+      Se parler
+
+  meet_text:
+    en: >-
+      Booking opens a calendar managed by Camille Ray. The page is in English and the
+      conversation can be in English or French.
+    fr: >-
+      La réservation ouvre un agenda tenu par Camille Ray. La page est en anglais, mais
+      l’échange peut se tenir en français.
+
+  notice:
+    en: >-
+      Please do not send patient names or medical details.
+    fr: >-
+      Merci de ne transmettre ni nom de patient ni donnée médicale.

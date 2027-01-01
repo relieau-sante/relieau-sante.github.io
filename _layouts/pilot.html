@@ -1,0 +1,34 @@
+---
+layout: base
+---
+{%- include vars.html -%}{%- assign h = site.data.pilot -%}{%- assign style = site.drawings[page.drawing].style -%}
+<div class="open with-pic" style="{{ style }}">{% include e.html tag="h1" x=h.top.title %}{% include e.html tag="p" class="lede" x=h.top.introduction %}{% include e.html tag="p" class="prelim" x=every.notices.plans %}</div>
+{% assign s = h.why_yaounde %}{% include side.html %}<section class="run {{ side }} first with-pic" id="why" style="{{ style }}"><span class="lead-in"></span>{% include picture.html %}
+  {% include e.html tag="h2" x=s.heading %}
+  {% include points.html list=s.points class="three" %}
+</section>
+{% assign s = h.organisation %}{% include side.html %}<section class="run {{ side }}" id="design">
+  {% include e.html tag="h2" x=s.heading %}
+  <ol class="flow">{% for r in s.steps %}<li>{% if r.number and r.number != "" %}<b>{{ r.number }}</b> {% else %}{% include drop.html class="dp big" fill="#1C6FEA" %}{% endif %}<strong>{% include t.html x=r.title %}</strong><span>{% include t.html x=r.text %}</span></li>{% endfor %}</ol>
+  <div class="two gap" id="groups">
+    <div class="body">{% include e.html tag="h3" class="h2" x=s.groups_title %}{% include e.html tag="p" x=s.groups_text %}</div>
+    <figure class="fig"><table class="arms"><caption class="vh">{% include t.html x=s.each_group %}</caption>
+      <thead><tr><td></td><th colspan="2" scope="colgroup">{% include t.html x=s.equipment %}</th></tr><tr><th scope="col">{% include t.html x=s.session %}</th>{% for c in s.equipments %}<th scope="col">{% include t.html x=c %}</th>{% endfor %}</tr></thead>
+      <tbody>{% for r in s.sessions %}<tr><th scope="row">{% include t.html x=r %}</th>{% for c in s.equipments %}<td>{% include houses.html %}<span>{% include t.html x=s.each_group %}</span></td>{% endfor %}</tr>{% endfor %}</tbody></table>
+      {% include e.html tag="figcaption" x=s.drawing_note %}</figure>
+  </div>
+</section>
+{% assign s = h.timeline %}{% include side.html %}<section class="run {{ side }}" id="timeline">
+  <div class="two">{% include e.html tag="h2" x=s.heading %}<div class="body">{% include e.html tag="p" x=s.text %}</div></div>
+  {% include chart-gantt.html data=s %}
+</section>
+{% include own-sections.html list=h.own_sections %}
+{% assign s = h.measures %}{% include side.html %}<section class="run {{ side }} last" id="measures">{% include drop-end.html %}
+  {% include e.html tag="h2" x=s.heading %}
+  <div class="tbl" tabindex="0" role="region" aria-label="{{ s.table_title[l] | escape }}"><table class="stack"><caption class="vh">{% include t.html x=s.table_title %}</caption>
+<thead><tr>{% for c in s.table_columns %}<th scope="col">{% include t.html x=c %}</th>{% endfor %}</tr></thead>
+{% assign c = s.table_columns %}<tbody>{% for r in s.table %}<tr><th scope="row">{% include t.html x=r.question %}</th><td data-l="{{ c[1][l] | escape }}"><span>{% include t.html x=r.measured %}</span></td><td data-l="{{ c[2][l] | escape }}"><span>{% include t.html x=r.change %}</span></td></tr>{% endfor %}</tbody></table></div>
+  <div class="two even gap" id="limits"><div>{% include e.html tag="h2" x=h.limits.heading %}<ul class="ticks">{% for p in h.limits.points %}{% include e.html tag="li" x=p %}{% endfor %}</ul></div>
+    <div>{% include e.html tag="h2" x=h.undecided.heading %}<ul class="ticks">{% for p in h.undecided.points %}{% include e.html tag="li" x=p %}{% endfor %}</ul></div></div>
+  {% include onward.html to="about" %}
+</section>

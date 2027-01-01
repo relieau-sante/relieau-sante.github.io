@@ -1,0 +1,45 @@
+---
+layout: base
+---
+{%- include vars.html -%}{%- assign h = site.data.evidence -%}{%- assign style = site.drawings[page.drawing].style -%}
+<div class="open with-pic" style="{{ style }}">{% include e.html tag="h1" x=h.top.title %}{% include e.html tag="p" class="lede" x=h.top.introduction %}</div>
+{% assign s = h.two_countries %}{% include side.html %}<section class="run {{ side }} first with-pic" style="{{ style }}"><span class="lead-in"></span><i class="evening"></i>{% include picture.html %}
+  <div class="two">
+    <div class="body">{% include e.html tag="h2" x=s.heading %}{% include e.html tag="p" x=s.text %}
+      <ul class="places">{% for p in s.places %}<li{% if forloop.last %} class="us"{% endif %}><b>{% include t.html x=p.name %}</b> {% include t.html x=p.text %}</li>{% endfor %}</ul></div>
+    <figure class="world">{% include art/map.html map=s.map %}</figure>
+  </div>
+</section>
+{% assign s = h.results %}{% include side.html %}<section class="run {{ side }} night" id="results"><span class="ground after"></span>
+  {% include e.html tag="h2" class="big" x=s.big_sentence %}{% include e.html tag="p" class="note" x=s.its_source %}
+  <figure class="fig gap"><h3>{% include t.html x=s.chart_title %} <small>{% include t.html x=s.chart_subtitle %}</small></h3>{% include chart-less.html data=s %}{% include e.html tag="figcaption" x=s.chart_note %}</figure>
+  <details class="fold"><summary>{% include t.html x=s.table_title %}</summary><div class="tbl" tabindex="0" role="region" aria-label="{{ s.table_title[l] | escape }}"><table class="stack early">{% include e.html tag="caption" class="vh" x=s.table_title %}
+    <thead><tr>{% for c in s.table_columns %}<th scope="col">{% include t.html x=c %}</th>{% endfor %}</tr></thead>
+    <tbody>{% for r in s.table %}{% capture k %}[[{{ r.source }}]]{% endcapture %}<tr><th scope="row"><a{% unless cited contains k %} id="cite-{{ r.source }}"{% assign cited = cited | append: k %}{% endunless %} href="{{ site.addresses.sources[i] }}.html#ref-{{ r.source }}">{% include t.html x=r.study %}</a></th>{% for c in r.cells %}{% assign column = s.table_columns[forloop.index] %}<td data-l="{{ column[l] | escape }}"><span>{% include t.html x=c %}</span></td>{% endfor %}</tr>{% endfor %}</tbody></table></div></details>
+</section>
+{% assign s = h.lasting %}{% include side.html %}<section class="run {{ side }}" id="lasting">
+  <div class="two">
+    <div class="body">{% include e.html tag="h2" x=s.heading %}{% for p in s.paragraphs %}{% include e.html tag="p" x=p %}{% endfor %}</div>
+    <figure class="fig"><h3>{% include t.html x=s.chart_title %} <small>{% include t.html x=s.chart_subtitle %}</small></h3>{% include chart-fade.html data=s %}{% include e.html tag="figcaption" x=s.chart_note %}</figure>
+  </div>
+  {% include e.html tag="h3" class="gap" x=s.other_heading %}
+  {% include points.html list=s.other_results class="three" %}
+</section>
+{% assign s = h.yaounde %}{% include side.html %}<section class="run {{ side }}" id="adapted">
+  <div class="two">{% include e.html tag="h2" x=s.heading %}<div class="body">{% for p in s.paragraphs %}{% include e.html tag="p" x=p %}{% endfor %}</div></div>
+  <div class="tbl" tabindex="0" role="region" aria-label="{{ s.table_title[l] | escape }}"><table class="stack pairs"><caption class="vh">{% include t.html x=s.table_title %}</caption>
+<thead><tr>{% for c in s.table_columns %}<th scope="col"{% if forloop.index == 4 %} class="us"{% endif %}>{% include t.html x=c %}</th>{% endfor %}</tr></thead>
+{% assign c = s.table_columns %}<tbody>{% for r in s.table %}<tr><th scope="row">{% include t.html x=r.feature %}</th>{% if r.bangladesh[l] == r.drc[l] %}<td colspan="2" data-l="{{ s.both_trials[l] | escape }}"><span>{% include t.html x=r.bangladesh %}</span></td>{% else %}<td data-l="{{ c[1][l] | escape }}"><span>{% include t.html x=r.bangladesh %}</span></td><td data-l="{{ c[2][l] | escape }}"><span>{% include t.html x=r.drc %}</span></td>{% endif %}<td data-l="{{ c[3][l] | escape }}" class="us"><span>{% include t.html x=r.pilot %}</span></td></tr>{% endfor %}</tbody></table></div>
+  {% include e.html tag="h3" class="gap" x=s.known_heading %}
+  {% include points.html list=s.known class="three" %}
+</section>
+{% include own-sections.html list=h.own_sections %}
+{% assign s = h.wider_research %}{% include side.html %}<section class="run {{ side }} last" id="wider">{% include drop-end.html %}
+  <div class="two">{% include e.html tag="h2" x=s.heading %}<div class="body">{% include e.html tag="p" x=s.text %}</div></div>
+  <details class="fold"><summary>{% include t.html x=s.table_title %}</summary><div class="tbl" tabindex="0" role="region" aria-label="{{ s.table_description[l] | escape }}"><table class="stack wide-t"><caption class="vh">{% include t.html x=s.table_description %}</caption>
+    <thead><tr>{% for c in s.table_columns %}<th scope="col">{% include t.html x=c %}</th>{% endfor %}</tr></thead>
+    {% assign c = s.table_columns %}<tbody>{% for r in s.table %}<tr><th scope="row">{% include t.html x=r.study %}{% capture _t %}[[{{ r.source }}]]{% if r.second_source %}[[{{ r.second_source }}]]{% endif %}{% endcapture %}{% include cite.html %}{{ _t }}</th><td data-l="{{ c[1][l] | escape }}"><span>{% include t.html x=r.tested %}</span></td><td data-l="{{ c[2][l] | escape }}"><span><strong class="res {{ r.effect }}">{% include t.html x=r.result %}</strong>{% include t.html x=r.details %}</span></td></tr>{% endfor %}</tbody></table></div></details>
+  {% include e.html tag="h2" class="gap" id="uncertain" x=h.uncertain.heading %}
+  {% include points.html list=h.uncertain.points class="three" %}
+  {% include onward.html to="pilot" %}
+</section>

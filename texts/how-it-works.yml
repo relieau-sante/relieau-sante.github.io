@@ -1,0 +1,314 @@
+# The page “How it works”
+# English https://relieau-sante.github.io/en/how-it-works.html
+# French  https://relieau-sante.github.io/fr/fonctionnement.html
+#
+# The easiest way to change these words: https://relieau-sante.github.io/edit/
+#
+# By hand: change the words below "en:" (English) and "fr:" (French). Any sign may stand in them.
+# Keep the spaces at the start of each line and leave the names that end with a colon as they are.
+# A text without words disappears from the page.
+
+
+# ========================================================================================
+# For search engines and shared links
+# ========================================================================================
+
+search_engines:
+  # The name in the browser tab and in Google, about 60 signs
+  title:
+    en: >-
+      From hospital to home, step by step | Relieau Santé
+    fr: >-
+      De l’hôpital à la maison, étape par étape | Relieau Santé
+
+  # The lines below it in Google, about 150 signs
+  description:
+    en: >-
+      The four stages of the proposed programme, from a bedside session on water treatment and
+      handwashing to phone messages and refills at a pharmacy.
+    fr: >-
+      Les quatre étapes du programme envisagé, d’une séance au chevet du patient sur l’eau et le
+      lavage des mains jusqu’aux recharges en pharmacie.
+
+# ========================================================================================
+# Top of the page
+# ========================================================================================
+
+top:
+  title:
+    en: >-
+      How the programme would work
+    fr: >-
+      Comment fonctionnerait le programme
+
+  introduction:
+    en: >-
+      It would serve families with a child under five when anyone in the household is treated in
+      hospital for diarrhoea. It would start at the bedside and continue at home.
+    fr: >-
+      Il s’adresserait aux familles ayant un enfant de moins de cinq ans, quand une personne du
+      foyer est soignée à l’hôpital pour une diarrhée. Il commencerait au chevet du patient et
+      se poursuivrait à la maison.
+
+# ========================================================================================
+# The four stages
+# ========================================================================================
+
+# Keep four of them. Each belongs to a drawing. Screen readers read out the description of the picture
+stages:
+  - title:
+      en: >-
+        In hospital
+      fr: >-
+        À l’hôpital
+    text:
+      en: >-
+        Before the family goes home, a health promoter would open a picture guide with the
+        caregiver. They would talk about treating water, storing it safely and washing hands
+        with soap. The pilot would compare a session of about 30 minutes with a shorter one.
+      fr: >-
+        Avant le retour à la maison, un agent de promotion de la santé ouvrirait un guide
+        illustré avec l’accompagnant. Ils parleraient du traitement de l’eau, de sa conservation
+        et du lavage des mains au savon. Le pilote comparerait une séance d’environ 30 minutes à
+        une séance plus courte.
+    picture:
+      en: >-
+        A health promoter faces a caregiver and a child on a hospital bed. They look together at
+        a picture guide showing a covered water container, handwashing and a glass of water.
+      fr: >-
+        Un agent de promotion de la santé est assis face à une accompagnante et à un enfant sur
+        un lit d’hôpital. Ils regardent ensemble un guide illustré qui montre un récipient d’eau
+        couvert, le lavage des mains et un verre d’eau.
+
+  - title:
+      en: >-
+        Going home
+      fr: >-
+        Retour à la maison
+    text:
+      en: >-
+        The family would leave with soap and a first supply of chlorine tablets. Some families
+        would also receive a covered container and a handwashing station. Others would learn to
+        make both.
+      fr: >-
+        La famille repartirait avec du savon et une première dotation de comprimés de chlore.
+        Une partie des familles recevrait aussi un récipient couvert et un dispositif de lavage
+        des mains. Les autres apprendraient à les fabriquer.
+    picture:
+      en: >-
+        A caregiver and a child walk away from a health building with a covered water container.
+        A yellow shared taxi waits by the road, with the hills of a city behind.
+      fr: >-
+        Une accompagnante et un enfant s’éloignent d’une formation sanitaire avec un récipient
+        d’eau couvert. Un taxi jaune attend au bord de la route, devant les collines d’une
+        ville.
+
+  - title:
+      en: >-
+        Continued support
+      fr: >-
+        Accompagnement
+    text:
+      en: >-
+        Voice calls and texts would arrive on a basic mobile phone. Families would need no
+        smartphone and no mobile data. The plan is 16 messages over six months.
+      fr: >-
+        Des appels vocaux et des SMS arriveraient sur un téléphone ordinaire, sans smartphone ni
+        connexion internet. Le plan prévoit 16 messages sur six mois.
+    picture:
+      en: >-
+        At home, a caregiver listens to a voice message on a keypad phone beside a covered water
+        container. A man helps a child wash his hands at a handwashing station.
+      fr: >-
+        À la maison, une femme écoute un message vocal sur un téléphone à touches, près d’un
+        récipient d’eau couvert. Un homme aide un enfant à se laver les mains au dispositif de
+        lavage.
+
+  - title:
+      en: >-
+        Collecting refills
+      fr: >-
+        Recharges
+    text:
+      en: >-
+        An electronic voucher would let the family collect more chlorine tablets from a pharmacy
+        in or near the hospital. The project would pay for them.
+      fr: >-
+        Avec un bon électronique, la famille retirerait d’autres comprimés de chlore dans une
+        pharmacie, à l’hôpital ou à proximité. Le projet les paierait.
+    picture:
+      en: >-
+        The caregiver shows a code on her phone at a pharmacy counter. The pharmacist hands her
+        a small box of water-treatment supplies.
+      fr: >-
+        Au comptoir d’une pharmacie, une femme montre un code sur son téléphone. La pharmacienne
+        lui remet une petite boîte de produits de traitement de l’eau.
+
+# ========================================================================================
+# Why water and hands
+# ========================================================================================
+
+routes:
+  heading:
+    en: >-
+      Why water and hands
+    fr: >-
+      Pourquoi l’eau et les mains
+
+  text:
+    en: >-
+      Germs that cause diarrhoea leave the body in stools and reach other people by several
+      routes.[[curtis]] The programme would act on two of them.
+    fr: >-
+      Les germes responsables de la diarrhée quittent le corps dans les selles et atteignent
+      d’autres personnes par plusieurs voies.[[curtis]] Le programme agirait sur deux d’entre
+      elles.
+
+  note:
+    en: >-
+      Toilets and drainage matter too. The programme would complement public work on both. It
+      cannot replace it.
+    fr: >-
+      Les toilettes et l’assainissement comptent aussi. Le programme compléterait l’action
+      publique dans ces domaines, sans pouvoir la remplacer.
+
+  from:
+    en: >-
+      Stools of a person who is ill
+    fr: >-
+      Selles d’une personne malade
+
+  to:
+    en: >-
+      Others in the household
+    fr: >-
+      Autres membres du ménage
+
+  # Keep four of them. The programme acts on the first two
+  rows:
+    - route:
+        en: >-
+          Water
+        fr: >-
+          Eau
+      text:
+        en: >-
+          Chlorine tablets and a covered container
+        fr: >-
+          Comprimés de chlore et récipient couvert
+
+    - route:
+        en: >-
+          Hands
+        fr: >-
+          Mains
+      text:
+        en: >-
+          Soap and a place to wash hands
+        fr: >-
+          Savon et endroit où se laver les mains
+
+    - route:
+        en: >-
+          Food
+        fr: >-
+          Aliments
+      text:
+        en: >-
+          Protected in part when the cook washes hands
+        fr: >-
+          Protégés en partie quand on se lave les mains avant de cuisiner
+
+    - route:
+        en: >-
+          Flies, floors and drains
+        fr: >-
+          Mouches, sols et eaux usées
+      text:
+        en: >-
+          Outside the programme
+        fr: >-
+          Hors du programme
+
+# ========================================================================================
+# Your own sections
+# ========================================================================================
+
+# To add a section to this page, write yes behind "show" and put your words in place of the examples.
+# It appears above the last section. For a second one, copy the lines from "- show" to the end.
+own_sections:
+  - show: no
+    heading:
+      en: >-
+        Heading
+      fr: >-
+        Titre
+    paragraphs:
+      - en: >-
+          The first paragraph. A link looks like [this](https://www.example.org).
+        fr: >-
+          Le premier paragraphe. Un lien s’écrit [ainsi](https://www.example.org).
+
+    points:
+      - title:
+          en: >-
+            A point
+          fr: >-
+            Un point
+        text:
+          en: >-
+            Its text
+          fr: >-
+            Son texte
+
+# ========================================================================================
+# Consent, privacy and clinical review
+# ========================================================================================
+
+care:
+  heading:
+    en: >-
+      Consent, privacy and clinical review
+    fr: >-
+      Consentement, confidentialité et validation clinique
+
+  points:
+    - title:
+        en: >-
+          Free to decline
+        fr: >-
+          Libre de refuser
+      text:
+        en: >-
+          A family could decline, or leave later, without any effect on care. Consent would also
+          cover the survey calls and the unannounced home checks.
+        fr: >-
+          Une famille pourrait refuser, ou se retirer plus tard, sans conséquence sur les soins.
+          Le consentement porterait aussi sur les appels d’enquête et sur les visites inopinées.
+
+    - title:
+        en: >-
+          Personal data
+        fr: >-
+          Données personnelles
+      text:
+        en: >-
+          Phone numbers and health information would be collected only with consent and handled
+          under Cameroonian data protection law.
+        fr: >-
+          Les numéros de téléphone et les informations de santé ne seraient recueillis qu’avec
+          le consentement des familles. La loi camerounaise sur la protection des données
+          s’appliquerait.
+
+    - title:
+        en: >-
+          Clinical review
+        fr: >-
+          Validation clinique
+      text:
+        en: >-
+          Cameroonian clinicians would review and approve all materials for families before use.
+          This site gives no medical advice.
+        fr: >-
+          Des cliniciens camerounais reliraient et approuveraient tous les supports destinés aux
+          familles avant leur usage. Ce site ne donne aucun avis médical.

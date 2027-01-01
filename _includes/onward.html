@@ -1,0 +1,2 @@
+{%- assign _x = every.next[include.to] -%}
+<p class="next-page"><a class="btn alt" href="{{ site.addresses[include.to][i] }}.html">{% include t.html x=every.next.next %}<!-- --> {% include t.html x=_x %}</a></p>

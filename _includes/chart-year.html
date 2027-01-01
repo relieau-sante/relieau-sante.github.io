@@ -1,0 +1,11 @@
+{%- comment -%} The two trials side by side: diarrhoea over the year, then two pairs of bars for the habits after it {%- endcomment -%}
+{%- assign _e = include.data -%}
+{%- include chart-key.html a=_e.programme b=_e.standard_advice -%}
+<div class="year">
+{%- for _r in _e.trials -%}
+<section><h4>{% include t.html x=_r.country %} <small>{{ _r.study | escape }}</small></h4>{% include e.html tag="p" x=_r.description %}<p class="less"><b>{{ _r.less_diarrhoea }}{{ percent }}</b> {% include t.html x=_e.less_diarrhoea %}</p><p class="then">{% include t.html x=_e.after_one_year %}</p><dl>
+{%- assign _bars = "handwashing,clean_water" | split: "," -%}
+{%- for _b in _bars -%}{%- assign _x = _e[_b] -%}<div><dt>{% include t.html x=_x %}</dt><dd><i style="--v:{{ _r[_b][0] }}"></i><b><span class="vh">{% include t.html x=_e.programme %} </span>{{ _r[_b][0] }}{{ percent }}</b></dd><dd class=std><i style="--v:{{ _r[_b][1] }}"></i><b><span class="vh">{% include t.html x=_e.standard_advice %} </span>{{ _r[_b][1] }}{{ percent }}</b></dd></div>{%- endfor -%}
+</dl></section>
+{%- endfor -%}
+</div>

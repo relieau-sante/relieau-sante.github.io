@@ -1,0 +1,7 @@
+{%- comment -%} Fifteen months, one bar for each phase. The months count from a funding decision {%- endcomment -%}
+{%- assign _e = include.data -%}{%- assign _ticks = "1,4,7,10,13,15" | split: "," -%}{%- assign _to = "to" -%}{%- if l == "fr" -%}{%- assign _to = "à" -%}{%- endif -%}
+<div class="gantt"><div class="gax" aria-hidden="true"><div class="lane">{% for _x in _ticks %}<span style="grid-column:{{ _x }}/span {% if _x == "15" %}1{% else %}3{% endif %}">{{ _e.month[l] | escape }}&nbsp;{{ _x }}</span>{% endfor %}</div></div><ol>
+{%- for _r in _e.phases -%}{%- assign _k = _r.to | minus: _r.from -%}{%- assign _z = _r.to | plus: 1 -%}
+<li><p class="lab"><b>{% include t.html x=_r.title %}</b><span>{% include t.html x=_r.text %}</span></p><div class="lane"><i style="grid-column:{{ _r.from }}/{{ _z }}"><em class="{% if _k > 4 %}in{% elsif _r.to > 12 %}before{% else %}after{% endif %}">{{ _e.months[l] | escape }} {{ _r.from }} {{ _to }} {{ _r.to }}</em></i></div></li>
+{%- endfor -%}
+</ol></div>

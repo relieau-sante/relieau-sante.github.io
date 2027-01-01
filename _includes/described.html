@@ -1,0 +1,15 @@
+{%- comment -%} What search engines read about the organisation, the website and the place of this page in it {%- endcomment -%}
+{%- if include.home -%}
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"{{ site.url }}/#site","name":"Relieau Santé","alternateName":"Relieau Sante","url":"{{ site.url }}/","inLanguage":["en","fr"]},{"@type":"Organization","@id":"{{ site.url }}/#organisation","name":"Relieau Santé","url":"{{ site.url }}/","logo":"{{ site.url }}/assets/img/apple-touch-icon.png","description":{{ every.foot.about[l] | jsonify }},"founder":[
+{%- for _f in about.founders.people -%}{%- unless forloop.first -%},{%- endunless -%}{"@type":"Person","name":{{ _f.name | jsonify }},"jobTitle":{{ _f.role[l] | jsonify }}{% if settings.show_linkedin and _f.linkedin %},"sameAs":{{ _f.linkedin | jsonify }}{% endif %}}{%- endfor -%}
+]}]}
+{%- else -%}
+{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":{{ every.menu.home[l] | jsonify }},"item":"{{ site.url }}/{{ l }}/"},
+{%- assign _n = 2 -%}
+{%- if page.within -%}{"@type":"ListItem","position":2,"name":{{ every.menu[page.within][l] | jsonify }},"item":"{{ site.url }}/{{ l }}/{{ site.addresses[page.within][i] }}.html"},{%- assign _n = 3 -%}{%- endif -%}
+{"@type":"ListItem","position":{{ _n }},"name":{{ every.menu[page.id][l] | default: page.title | jsonify }},"item":"{{ at }}"}]}
+{%- if page.id == "blog" and posts.size > 0 -%},{"@type":"Blog","@id":"{{ at }}#blog","name":{{ d.search_engines.title[l] | jsonify }},"url":"{{ at }}","inLanguage":"{{ l }}","publisher":{"@type":"Organization","name":"Relieau Santé","url":"{{ site.url }}/"},"blogPost":[
+{%- for _e in posts -%}{%- include post-id.html at=_e -%}{%- unless forloop.first -%},{%- endunless -%}{"@type":"BlogPosting","headline":{% if p.title[l] and p.title[l] != "" %}{{ p.title[l] | jsonify | replace: "</", "<\/" }}{% else %}{{ p.title[o] | jsonify | replace: "</", "<\/" }}{% endif %},"datePublished":"{{ day }}","url":"{{ at }}#{{ id }}"}{%- endfor -%}
+]}{%- endif -%}
+]}
+{%- endif -%}

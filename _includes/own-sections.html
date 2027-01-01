@@ -1,0 +1,8 @@
+{%- comment -%} The sections that the founders add themselves, see own_sections in the files of the folder texts {%- endcomment -%}
+{%- for _o in include.list -%}{%- if _o.show -%}
+{%- include side.html %}
+<section class="run {{ side }}">
+  <div class="two">{% include e.html tag="h2" x=_o.heading %}<div class="body">{% for _q in _o.paragraphs %}{% include e.html tag="p" x=_q %}{% endfor %}</div></div>
+  <div>{% include points.html list=_o.points class="three" %}</div>
+</section>
+{%- endif -%}{%- endfor -%}

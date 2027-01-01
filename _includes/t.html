@@ -1,0 +1,14 @@
+{%- comment -%}
+One text in the language of the page, for example: include t.html x=h.top.title
+**bold**, [a link](https://www.example.org) and [[id of a source]] work in every text. All other signs appear as they are.
+The blog also asks for a language, include t.html x=p.title lang="en", or gives one paragraph, include t.html s=paragraph lang="en"
+{%- endcomment -%}
+{%- assign _l = include.lang | default: page.lang -%}
+{%- if include.s -%}{%- assign _t = include.s | escape -%}{%- else -%}{%- assign _t = include.x[_l] | escape -%}{%- endif -%}
+{%- if _t contains "&#39;" -%}{%- assign _t = _t | replace: "&#39;", "’" -%}{%- endif -%}
+{%- if _t contains "**" -%}{%- include bold.html -%}{%- endif -%}
+{%- if _t contains "](" -%}{%- include links.html -%}{%- endif -%}
+{%- if _l == "fr" -%}{%- assign _t = _t | replace: " :", " :" | replace: " ;", " ;" | replace: " ?", " ?" | replace: " !", " !" | replace: " %", " %" | replace: " »", " »" | replace: "« ", "« " | replace: "-t-", "-⁠t-⁠" | replace: "-il ", "-⁠il " | replace: "-ils ", "-⁠ils " | replace: "-elle ", "-⁠elle " | replace: "-elles ", "-⁠elles " | replace: "-on ", "-⁠on " | replace: "-nous ", "-⁠nous " | replace: "-vous ", "-⁠vous " -%}{%- comment -%} an invisible sign keeps a verb and its pronoun on one line, as in gardent-elles {%- endcomment -%}{%- endif -%}
+{%- assign _t = _t | replace: "E. coli", "E. coli" | replace: "E. coli", '<i class="species">E. coli</i>' -%}
+{%- if _t contains "[[" -%}{%- include cite.html -%}{%- endif -%}
+{{- _t -}}

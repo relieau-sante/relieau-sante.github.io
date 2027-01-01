@@ -1,0 +1,9 @@
+---
+layout: base
+lang: en
+id: notfound
+light: night
+permalink: /404.html
+---
+{%- assign w = site.data.every-page.page_not_found -%}
+<div class="open" style="min-height:44vh"><h1>{{ w.heading.en | escape }}</h1><p class="lede">{{ w.text.en | escape }}</p><p style="margin-top:1em"><a class="more" href="/en/index.html">Relieau Santé, English</a></p><div lang="fr" style="margin-top:1.6em"><p class="lede">{{ w.heading.fr | escape }}. {{ w.text.fr | escape }}</p><p style="margin-top:1em"><a class="more" href="/fr/index.html">Relieau Santé, français</a></p></div></div>

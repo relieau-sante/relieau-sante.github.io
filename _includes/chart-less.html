@@ -1,0 +1,9 @@
+{%- comment -%} How much less diarrhoea families reported, with the 95% confidence interval. The scale runs from no difference to 80% less {%- endcomment -%}
+{%- assign _e = include.data -%}
+<ul class="fewer">
+{%- for _r in _e.chart -%}
+{%- assign _v = _r.result | times: 100.0 | divided_by: 80 | round: 2 -%}{%- assign _a = _r.from | times: 100.0 | divided_by: 80 | round: 2 -%}{%- assign _z = _r.to | minus: _r.from | times: 100.0 | divided_by: 80 | round: 2 -%}
+{%- assign _q = _e.result_label[l] | escape | replace: "{v}", _r.result -%}{%- assign _w = _e.range_label[l] | escape | replace: "{lo}", _r.from | replace: "{hi}", _r.to -%}
+<li><p class="lab"><b>{% include t.html x=_r.label %}</b><span>{% include t.html x=_r.text %}</span></p><div class="plot" aria-hidden="true"><i class="bar" style="width:{{ _v }}%"></i><i class="rng" style="left:{{ _a }}%;width:{{ _z }}%"></i></div><p class="val">{{ _q }}<small>{{ _w }}</small></p></li>
+{%- endfor -%}
+</ul>

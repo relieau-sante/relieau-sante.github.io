@@ -1,0 +1,27 @@
+{%- comment -%}
+One post: include post.html at=k older=true. k comes from the list in vars.html and holds the day and the number of the post.
+The photo of the post at the top loads at once, the others when the reader comes near.
+With feed=true only its words, for the list of posts that news readers load (_layouts/feed.xml).
+A post that is not ready in the language of the page appears in the other language, with a remark.
+The edit page draws the same thing in edit/edit.js. Change both together.
+{%- endcomment -%}
+{%- include post-id.html at=include.at -%}
+{%- assign in = l -%}{%- assign _a = p.title[l] | strip -%}{%- assign _b = p.text[l] | strip -%}{%- assign _c = p.title[o] | strip -%}{%- assign _d = p.text[o] | strip -%}
+{%- if _a == "" -%}{%- assign in = o -%}{%- elsif _b == "" and _c != "" and _d != "" -%}{%- assign in = o -%}{%- endif -%}
+{%- capture words -%}
+{%- if in != l -%}<p class="note" lang="{{ l }}">{% include t.html x=blog.remarks.other_language_only %}</p>{%- endif -%}
+{%- assign _pic = p.photo | default: "none" -%}{%- assign _pic = site.static_files | where: "name", _pic | first -%}{%- if _pic -%}<img class="shot" src="{{ files }}photos/{{ p.photo | uri_escape }}" alt="{{ p.photo_description[in] | default: p.photo_description[l] | escape }}"{% unless include.top %} loading="lazy"{% endunless %} decoding="async">{%- endif -%}
+{%- assign _list = false -%}{%- assign _parts = p.text[in] | newline_to_br | split: "<br />" -%}
+<div class="said">{%- for _q in _parts -%}{%- assign _s = _q | strip -%}{%- if _s != "" -%}{%- assign _sign = _s | slice: 0, 2 -%}
+{%- if _sign == "- " or _sign == "* " or _sign == "• " -%}{%- unless _list -%}<ul>{%- assign _list = true -%}{%- endunless -%}{%- assign _s = _s | slice: 2, 9999 | strip -%}<li>{% include t.html s=_s lang=in %}</li>
+{% else -%}{%- if _list -%}</ul>{%- assign _list = false -%}{%- endif -%}<p>{% include t.html s=_s lang=in %}</p>
+{% endif -%}{%- endif -%}{%- endfor -%}{%- if _list -%}</ul>{%- endif -%}</div>
+{%- endcapture -%}
+{%- capture when -%}<time datetime="{{ day }}">{% include date.html day=p.date %}</time>{%- endcapture -%}
+{%- if include.feed -%}{{ words }}
+{%- elsif include.older -%}
+<details class="fold post" id="{{ id }}"><summary><span{% if in != l %} lang="{{ in }}"{% endif %}>{% include t.html x=p.title lang=in %}</span> <small>{{ when }}</small></summary><div class="body"{% if in != l %} lang="{{ in }}"{% endif %}>{% if p.author and p.author != "" %}<p class="note">{{ p.author | escape }}</p>{% endif %}{{ words }}</div></details>
+{%- else -%}
+<article class="post" id="{{ id }}"><p class="when"><a href="#{{ id }}"><span class="vh">{{ blog.remarks.link_to_this_post[l] | escape }}, </span>{{ when }}</a>{% if p.author and p.author != "" %}<span>{{ p.author | escape }}</span>{% endif %}</p>
+  <div class="body"{% if in != l %} lang="{{ in }}"{% endif %}><h2>{% include t.html x=p.title lang=in %}</h2>{{ words }}</div></article>
+{%- endif -%}

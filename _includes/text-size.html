@@ -1,0 +1,24 @@
+<script>
+/* The size of the text that a reader has chosen with the two letters at the top of the page. The widths in @media are
+   in em, so they have to follow this choice in the same way as they follow the setting of the browser. */
+(function(d){
+  var rules;
+  window.textSize=function(k){
+    d.style.fontSize=k>1?k*100+"%":"";
+    d.style.setProperty("--k",k);
+    try{
+      if(!rules){
+        rules=[];
+        (function walk(list){
+          [].forEach.call(list,function(r){
+            if(r.media)rules.push([r.media,r.media.mediaText]);
+            if(r.cssRules)walk(r.cssRules)
+          })
+        })(document.styleSheets[0].cssRules)
+      }
+      rules.forEach(function(r){r[0].mediaText=r[1].replace(/([\d.]+)em/g,function(m,n){return n*k+"em"})})
+    }catch(e){} /* a page opened from a folder: the text grows, the widths stay */
+  };
+  try{var k=Math.min(+localStorage.getItem("text"),innerWidth>760?2:1.5);if(k>1)textSize(k)}catch(e){}
+})(document.documentElement)
+</script>

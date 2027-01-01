@@ -1,0 +1,10 @@
+---
+layout: null
+---
+{%- assign day = site.time | date: "%Y-%m-%d" -%}
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>{{ site.url }}/</loc><lastmod>{{ day }}</lastmod><xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/en/"/><xhtml:link rel="alternate" hreflang="fr" href="{{ site.url }}/fr/"/><xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}/"/></url>
+{% assign langs = "en,fr" | split: "," %}{% for a in site.addresses %}{% for l in langs %}{% assign e = a[1][0] | append: ".html" %}{% assign f = a[1][1] | append: ".html" %}{% if a[0] == "home" %}{% assign e = "" %}{% assign f = "" %}{% endif %}<url><loc>{{ site.url }}/{{ l }}/{% if l == "en" %}{{ e }}{% else %}{{ f }}{% endif %}</loc><lastmod>{{ day }}</lastmod><xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/en/{{ e }}"/><xhtml:link rel="alternate" hreflang="fr" href="{{ site.url }}/fr/{{ f }}"/><xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}/{% if a[0] == "home" %}{% else %}en/{{ e }}{% endif %}"/></url>
+{% endfor %}{% endfor %}{% for q in site.pages %}{% if q.layout == "own" %}<url><loc>{{ site.url }}{{ q.url }}</loc><lastmod>{{ day }}</lastmod></url>
+{% endif %}{% endfor %}</urlset>

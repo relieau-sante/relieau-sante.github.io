@@ -1,0 +1,7 @@
+{%- comment -%}
+  The address from texts/settings.yml as a link.
+  Programs that collect addresses for spam search the code of a page for a plain "name@example.org".
+  Written with character codes and an empty comment, the address looks and works the same for every reader.
+{%- endcomment -%}
+{%- assign mail = settings.email | strip | escape | replace: "@", "&#64;" | replace: ".", "&#46;" -%}
+<a{% if include.class %} class="{{ include.class }}"{% endif %} href="mailto&#58;{{ mail }}">{{ mail | replace: "&#64;", "&#64;<!-- -->" }}</a>

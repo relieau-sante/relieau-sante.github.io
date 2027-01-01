@@ -1,0 +1,3 @@
+{%- comment -%} A list of short texts with titles. Points without words are left out {%- endcomment -%}
+{%- capture _list -%}{%- for _p in include.list -%}{%- if _p.title[page.lang] != "" or _p.text[page.lang] != "" -%}<li>{% include e.html tag="h3" x=_p.title %}{% include e.html tag="p" x=_p.text %}</li>{%- endif -%}{%- endfor -%}{%- endcapture -%}
+{%- if _list != "" -%}<ul class="points{% if include.class %} {{ include.class }}{% endif %}">{{ _list }}</ul>{%- endif -%}

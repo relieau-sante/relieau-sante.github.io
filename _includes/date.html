@@ -1,0 +1,7 @@
+{%- comment -%} A day in the language of the page: include date.html day=p.date. Without a day it is the last change, on which GitHub built the page {%- endcomment -%}
+{%- assign _day = include.day | default: site.time -%}
+{%- assign _m = _day | date: "%-m" | minus: 1 -%}
+{%- if page.lang == "fr" -%}{%- assign _w = "janvier février mars avril mai juin juillet août septembre octobre novembre décembre" | split: " " -%}
+{%- else -%}{%- assign _w = "January February March April May June July August September October November December" | split: " " -%}{%- endif -%}
+{%- assign _n = _day | date: "%-d" -%}{%- if page.lang == "fr" and _n == "1" -%}{%- assign _n = "1er" -%}{%- endif -%}
+{{- _n }}&nbsp;{{ _w[_m] }} {{ _day | date: "%Y" -}}

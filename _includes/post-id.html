@@ -1,0 +1,7 @@
+{%- comment -%}
+The post that belongs to one entry k of the list in vars.html: p, its day and its id. The id is the address of the post on the page.
+It is the day, so a shared link still works after a change of the title. A second post on the same day gets -2.
+{%- endcomment -%}
+{%- assign _k = include.at | split: "|" -%}{%- assign _n = _k[2] | plus: 0 -%}{%- assign p = blog.posts[_n] -%}{%- assign day = _k[0] -%}
+{%- assign _twin = 1 -%}{%- for _q in posts -%}{%- if _q contains day and _q < include.at -%}{%- assign _twin = _twin | plus: 1 -%}{%- endif -%}{%- endfor -%}
+{%- assign id = day -%}{%- if _twin > 1 -%}{%- assign id = day | append: "-" | append: _twin -%}{%- endif -%}

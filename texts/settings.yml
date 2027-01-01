@@ -1,0 +1,13 @@
+# Settings for all pages
+#
+# The easiest way to change them: https://relieau-sante.github.io/edit/
+
+# The page where visitors book a conversation
+booking_link: https://calendly.com/camilleray2312/30min
+
+# As soon as an e-mail address stands here, every page shows it in place of the links to LinkedIn.
+# Example: email: name@example.org
+email:
+
+# The links to the LinkedIn pages of the founders. yes or no
+show_linkedin: yes

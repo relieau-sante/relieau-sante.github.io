@@ -1,0 +1,9 @@
+{%- comment -%} Homes with stored water free of E. coli at six checks in the trial in Bangladesh, with and without the programme {%- endcomment -%}
+{%- assign _e = include.data -%}{%- assign _top = _e.chart | map: "programme" | sort | last -%}
+<div class="fade">{% include chart-key.html a=_e.programme b=_e.standard_advice %}<ol>
+{%- for _r in _e.chart -%}
+{%- assign _v = _r.programme | times: 100.0 | divided_by: _top | round: 1 -%}{%- assign _w = _r.standard_advice | times: 100.0 | divided_by: _top | round: 1 -%}
+{%- assign _b = _e.standard_advice[l] -%}{%- assign _c = _b | slice: 0 | downcase -%}{%- assign _k = _b | size -%}
+<li><span class="vh">{% include t.html x=_r.long_text %}. {% include t.html x=_e.programme %} {{ _r.programme }}{{ percent }}, {{ _c }}{{ _b | slice: 1, _k | escape }} {{ _r.standard_advice }}{{ percent }}.</span><span class="pair" aria-hidden="true"><i style="height:{{ _v }}%"><b>{{ _r.programme }}</b></i><i class=std style="height:{{ _w }}%"><b>{{ _r.standard_advice }}</b></i></span><span class="when-t" aria-hidden="true"><b>{{ _r.number }}</b>{% include t.html x=_r.unit %}</span></li>
+{%- endfor -%}
+</ol></div>

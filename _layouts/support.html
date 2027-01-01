@@ -1,0 +1,22 @@
+---
+layout: base
+---
+{%- include vars.html -%}{%- assign h = site.data.support-us -%}{%- assign style = site.drawings[page.drawing].style -%}
+<div class="open with-pic" style="{{ style }}">{% include e.html tag="h1" x=h.top.title %}{% include e.html tag="p" class="lede" x=h.top.introduction %}
+  <div class="btns"><a class="btn" href="{{ settings.booking_link }}" rel="noopener">{% include t.html x=h.top.button %}<span class="vh"> ({{ every.controls.opens_calendly[l] | escape }})</span></a><a class="more" href="#contact">{% if settings.email == nil and settings.show_linkedin %}{% include t.html x=h.top.link_without_email %}{% else %}{% include t.html x=h.top.link %}{% endif %}</a></div></div>
+{% assign s = h.funding %}{% include side.html %}<section class="run {{ side }} first with-pic" style="{{ style }}"><span class="lead-in"></span>{% include picture.html %}
+  {% include e.html tag="h2" x=s.heading %}
+  {% include points.html list=s.points class="three" %}
+  {% include e.html tag="p" class="flag gap" x=s.notice %}
+</section>
+{% assign s = h.other_ways %}{% include side.html %}<section class="run {{ side }}" id="help">
+  {% include e.html tag="h2" x=s.heading %}
+  <ul class="points half">{% for p in s.points %}<li>{% include e.html tag="h3" x=p.title %}{% include e.html tag="p" x=p.text %}{% if p.document %}{% assign d = h.documents[p.document] %}<p class="get"><a class="more" href="../assets/docs/{{ d.file[l] }}">{% include t.html x=d.name %}<!-- --> ({{ every.controls.pdf[l] | escape }},&nbsp;{{ d.size[l] | escape | replace: " ", "&nbsp;" }})</a> <a href="../assets/docs/{{ d.file[o] }}" hreflang="{{ o }}" lang="{{ o }}">{% include t.html x=s.in_the_other_language %}<span class="vh">, {{ d.name[o] | escape }}</span></a></p>{% endif %}</li>{% endfor %}</ul>
+</section>
+{% include own-sections.html list=h.own_sections %}
+{% assign s = h.contact %}{% include side.html %}<section class="run {{ side }} last" id="contact">{% include drop-end.html %}
+  {% include e.html tag="h2" x=s.heading %}
+  <div class="two even"><div class="body">{% include e.html tag="h3" x=s.write_heading %}{% if settings.email %}{% include e.html tag="p" x=s.email_text %}<p>{% include mail.html class="more" %}</p>{% elsif settings.show_linkedin %}{% include e.html tag="p" x=s.write_text %}<ul class="links">{% for p in about.founders.people %}{% if p.linkedin %}{% assign w = s.linkedin_link[l] | escape | replace: "{name}", p.name %}<li><a class="more" href="{{ p.linkedin }}" rel="noopener">{{ w }}</a></li>{% endif %}{% endfor %}</ul>{% endif %}</div>
+    <div class="body">{% include e.html tag="h3" x=s.meet_heading %}{% include e.html tag="p" x=s.meet_text %}<p><a class="btn" href="{{ settings.booking_link }}" rel="noopener">{% include t.html x=h.top.button %}<span class="vh"> ({{ every.controls.opens_calendly[l] | escape }})</span></a></p></div></div>
+  {% include e.html tag="p" class="flag gap" x=s.notice %}
+</section>
