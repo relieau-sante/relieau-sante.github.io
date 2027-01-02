@@ -246,6 +246,13 @@ organisation:
     fr: >-
       Une maison représente un ménage.
 
+  # Also below the drawing
+  shorter_session:
+    en: >-
+      The teams in Yaoundé would choose between a short talk and a video in months 4 and 5.
+    fr: >-
+      Les équipes de Yaoundé choisiraient entre un court échange et une vidéo aux mois 4 et 5.
+
 # ========================================================================================
 # A proposed timeline
 # ========================================================================================
@@ -278,7 +285,7 @@ timeline:
     fr: >-
       Mois
 
-  # The months run from 1 to 15
+  # The chart ends with the last month that stands here
   phases:
     - from: 1
       to: 3
@@ -349,6 +356,21 @@ timeline:
           Last home checks, analysis and a decision with public partners
         fr: >-
           Dernières visites, analyse et décision avec les partenaires publics
+
+    - from: 13
+      to: 18
+      # yes draws the bar with a dashed edge, because something is still open
+      dashed_bar: yes
+      title:
+        en: >-
+          Messages for families who joined late
+        fr: >-
+          Messages aux familles inscrites en dernier
+      text:
+        en: >-
+          Who would pay for months 16 to 18 is still open
+        fr: >-
+          Le financement des mois 16 à 18 reste à trouver
 
 # ========================================================================================
 # Your own sections

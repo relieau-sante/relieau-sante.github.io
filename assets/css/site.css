@@ -1133,11 +1133,6 @@ main .open::after {
 .four li:first-child {
   padding-left: calc(20px + var(--first));
 }
-.four h3 a::after {
-  content: "";
-  position: absolute; /* the scene above the words leads to the stage as well */
-  inset: -23vw 0 0;
-}
 .four h3 {
   hyphens: auto;
   overflow-wrap: break-word;
@@ -1195,7 +1190,6 @@ main .open::after {
   .along {
     position: relative;
     overflow: auto hidden;
-    scroll-snap-type: x mandatory;
     overscroll-behavior-x: contain;
     scrollbar-width: none;
   }
@@ -1209,28 +1203,40 @@ main .open::after {
   .air {
     display: none; /* its light would end at the upper edge of the street */
   }
+  /* the captions stand below one another, and the blue line goes from one to the next */
   .four {
-    width: var(--tw);
+    display: block;
+    padding: 16px var(--side) 0;
   }
-  .four li {
-    scroll-snap-align: start;
-    padding: 14px 22px 0 var(--side);
-  }
+  .four li,
   .four li:first-child {
-    padding-left: var(--side);
+    padding: 0 0 16px 34px;
   }
-  .four h3 a::after {
-    inset: calc(var(--tw) * -0.22) 0 0;
+  .four li:last-child {
+    padding-bottom: 0;
+  }
+  .four li::before,
+  .four li::after {
+    content: "";
+    position: absolute;
+    top: 0.4em;
+    left: 0;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background: var(--line);
+  }
+  .four li::before {
+    left: 6px;
+    width: 3px;
+    height: 100%;
+    border-radius: 0;
+  }
+  .four li:last-child::before {
+    display: none;
   }
   .four p {
-    max-width: none;
-  }
-  /* the last view begins in the middle of a scene, whose words would be cut */
-  .four :is(h3, p) {
-    transition: opacity 0.2s;
-  }
-  .strip.end .four li:nth-child(-n + 2) :is(h3, p) {
-    opacity: 0;
+    max-width: 44em;
   }
   .strip .cap {
     padding-left: var(--side);
@@ -1253,11 +1259,6 @@ main .open::after {
     bottom: calc(var(--tw) * 0.0283 + 14px);
     width: calc(var(--tw) * 0.56);
     transform: translate3d(calc(var(--pan, 0) * -12px), calc(var(--down, 0) * 34px), 0);
-  }
-}
-@media (max-width: 47.9375em) {
-  .strip.end .four li:nth-child(3) :is(h3, p) {
-    opacity: 0;
   }
 }
 @media (max-width: 40em) {
@@ -1299,7 +1300,10 @@ main .open::after {
   z-index: -1; /* the taxi drives behind the houses, the palms and the people */
 }
 .telling .tell {
-  visibility: hidden; /* the story has buttons of its own */
+  display: none; /* the story has buttons of its own */
+}
+.telling .cap {
+  padding-top: 6px;
 }
 .tale .people {
   visibility: hidden;
@@ -1333,12 +1337,9 @@ main .open::after {
 .told[hidden] {
   display: none;
 }
-.telling .along {
-  scroll-snap-type: none;
-}
 .telling .four {
   overflow: hidden;
-  visibility: hidden; /* the words of the story stand here, and a tap on the street opens no page meanwhile */
+  visibility: hidden; /* the words of the story stand here */
 }
 .told .hours {
   display: flex;
@@ -1425,6 +1426,10 @@ main .open::after {
     margin-left: var(--x, 0); /* below the scene that the words are about */
   }
 }
+.told .note {
+  margin-top: 0.7em;
+  max-width: 60em;
+}
 .told b {
   margin-right: 0.35em;
   font-family: var(--sans);
@@ -1450,13 +1455,22 @@ main .open::after {
     padding-top: 2px;
   }
   .told li {
+    max-width: none;
     font-size: 1.125rem;
     line-height: 1.3;
+  }
+  .told .more {
+    display: inline;
+  }
+  .told .note {
+    margin-top: 0.3em;
+    font-size: 0.9375rem;
+    line-height: 1.4;
   }
 }
 @media (max-height: 27.5em) and (min-width: 35em) and (max-width: 62.5em) {
   .strip {
-    --tw: clamp(1180px, (var(--flat) - 101px) * 5.9, 1500px); /* 101px are the buttons, two lines of words and some air */
+    --tw: clamp(1180px, (var(--flat) - 148px) * 5.9, 1500px); /* 148px are the buttons, two lines of words and the note */
   }
 }
 /* the bare address: a choice of language, in the same street as the home page -- */
@@ -1506,6 +1520,9 @@ main .open::after {
 .tongues p {
   margin: 0.5em 0 1.1em;
 }
+.tongues .btn {
+  width: min(100%, 15em); /* both languages have a button of the same size */
+}
 .tongues ul {
   display: flex;
   flex-wrap: wrap;
@@ -1544,6 +1561,7 @@ main .open::after {
 @media (max-width: 40em) {
   .choose {
     justify-content: flex-start;
+    padding-bottom: 32px; /* the sign of the hospital stays free */
   }
   .tongues {
     grid-template-columns: minmax(0, 1fr);
@@ -1918,11 +1936,6 @@ main {
     row-gap: 14px;
   }
 }
-@media (max-width: 90em) {
-  .gax span:last-child {
-    display: none;
-  }
-}
 .big {
   font-family: var(--serif);
   font-size: clamp(1.875rem, 1.2rem + 2.9vw, 3.75rem);
@@ -2155,6 +2168,9 @@ blockquote {
 .fig figcaption {
   margin-top: 1em;
   max-width: 46em;
+}
+figcaption p + p {
+  margin-top: 0.35em;
 }
 .lg,
 .sm {
@@ -2939,7 +2955,7 @@ blockquote {
     padding-bottom: 0;
   }
 }
-/* fifteen months */
+/* the timeline. --months: the number of months, which chart-gantt.html writes */
 .gantt {
   --cols: minmax(0, 5fr) minmax(0, 7fr);
 }
@@ -2963,10 +2979,11 @@ blockquote {
 .lane {
   grid-column: 2;
   display: grid;
-  grid-template-columns: repeat(15, minmax(0, 1fr));
+  grid-template-columns: repeat(var(--months), minmax(0, 1fr));
   align-self: stretch;
   align-items: center;
-  background: repeating-linear-gradient(90deg, var(--rule) 0 1px, transparent 1px calc(100% / 15));
+  background: repeating-linear-gradient(90deg, var(--rule) 0 1px, transparent 1px calc(100% / var(--months)));
+  container-type: inline-size;
 }
 .gax .lane {
   background: none;
@@ -2979,7 +2996,7 @@ blockquote {
 }
 .lane i {
   grid-row: 1;
-  height: 32px;
+  height: 2rem;
   background: var(--pilot);
   border-radius: 3px;
   display: flex;
@@ -3011,6 +3028,50 @@ blockquote {
   left: 12px;
   color: #fff;
 }
+/* still open */
+.lane .dash {
+  background: var(--sky);
+  border: 2px dashed var(--pilot);
+}
+.lane .dash .in {
+  left: 10px;
+  color: var(--ink);
+}
+/* where a bar is shorter than its label, the word in front of the numbers is only read out */
+@container (max-width: 25em) {
+  .lane .in:lang(en) span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+}
+@container (max-width: 19em) {
+  .lane .in span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+}
+@container (max-width: 30em) {
+  .gax span:nth-child(even) {
+    display: none; /* only every second of the months above the bars */
+  }
+}
+@supports not (container-type: inline-size) {
+  @media (max-width: 30em) {
+    .lane .in span {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+  }
+}
 .gax span {
   grid-row: 1;
 }
@@ -3020,7 +3081,7 @@ blockquote {
   }
   .lane {
     grid-column: 1;
-    min-height: 34px;
+    min-height: 2.125rem;
   }
   .gantt .lab {
     padding: 0.7em 0 0.35em;
@@ -3029,14 +3090,10 @@ blockquote {
     margin-bottom: 0.8em;
   }
   .lane i {
-    height: 26px;
+    height: 1.625rem;
   }
 }
 @media (max-width: 30em) {
-  .lane .in {
-    left: 5px;
-    letter-spacing: -0.02em; /* the bar is hardly wider than its label here */
-  }
   .gax span:nth-child(even) {
     display: none;
   }
@@ -4135,6 +4192,13 @@ article.post + .post {
     forced-color-adjust: none;
     color: HighlightText;
   }
+  main .lane .dash {
+    background: Canvas;
+    border-color: Highlight;
+  }
+  main .lane .dash .in {
+    color: CanvasText;
+  }
   /* drawings that count households, and maps, keep their own colours on a light ground */
   .hund svg,
   .arms svg,
@@ -4272,6 +4336,14 @@ article.post + .post {
   .four {
     width: 100%;
     margin-top: 0;
+  }
+  .four {
+    display: grid;
+    padding: 0;
+  }
+  .four li::before,
+  .four li::after {
+    display: none;
   }
   .town * {
     animation: none !important;

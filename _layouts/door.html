@@ -38,12 +38,12 @@
 <div class="choose">
   <h1 class="logo"><span class="vh">Relieau Santé</span>{% include art/logo.html %}</h1>
   <div class="tongues">
-    {% assign both = "en,fr" | split: "," %}{% for x in both %}<section lang="{{ x }}"><h2>{{ w.heading[x] | escape }}</h2><p>{{ w.text[x] | escape }}</p><a class="btn" href="{{ x }}/index.html">{{ w.button[x] | escape }}</a></section>
+    {% assign both = "fr,en" | split: "," %}{% for x in both %}<section lang="{{ x }}"><h2>{{ w.heading[x] | escape }}</h2><p>{{ w.text[x] | escape }}</p><a class="btn" href="{{ x }}/index.html">{{ w.button[x] | escape }}</a></section>
     {% endfor %}</div>
 </div>
 {% comment %} the same street as on the home page, so that only the words change when a reader has chosen {% endcomment %}
 <div class="strip"><i class="hills"></i><div class="along">{% include street.html %}</div>
-<p class="cap"><span lang="en">{{ every.notices.drawing_short.en | escape }}</span> <span lang="fr">{{ every.notices.drawing_short.fr | escape }}</span></p></div>
+<p class="cap">{% for x in both %}<span lang="{{ x }}">{{ every.notices.drawing_short[x] | escape }}</span> {% endfor %}</p></div>
 </main>
 <script src="assets/js/site.js?v={{ site.version }}" defer></script>
 </body>

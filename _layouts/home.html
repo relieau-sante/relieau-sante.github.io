@@ -10,14 +10,13 @@ layout: base
   <section class="strip" aria-labelledby="strip-h"><i class="hills"></i>
     <h2 class="vh" id="strip-h">{% include t.html x=h.steps.heading %}</h2>
     {% comment %} wide screens show the whole street, narrow ones let the reader follow it to the side {% endcomment %}
-    <div class="along" role="group" aria-labelledby="strip-h" tabindex="0">
-      {% include street.html line=true %}
-      <ol class="four">{% for s in h.steps.captions %}<li>{% include e.html tag="h3" x=s.title %}{% include e.html tag="p" x=s.text %}</li>{% endfor %}</ol>
-    </div>
+    <div class="along" role="group" aria-labelledby="strip-h" tabindex="0">{% include street.html line=true %}</div>
+    {% comment %} on wide screens each caption stands below its scene, on narrow ones they stand below one another {% endcomment %}
+    <ol class="four">{% for s in h.steps.captions %}<li>{% include e.html tag="h3" x=s.title %}{% include e.html tag="p" x=s.text %}</li>{% endfor %}</ol>
     {% comment %} the words of the story. site.js shows them in the place of the four captions {% endcomment %}
     {% assign f = h.family_day %}<div class="told" hidden><div class="hours"><input type="range" min="1" max="{{ f.scenes | size }}" value="1" aria-label="{{ f.choose_an_hour[l] | escape }}"><button type="button" data-words="{{ f.pause[l] | escape }}|{{ f.go_on[l] | escape }}|{{ f.watch_again[l] | escape }}">{% include t.html x=f.pause %}</button><button type="button">{% include t.html x=f.next %}</button><button type="button">{% include t.html x=f.close %}</button></div>
       {% comment %} data-ms: the time in which the words can be read at an easy pace. --x: on wide screens the words begin below the scene that they are about {% endcomment %}
-      {% assign places = "46,25,0,0,25,46,46,46,46,60,46,46,0" | split: "," %}<ol>{% for s in f.scenes %}{% assign x = places[forloop.index0] %}{% capture both %}{{ s.time[l] }} {{ s.text[l] }}{% endcapture %}<li data-ms="{{ both | size | times: 50 | plus: 500 }}"{% if x and x != "0" %} style="--x:{{ x }}%"{% endif %}><b>{% include t.html x=s.time %}</b> <span>{% include t.html x=s.text %}</span>{% if forloop.last %} <a class="more" href="{{ site.addresses.pilot[i] }}.html#measures">{% include t.html x=f.link_at_the_end %}</a>{% endif %}</li>{% endfor %}</ol><p class="vh" aria-live="polite"></p></div>
+      {% assign places = "46,25,0,0,25,46,46,46,46,60,46,46,0" | split: "," %}<ol>{% for s in f.scenes %}{% assign x = places[forloop.index0] %}{% capture both %}{{ s.time[l] }} {{ s.text[l] }}{% endcapture %}<li data-ms="{{ both | size | times: 50 | plus: 500 }}"{% if x and x != "0" %} style="--x:{{ x }}%"{% endif %}><b>{% include t.html x=s.time %}</b> <span>{% include t.html x=s.text %}</span>{% if forloop.last %} <a class="more" href="{{ site.addresses.pilot[i] }}.html#measures">{% include t.html x=f.link_at_the_end %}</a>{% endif %}</li>{% endfor %}</ol>{% include e.html tag="p" class="note" x=f.note %}<p class="vh" aria-live="polite"></p></div>
     <div class="cap">{% include e.html tag="p" x=every.notices.drawing %}<p class="tell" data-story hidden><button class="play" type="button" data-hash="{% if l == "fr" %}journee{% else %}day{% endif %}">{% include t.html x=f.button %}</button></p></div>
   </section>
 </div>

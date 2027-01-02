@@ -1,7 +1,8 @@
-{%- comment -%} Fifteen months, one bar for each phase. The months count from a funding decision {%- endcomment -%}
-{%- assign _e = include.data -%}{%- assign _ticks = "1,4,7,10,13,15" | split: "," -%}{%- assign _to = "to" -%}{%- if l == "fr" -%}{%- assign _to = "à" -%}{%- endif -%}
-<div class="gantt"><div class="gax" aria-hidden="true"><div class="lane">{% for _x in _ticks %}<span style="grid-column:{{ _x }}/span {% if _x == "15" %}1{% else %}3{% endif %}">{{ _e.month[l] | escape }}&nbsp;{{ _x }}</span>{% endfor %}</div></div><ol>
-{%- for _r in _e.phases -%}{%- assign _k = _r.to | minus: _r.from -%}{%- assign _z = _r.to | plus: 1 -%}
-<li><p class="lab"><b>{% include t.html x=_r.title %}</b><span>{% include t.html x=_r.text %}</span></p><div class="lane"><i style="grid-column:{{ _r.from }}/{{ _z }}"><em class="{% if _k > 4 %}in{% elsif _r.to > 12 %}before{% else %}after{% endif %}">{{ _e.months[l] | escape }} {{ _r.from }} {{ _to }} {{ _r.to }}</em></i></div></li>
+{%- comment -%} One bar for each phase. The months count from a funding decision, and the chart ends with the last month of a phase {%- endcomment -%}
+{%- assign _e = include.data -%}{%- assign _to = "to" -%}{%- if l == "fr" -%}{%- assign _to = "à" -%}{%- endif -%}
+{%- assign _end = 0 -%}{%- for _r in _e.phases -%}{%- if _r.to > _end -%}{%- assign _end = _r.to -%}{%- endif -%}{%- endfor -%}
+<div class="gantt" style="--months:{{ _end }}"><div class="gax" aria-hidden="true"><div class="lane">{% for _x in (1.._end) %}{% assign _m = _x | modulo: 3 %}{% assign _k = _end | minus: _x | plus: 1 | at_most: 3 %}{% if _m == 1 and _k > 1 %}<span style="grid-column:{{ _x }}/span {{ _k }}">{{ _e.month[l] | escape }}&nbsp;{{ _x }}</span>{% endif %}{% endfor %}</div></div><ol>
+{%- for _r in _e.phases -%}{%- assign _k = _r.to | minus: _r.from -%}{%- assign _z = _r.to | plus: 1 -%}{%- assign _free = _end | minus: _r.to -%}
+<li><p class="lab"><b>{% include t.html x=_r.title %}</b><span>{% include t.html x=_r.text %}</span></p><div class="lane"><i{% if _r.dashed_bar %} class="dash"{% endif %} style="grid-column:{{ _r.from }}/{{ _z }}"><em class="{% if _k > 4 %}in{% elsif _free < 5 %}before{% else %}after{% endif %}"><span>{{ _e.months[l] | escape }} </span>{{ _r.from }} {{ _to }} {{ _r.to }}</em></i></div></li>
 {%- endfor -%}
 </ol></div>

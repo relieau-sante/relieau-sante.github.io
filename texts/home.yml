@@ -79,7 +79,7 @@ steps:
     fr: >-
       Comment cela fonctionnerait
 
-  # Keep four of them. Each stands below its place in the drawing
+  # Keep four of them. On wide screens each stands below its place in the drawing
   captions:
     - title:
         en: >-
@@ -183,6 +183,15 @@ family_day:
       What the pilot would measure
     fr: >-
       Ce que le pilote mesurerait
+
+  # Stands below the drawing as long as the film is open
+  note:
+    en: >-
+      This example shows how a family comes home after a stay in hospital. It does not say what
+      caused the illness.
+    fr: >-
+      Cet exemple illustre le retour à la maison après une hospitalisation. Il ne dit pas ce qui
+      a causé la maladie.
 
   # Keep all 13, because each one belongs to a movement in the drawing
   scenes:

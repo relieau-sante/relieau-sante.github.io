@@ -6,7 +6,7 @@ timezone: Africa/Douala
 exclude: [README.md, briefs]
 
 # Change this number after a change to assets/css or assets/js, so that browsers do not show their old copy
-version: "39"
+version: "40"
 
 # The file names of the pages, English and French, without .html
 addresses:

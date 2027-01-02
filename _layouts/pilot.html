@@ -15,7 +15,7 @@ layout: base
     <figure class="fig"><table class="arms"><caption class="vh">{% include t.html x=s.each_group %}</caption>
       <thead><tr><td></td><th colspan="2" scope="colgroup">{% include t.html x=s.equipment %}</th></tr><tr><th scope="col">{% include t.html x=s.session %}</th>{% for c in s.equipments %}<th scope="col">{% include t.html x=c %}</th>{% endfor %}</tr></thead>
       <tbody>{% for r in s.sessions %}<tr><th scope="row">{% include t.html x=r %}</th>{% for c in s.equipments %}<td>{% include houses.html %}<span>{% include t.html x=s.each_group %}</span></td>{% endfor %}</tr>{% endfor %}</tbody></table>
-      {% include e.html tag="figcaption" x=s.drawing_note %}</figure>
+      <figcaption>{% include e.html tag="p" x=s.drawing_note %}{% include e.html tag="p" x=s.shorter_session %}</figcaption></figure>
   </div>
 </section>
 {% assign s = h.timeline %}{% include side.html %}<section class="run {{ side }}" id="timeline">

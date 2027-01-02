@@ -478,7 +478,7 @@
       way = Math.min(
         Math.max(
           Math.min(0, street.top + 0.28 * street.height),
-          lines[0].parentNode.getBoundingClientRect().bottom + 20 - window.innerHeight,
+          panel.getBoundingClientRect().bottom + 20 - window.innerHeight,
         ),
         street.top + 0.53 * street.height,
       );
@@ -508,7 +508,6 @@
         cue.classList.remove("on", "live");
       });
       if (inside) button.focus({ preventScroll: true });
-      along.dispatchEvent(new Event("scroll")); // the captions follow the street again
       present();
     }
     story.hidden = false;
@@ -537,6 +536,7 @@
       );
     });
     window.addEventListener("resize", place);
+    if (window.ResizeObserver) new ResizeObserver(place).observe(panel); // a longer word on a button may need a second line
     if (/^#(day|journee)$/.test(location.hash)) {
       begin(); // a link from another page or from a message
       if (document.fonts) document.fonts.ready.then(place);
@@ -552,18 +552,6 @@
         { once: true },
       );
     });
-  });
-
-  /* Home, narrow screens: the last view begins in the middle of a scene, whose words would be cut. */
-  all(".strip .along").forEach(function (along) {
-    along.addEventListener(
-      "scroll",
-      function () {
-        var most = along.scrollWidth - along.clientWidth;
-        along.parentNode.classList.toggle("end", most > 8 && along.scrollLeft > most - 12);
-      },
-      { passive: true },
-    );
   });
 
   /* An address that points into a closed fold opens it. */
